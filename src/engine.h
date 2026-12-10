@@ -1,10 +1,12 @@
 // engine.h - window, input, text, UI widgets, effects, audio, scene stack.
 #pragma once
 #include "raylib.h"
-#include <string>
-#include <vector>
+#include <algorithm>
+#include <cmath>
 #include <functional>
 #include <memory>
+#include <string>
+#include <vector>
 
 constexpr int VW = 1280;   // virtual canvas size; everything is drawn in these units
 constexpr int VH = 720;
@@ -54,6 +56,7 @@ bool Cmd(const char* name);   // scripted test hook, false in normal play
 bool AnyKeyRepeat(int key);   // pressed, or auto-repeat while held
 void Capture(bool on);    // relative-mouse mode (Fitts range)
 Vector2 Delta();          // mouse movement this frame, canvas units
+bool Moved();             // mouse moved or clicked this frame (so hover should take over from the keyboard)
 bool Scripted();
 void EatClick();        // stop the current click reaching later widgets this frame
 void EatKeys();

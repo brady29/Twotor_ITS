@@ -137,6 +137,7 @@ int PopChar() {
 bool Accept() { return Pressed(KEY_ENTER) || Pressed(KEY_SPACE) || Pressed(KEY_KP_ENTER); }
 bool Back() { return Pressed(KEY_ESCAPE); }
 bool Cmd(const char* name) { return gScripted && sCmd == name; }
+bool Moved() { Vector2 d = Delta(); return fabsf(d.x) + fabsf(d.y) > 0.01f || Click(); }
 void EatClick() { gEatClick = true; }
 void EatKeys() { gEatKeys = true; }
 void Capture(bool on) {
@@ -436,6 +437,10 @@ int Run(int argc, char** argv, std::function<Scene*()> first) {
     if (!gScripted && IsKeyPressed(KEY_F11)) ToggleBorderlessWindowed();
 
     if (!gStack.empty()) gStack.back()->Update(dt);
+    if (!gScripted && !gStack.empty()) {
+      static bool hidden = false; bool want = gStack.back()->WantsCursorHidden();
+      if (want != hidden) { hidden = want; if (want) HideCursor(); else ShowCursor(); }
+    }
     Fx::Update(dt); Audio::Update();
     if (gFade > 0) gFade -= dt * 5;
 

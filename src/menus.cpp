@@ -16,7 +16,7 @@ int PauseMenu::Update() {
   float h = 110 + items.size() * 58.0f, y0 = (VH - h) / 2 + 80;
   for (int i = 0; i < (int)items.size(); i++) {
     Rectangle r{VW / 2 - 190.0f, y0 + i * 58.0f, 380, 48};
-    if (Hover(r)) { if (sel != i) sel = i; if (In::Click()) { In::EatClick(); open = false; Audio::Play(Sfx::Select); return i; } }
+    if (Hover(r)) { if (In::Moved()) sel = i; if (In::Click()) { In::EatClick(); open = false; Audio::Play(Sfx::Select); return i; } }
   }
   if (In::Accept()) { In::EatKeys(); open = false; Audio::Play(Sfx::Select); return sel; }
   return -1;
@@ -71,7 +71,7 @@ struct TitleScene : Scene {
     t += dt; auto items = Items(); int n = (int)items.size();
     if (In::Pressed(KEY_UP) || In::Pressed(KEY_W)) { sel = (sel + n - 1) % n; Audio::Play(Sfx::Blip); }
     if (In::Pressed(KEY_DOWN) || In::Pressed(KEY_S)) { sel = (sel + 1) % n; Audio::Play(Sfx::Blip); }
-    for (int i = 0; i < n; i++) { Rectangle r{690, 250 + i * 58.0f, 500, 48}; if (Hover(r)) { sel = i; if (In::Click()) { Audio::Play(Sfx::Select); Go(i); return; } } }
+    for (int i = 0; i < n; i++) { Rectangle r{690, 250 + i * 58.0f, 500, 48}; if (Hover(r)) { if (In::Moved()) sel = i; if (In::Click()) { Audio::Play(Sfx::Select); Go(i); return; } } }
     if (In::Accept()) { Audio::Play(Sfx::Select); Go(sel); }
   }
   void Draw() override {

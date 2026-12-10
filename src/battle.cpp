@@ -126,7 +126,7 @@ struct BattleScene : Scene {
       if (mode == BattleMode::Exam && !sa.empty()) { saIdx = 0; StartShort(); return; }
       Enter(mode == BattleMode::Exam ? ExamDone : Summary); return;
     }
-    if (--toastGap <= 0 && !db.interruptions.empty() && Rand01() < 0.45f) {
+    if (mode != BattleMode::Exam && --toastGap <= 0 && !db.interruptions.empty() && Rand01() < 0.45f) {
       toastGap = 3;
       std::string line = db.interruptions[RandInt(0, (int)db.interruptions.size() - 1)];
       if (streak == 3) line = "Three in a row! That's a 3x... I want to say 'core'?";
@@ -196,7 +196,7 @@ struct BattleScene : Scene {
         int n = (int)order.size(), pick = -1;
         if (In::Pressed(KEY_UP) || In::Pressed(KEY_W)) { sel = (sel + n - 1) % n; Audio::Play(Sfx::Tick); }
         if (In::Pressed(KEY_DOWN) || In::Pressed(KEY_S)) { sel = (sel + 1) % n; Audio::Play(Sfx::Tick); }
-        for (int i = 0; i < n; i++) { if (In::Pressed(KEY_ONE + i) || In::Pressed(KEY_KP_1 + i)) pick = i; if (Hover(OptRect(i))) { sel = i; if (In::Click()) pick = i; } }
+        for (int i = 0; i < n; i++) { if (In::Pressed(KEY_ONE + i) || In::Pressed(KEY_KP_1 + i)) pick = i; if (Hover(OptRect(i))) { if (In::Moved()) sel = i; if (In::Click()) pick = i; } }
         if (phaseT > 0.25f && In::Accept()) pick = sel;
         if (In::Cmd("right")) for (int i = 0; i < n; i++) if (order[i] == q->answer) pick = i;
         if (In::Cmd("wrong")) for (int i = 0; i < n; i++) if (order[i] != q->answer) pick = i;
@@ -265,9 +265,9 @@ struct BattleScene : Scene {
     if (mode == BattleMode::Boss) { for (int i = 0; i < 3; i++) Heart(40.0f + i * 34, 78, 1.3f, i < hearts ? Pal::Red : Color{60, 40, 44, 255}); }
     std::string title = mode == BattleMode::Boss ? (L->hour + "  DESIGN REVIEW") : mode == BattleMode::Overtime ? "OVERTIME" : mode == BattleMode::Backlog ? "BUG BACKLOG" : "7:00  THE KEYNOTE";
     Text(title, 24, 12, 20, Pal::Green);
-    if (streak >= 2) { float mult = 1.0f + 0.25f * std::min(streak - 1, 4); Text(Fmt("STREAK %d   damage x%.2g", streak, mult), 24, 104, 16, Pal::Gold); }
+    if (streak >= 2) { float mult = 1.0f + 0.25f * std::min(streak - 1, 4); Text(Fmt("STREAK %d   damage x%.2g", streak, mult), 330, 12, 16, Pal::Gold); }
     Text(Fmt("Score %d", score), 24, 40, 14, Pal::Dim);
-    if (mode == BattleMode::Overtime) Text(Fmt("Answered %d  -  correct %d  -  tickets closed %d", correct + wrong, correct, bossKills), 24, 128, 14, Pal::Dim);
+    if (mode == BattleMode::Overtime) Text(Fmt("Answered %d  -  correct %d  -  tickets closed %d", correct + wrong, correct, bossKills), 24, 60, 14, Pal::Dim);
     if (mode != BattleMode::Exam) {
       TextR(bossName, VW - 24, 10, 20, RAYWHITE);
       Bar(Rectangle{VW - 424.0f, 36, 400, 18}, frac, frac > 0.5f ? Pal::Red : Pal::Gold);
@@ -400,7 +400,7 @@ struct BattleScene : Scene {
     for (auto& w : weak) { if (w.first >= 0.999f || shown >= 4) break; int lv = w.second; if (lv < 1 || lv > 11) continue; Text(Fmt("- %s", kLectureNames[lv]), x, y, 14, Color{255, 170, 170, 255}); y += 21; shown++; }
     if (!shown) { Text("Nothing missed. The jacket is impressed.", x, y, 14, Pal::Green); y += 21; }
     y += 8; TextBox(Fmt("Misses are in the Bug Backlog (%d open). Squash them from the main menu, then do an Overtime shift tonight.", BacklogSize()), Rectangle{x, y, 360, 100}, 14, Pal::Text);
-    TextC(Fmt("+%ld XP", xp), cx, p.y + p.height - 70, 20, Pal::Gold);
+    Text(Fmt("+%ld XP", xp), p.x + 520, p.y + p.height - 110, 20, Pal::Gold);
     TextC("ENTER to take a bow", cx, p.y + p.height - 36, 20, fmodf(t, 1) < 0.6f ? Pal::Green : Pal::GreenDim);
   }
   void Draw() override {

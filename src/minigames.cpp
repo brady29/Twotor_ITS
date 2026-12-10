@@ -142,11 +142,11 @@ struct SortScene : Scene {
     }
     // feedback strip
     if (phase == Feedback) {
-      const SortItem& it = Cur(); Rectangle fr{40, 340, 1200, 96};
+      const SortItem& it = Cur(); Rectangle fr{40, 334, 1200, 88};
       Panel(fr, right ? Color{14, 40, 26, 250} : Color{44, 18, 20, 250}, right ? Pal::Green : Pal::Red, 0.1f);
       std::string head = right ? "CORRECT:  " + R->bins[it.bin] : "NOT QUITE - it belongs in:  " + R->bins[it.bin];
       Text(head, fr.x + 16, fr.y + 8, 20, right ? Pal::Green : Pal::Red);
-      TextBox(it.why, Rectangle{fr.x + 16, fr.y + 36, 1030, 60}, 16, Pal::Text);
+      TextBox(it.why, Rectangle{fr.x + 16, fr.y + 34, 1030, 60}, 16, Pal::Text);
       if (phaseT > 0.35f) TextR(right ? "ENTER >" : "ENTER > (it will come back)", fr.x + fr.width - 16, fr.y + fr.height - 26, 14, Pal::Gold);
     } else TextC("Which bin?  Press its number, click it, or drag the card.", VW / 2.0f, 372, 16, Pal::Dim);
     // card

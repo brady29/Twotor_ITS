@@ -1,0 +1,125 @@
+[
+ {
+  "id": "B1",
+  "lecture": "L17",
+  "title": "Heuristic evaluation of a sign-up form",
+  "note": "Guide practice B1",
+  "prompt": "A sign-up form shows one red \"Invalid input\" message at the top of the page after you press Create account. Find 3 problems, name the heuristic each breaks, rate severity (0-4) with a reason, and give a fix.",
+  "model": [
+   "The vague message doesn't say which field or why. H9, help users recognize and recover from errors. Severity 3: common and high impact, but not persistent once you figure it out. Fix: a specific message next to each bad field (\"Postal code must be 6 characters\").",
+   "The message sits at the top of the page, in peripheral vision, away from where the user is looking (L12). H1, visibility of system status. Severity 4: common, high impact, and keeps happening. Fix: show it next to the field and the Create account button.",
+   "The expected format isn't stated. H5, error prevention (or H6, recognition over recall). Severity 2: first try only, low impact. Fix: a hint or placeholder (\"A1A 1A1\"), auto-format as the user types, or a constrained input.",
+   "For full marks: state location, problem, heuristic, severity reasoned on frequency, impact and persistence, and a concrete fix."
+  ]
+ },
+ {
+  "id": "B2",
+  "lecture": "L16",
+  "title": "The 'Buy Now!' chat agent",
+  "note": "Guide practice B2",
+  "prompt": "Your group's customer-service chat agent (M3) placed an order immediately when \"Buy Now!\" was tapped, with no review step, and the button stayed active afterward. Explain the user errors this design invites using the lecture's error vocabulary, and redesign it with at least two tools from L16.",
+  "model": [
+   "Errors invited: a motor or capture slip (a habitual or accidental tap places a real, charged order) and a mistake (users may believe Buy Now opens a review screen: a wrong model of the system). The still-active button invites a duplicate order.",
+   "Constraint: disable or remove the button once the order is placed, so a second order can't happen.",
+   "Recovery: add a review/confirm step with a total and Cancel, plus a short undo window (like Mail's 10-second unsend).",
+   "Signifier and feedback: a clear confirmation with an order number and status, shown within 0.1 s, then return the user to the home or options screen.",
+   "Heuristics: H5 error prevention, H3 user control and freedom, H1 visibility of system status."
+  ]
+ },
+ {
+  "id": "B3",
+  "lecture": "L4-5",
+  "title": "Interview questions",
+  "note": "Guide practice B3",
+  "prompt": "Write a semi-structured interview opening question and two probes for a needfinding study on how people contact customer support. Then rewrite these leading questions: (a) \"Don't you find phone menus frustrating?\" (b) \"Do you contact support by chat or email?\"",
+  "model": [
+   "Opening question: \"Tell me about the last time you needed help from a company's customer support.\"",
+   "Probes: \"What happened next?\" (sequence); \"What did you mean by 'it went nowhere'?\" (clarify). Probes must be neutral and must not suggest an answer.",
+   "(a) states an opinion and cues a negative answer. Better: \"Walk me through what happened the last time you called a support line.\"",
+   "(b) supplies the categories and leaves out phone, in-person, forums, and so on. Better: \"How, if at all, do you usually reach support?\"",
+   "Bonus: say why semi-structured fits: answers are comparable but there's still room for discovery."
+  ]
+ },
+ {
+  "id": "B4",
+  "lecture": "L6",
+  "title": "From quotes to needs",
+  "note": "Guide practice B4",
+  "prompt": "Interview quotes: P1 \"I waited 40 minutes on hold and gave up.\" P2 \"The bot kept looping me back to the FAQ.\" P3 \"I had to repeat my order number to three different agents.\" Walk through coding -> affinity mapping -> thematic analysis, and state two needs.",
+  "model": [
+   "Codes: P1-1 long-wait, P1-2 gave-up; P2-1 bot-loop, P2-2 no-human; P3-1 repeat-info, P3-2 handoffs.",
+   "Affinity clusters: \"support doesn't move me toward a resolution\" (long-wait, bot-loop, gave-up) and \"context is lost between channels\" (repeat-info, handoffs).",
+   "Themes, checked against the research question: (1) users abandon support when progress stalls; (2) users carry the burden of re-explaining.",
+   "Needs (verbs, not solutions): know that their issue is progressing toward a resolution; have their case context follow them across agents and channels.",
+   "Optional quantitative: 3/3 hit friction, and 2/3 abandoned or nearly did (use counts, not percentages)."
+  ]
+ },
+ {
+  "id": "B5",
+  "lecture": "L9-11",
+  "title": "Testing two prototypes",
+  "note": "Guide practice B5",
+  "prompt": "Your two M2 prototypes were tested with 5 participants. Describe the study design you'd use, how you'd write one task prompt, what you'd record, and how you'd decide what to fix first.",
+  "model": [
+   "Design: within-group (every participant tries both prototypes, which needs fewer people) with the order counterbalanced to cancel learning and fatigue effects.",
+   "Prompt: a scenario with context, no instructions, and no hidden help. For example \"Your headphones arrived broken. Get it sorted out,\" not \"Tap Returns, then Start return.\"",
+   "Roles and script: facilitator, computer, observer. Intro -> consent -> think-aloud -> background questions -> tasks -> outro. Tell them you're testing the interface, not them; pick a help policy for all sessions.",
+   "Record: success or fail against predefined criteria, errors (what, when, reaction), assists, and quotes.",
+   "Analysis: one row per attempt, group by task, merge incidents, and fix failure-causing problems first even if rarer. Report \"2/5\", not percentages, and back each change with evidence."
+  ]
+ },
+ {
+  "id": "X1",
+  "lecture": "L12",
+  "title": "Maria's postal code",
+  "note": "Extra practice built from the guide's L12 notes (not one of the guide's B1-B5)",
+  "prompt": "Maria enters an invalid postal code in a long form and presses Submit. A red error message appears at the very top of the page and she never notices it. Using what you know about perception, explain why, and give design rules that fix it.",
+  "model": [
+   "Concept: peripheral vision is weak. Only about 1% of the visual field (the fovea) is sharp; the periphery is low resolution and mainly picks up motion.",
+   "Applied: Maria is looking at the field / the button she just pressed, so an error far from it lands in her periphery and may never be seen. We also see what we expect, and she expects the form to have worked.",
+   "Fix: put the error message next to the field, where the user is looking.",
+   "More rules to quote: use multiple cues (colour plus icon plus text, since colour vision is limited); group related items (proximity: the message belongs to its field); keep layouts consistent and organized."
+  ]
+ },
+ {
+  "id": "X2",
+  "lecture": "L14-15",
+  "title": "A slow login screen",
+  "note": "Extra practice built from the guide's L14-15 notes and practice A1, A3, A12",
+  "prompt": "A login button is 40 px wide and 300 px from the cursor. The app's menu grew from 4 to 8 equally likely options. After clicking Submit, a spinner appears 3 seconds later. For each of the three facts, name the law or limit, say what it predicts, and give a design fix.",
+  "model": [
+   "Button: Fitts' law, T = a + b*log2(1 + D/W). ID = log2(1 + 300/40) = log2(8.5), about 3.1. Time depends on the D/W ratio, so halving the distance or doubling the width helps equally. Fix: make the target larger / closer, or put it at a screen edge (effective W is infinite).",
+   "Menu: Hick-Hyman law, T = a + b*log2(n). Going from 4 to 8 equally likely options adds a constant amount of time (one more doubling), it does not double it. Fix: keep options in the same place, put frequent options first, make them look like what they do.",
+   "Spinner: both the 0.1 s and the 1 s deadlines were missed. Nothing acknowledged the click within 0.1 s, and nothing finished or showed busy within 1 s, so users click again.",
+   "Fix for waiting: show a press state at once (0.1 s) and a spinner or progress within 1 s."
+  ]
+ },
+ {
+  "id": "X3",
+  "lecture": "L13",
+  "title": "Memory and the gradebook",
+  "note": "Extra practice built from the guide's L13 notes",
+  "prompt": "Explain the difference between working memory and long-term memory, and why \"recognition over recall\" follows from it. Then give four things an interface should do about memory limits, each with an example from lecture.",
+  "model": [
+   "Working memory holds things for the current task, about 4 items, and is volatile: new items, distractions or a task switch push old items out, and it is cleared when the task ends.",
+   "Long-term memory is very large but lossy: it keeps the gist and loses arbitrary detail (the false-memory 'sleep' demo). So recognition is easy and recall is hard: design so users don't have to remember.",
+   "Carry information for the user: freeze the header row in a gradebook. Chunk information: auto-format phone and card numbers; autocomplete.",
+   "Remind the user: Gmail nudges about unanswered emails. Clean up after the user: prompt to save before closing; auto-insert the closing bracket.",
+   "Recognition over recall: Netflix 'continue watching'; chat quick-reply options; Keynote showing each font in its own style."
+  ]
+ },
+ {
+  "id": "X4",
+  "lecture": "L18",
+  "title": "Two identical pages",
+  "note": "Extra practice built from the guide's L18 notes",
+  "prompt": "Two \"Book a study room\" pages look identical, but a blind student can use only one of them with a screen reader. Explain why using the WCAG principles, and list the concrete fixes. Then name one more check from each of the other three principles.",
+  "model": [
+   "Concept: Robust. Screen readers read the code, not the look, so two visually identical pages can sound completely different.",
+   "Applied: the tagged page reads 'heading level 1, Book a study room ... Floor plan: study rooms on 2nd floor, image'. The untagged one reads 'IMG_2041.img, image ... link, read more ... edit text, blank'.",
+   "Fixes: a real page title and heading tags, alt text on every image, labels on every field and button, descriptive link names (not 'read more').",
+   "Perceivable: never rely on colour alone; contrast 4.5:1 or higher; zoom to 200% without side-scrolling. Operable: everything works with the keyboard alone; large targets. Understandable: plain language, visible labels, good error messages.",
+   "Tools like WAVE are minimum checks; you still need to test with diverse users."
+  ]
+ }
+]

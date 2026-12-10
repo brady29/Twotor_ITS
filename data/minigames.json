@@ -1,0 +1,1895 @@
+{
+ "sorts": [
+  {
+   "id": "sort_gulfs",
+   "title": "Which gulf?",
+   "intro": "Norman's model has two gulfs. Sort each question or step into the gulf it belongs to.",
+   "layout": "row",
+   "bins": [
+    "Gulf of execution",
+    "Gulf of evaluation"
+   ],
+   "maxItems": 12,
+   "items": [
+    {
+     "text": "'How do I work this?'",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "'What can I do?'",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "'What happened?'",
+     "bin": 1,
+     "why": "Gulf of evaluation: 'What happened? Is this what I wanted?' Bridge: perceive -> interpret -> compare with the goal."
+    },
+    {
+     "text": "'Is this what I wanted?'",
+     "bin": 1,
+     "why": "Gulf of evaluation: 'What happened? Is this what I wanted?' Bridge: perceive -> interpret -> compare with the goal."
+    },
+    {
+     "text": "Form a goal",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "Form an intention",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "Specify the actions",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "Perform the actions",
+     "bin": 0,
+     "why": "Gulf of execution: 'How do I work this? What can I do?' Bridge: goal -> intention -> specify actions -> perform."
+    },
+    {
+     "text": "Perceive the state of the system",
+     "bin": 1,
+     "why": "Gulf of evaluation: 'What happened? Is this what I wanted?' Bridge: perceive -> interpret -> compare with the goal."
+    },
+    {
+     "text": "Interpret what you perceived",
+     "bin": 1,
+     "why": "Gulf of evaluation: 'What happened? Is this what I wanted?' Bridge: perceive -> interpret -> compare with the goal."
+    },
+    {
+     "text": "Compare the result with your goal",
+     "bin": 1,
+     "why": "Gulf of evaluation: 'What happened? Is this what I wanted?' Bridge: perceive -> interpret -> compare with the goal."
+    },
+    {
+     "text": "The step where slips (wrong actions) happen",
+     "bin": 0,
+     "why": "Slips happen at the perform step, which is the last step of the execution bridge."
+    }
+   ]
+  },
+  {
+   "id": "sort_mistake_slip",
+   "title": "Mistake or slip?",
+   "intro": "A mistake is wrong reasoning. A slip is a wrong action. Sort each case.",
+   "layout": "row",
+   "bins": [
+    "Mistake (wrong reasoning)",
+    "Slip (wrong action)"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "Wanting espresso from a drip coffee machine",
+     "bin": 0,
+     "why": "Wrong goal for this machine = wrong reasoning. Mistake = wrong reasoning: wrong goal or plan, misread signal, wrong conclusion, missed signal. The user's model of the system is wrong."
+    },
+    {
+     "text": "Pouring the coffee grounds into the carafe",
+     "bin": 1,
+     "why": "The plan was fine; the action went wrong. Slip = wrong action: the user understood the system but failed to operate it, often carelessly."
+    },
+    {
+     "text": "Your 7:00 alarm rings in the evening because you MISREAD the AM/PM toggle",
+     "bin": 0,
+     "why": "Misreading a signal is wrong reasoning, so it is a mistake (Quiz 11 trap)."
+    },
+    {
+     "text": "Your 7:00 alarm rings in the evening because you toggled PM BY ACCIDENT",
+     "bin": 1,
+     "why": "You knew what you wanted; the hand did the wrong thing. That is a slip (Quiz 11 trap)."
+    },
+    {
+     "text": "B-17 pilots pulling the gear lever instead of the identical flap lever beside it",
+     "bin": 1,
+     "why": "Fitts & Jones (1947): those 'pilot errors' were slips caused by the design. Chapanis fixed them with shape coding."
+    },
+    {
+     "text": "The user has the wrong goal or the wrong plan",
+     "bin": 0,
+     "why": "Mistake = wrong reasoning: wrong goal or plan, misread signal, wrong conclusion, missed signal. The user's model of the system is wrong."
+    },
+    {
+     "text": "The user misreads a signal",
+     "bin": 0,
+     "why": "Mistake = wrong reasoning: wrong goal or plan, misread signal, wrong conclusion, missed signal. The user's model of the system is wrong."
+    },
+    {
+     "text": "The user draws the wrong conclusion",
+     "bin": 0,
+     "why": "Mistake = wrong reasoning: wrong goal or plan, misread signal, wrong conclusion, missed signal. The user's model of the system is wrong."
+    },
+    {
+     "text": "The user's model of the system is wrong",
+     "bin": 0,
+     "why": "Mistake = wrong reasoning: wrong goal or plan, misread signal, wrong conclusion, missed signal. The user's model of the system is wrong."
+    },
+    {
+     "text": "The user understood the system but failed to operate it",
+     "bin": 1,
+     "why": "Slip = wrong action: the user understood the system but failed to operate it, often carelessly."
+    },
+    {
+     "text": "A careless wrong action",
+     "bin": 1,
+     "why": "Slip = wrong action: the user understood the system but failed to operate it, often carelessly."
+    },
+    {
+     "text": "Can happen in BOTH gulfs",
+     "bin": 0,
+     "why": "Mistakes can happen in the gulf of execution or evaluation (Quiz 6: 'both'). Slips happen at the perform step."
+    },
+    {
+     "text": "Happens at the 'perform' step",
+     "bin": 1,
+     "why": "Slips are wrong actions, so they happen at the perform step of the execution bridge."
+    },
+    {
+     "text": "Fix is harder: usually a redesign, clearer information, or training",
+     "bin": 0,
+     "why": "Mistakes come from misunderstanding, so they usually need a redesign, clearer information, or training."
+    },
+    {
+     "text": "Often fixed with better UI: spacing, layout, highlights, constraints, undo",
+     "bin": 1,
+     "why": "Slips are often fixed by a better UI: spacing, layout, highlights, constraints, undo."
+    },
+    {
+     "text": "A clearer label mostly prevents this",
+     "bin": 0,
+     "why": "A clearer label mostly prevents mistakes (Quiz 11 trap). It gives correct information; it does not stop a careless hand."
+    }
+   ]
+  },
+  {
+   "id": "sort_views",
+   "title": "Six views of interaction",
+   "intro": "Hornbaek & Oulasvirta (2017): six views of interaction, each with its own way to measure. The definition you pick decides what you measure.",
+   "layout": "row",
+   "bins": [
+    "Dialogue",
+    "Transmission",
+    "Tool use",
+    "Optimal behaviour",
+    "Experience",
+    "Control"
+   ],
+   "maxItems": 8,
+   "items": [
+    {
+     "text": "Measured by the turns taken",
+     "bin": 0,
+     "why": "Dialogue view: interaction is a conversation, measured in turns taken."
+    },
+    {
+     "text": "Signal lost in noise",
+     "bin": 1,
+     "why": "Transmission view: did the message get through, or was the signal lost in noise?"
+    },
+    {
+     "text": "The ATM did not register your card",
+     "bin": 1,
+     "why": "Transmission: the signal never got through (Quiz 1 example)."
+    },
+    {
+     "text": "'Did the change happen?'",
+     "bin": 2,
+     "why": "Tool-use view: you used the tool; did the change happen?"
+    },
+    {
+     "text": "Effort adapted to the goal",
+     "bin": 3,
+     "why": "Optimal-behaviour view: people adapt their effort to the goal."
+    },
+    {
+     "text": "Using Ctrl+C or autofill",
+     "bin": 3,
+     "why": "Optimal behaviour: shortcuts like Ctrl+C or autofill adapt effort to the goal."
+    },
+    {
+     "text": "Ratings and feelings",
+     "bin": 4,
+     "why": "Experience view: measured with ratings and feelings."
+    },
+    {
+     "text": "Correcting until the gap to the goal closes",
+     "bin": 5,
+     "why": "Control view: keep correcting until the gap to the goal closes."
+    }
+   ]
+  },
+  {
+   "id": "sort_needs",
+   "title": "The needs 2x2",
+   "intro": "Is the user AWARE of the need, and is the need MET? Drop each card into the right square.",
+   "layout": "grid2x2",
+   "bins": [
+    "Satisfied need",
+    "Pain point",
+    "Latent-satisfied need",
+    "Latent need"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "Ctrl+Z works",
+     "bin": 0,
+     "why": "Aware + met = satisfied need."
+    },
+    {
+     "text": "Wants a custom shortcut but can't make one",
+     "bin": 1,
+     "why": "Aware + unmet = pain point."
+    },
+    {
+     "text": "ABS brakes: noticed only if they disappear",
+     "bin": 2,
+     "why": "Unaware + met = latent-satisfied need."
+    },
+    {
+     "text": "Repeats the same 6-click sequence every day and accepts it",
+     "bin": 3,
+     "why": "Unaware + unmet = latent need."
+    },
+    {
+     "text": "The user is aware of it, and it is met",
+     "bin": 0,
+     "why": "Aware + met = satisfied need."
+    },
+    {
+     "text": "The user is aware of it, and it is NOT met",
+     "bin": 1,
+     "why": "Aware + unmet = pain point."
+    },
+    {
+     "text": "The user is unaware of it, and it is met",
+     "bin": 2,
+     "why": "Unaware + met = latent-satisfied need."
+    },
+    {
+     "text": "The user is unaware of it, and it is NOT met",
+     "bin": 3,
+     "why": "Unaware + unmet = latent need."
+    },
+    {
+     "text": "Unmet, and self-report will not surface it: you have to observe",
+     "bin": 3,
+     "why": "Observation finds latent needs because it does not rely on self-report (Quiz 4)."
+    },
+    {
+     "text": "Unmet, and users will tell you about it in an interview or survey",
+     "bin": 1,
+     "why": "Interviews and surveys rely on self-report, so they mostly surface needs users are aware of. Aware + unmet = pain point."
+    }
+   ]
+  },
+  {
+   "id": "sort_methods",
+   "title": "Needfinding methods",
+   "intro": "Match each strength, weakness or example to its needfinding method. Seven bins: use keys 1-7 or the mouse.",
+   "layout": "row",
+   "bins": [
+    "Structured interview",
+    "Unstructured interview",
+    "Semi-structured interview",
+    "Survey",
+    "Controlled observation",
+    "Naturalistic observation",
+    "Contextual inquiry"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "Easy to plan and answers are comparable, but rigid and bad for discovery",
+     "bin": 0,
+     "why": "Structured interview: easy to plan, comparable; rigid, bad for discovery."
+    },
+    {
+     "text": "You only learn what you asked",
+     "bin": 0,
+     "why": "Structured interview: you only learn what you asked."
+    },
+    {
+     "text": "The participant sets the topics: good for discovery",
+     "bin": 1,
+     "why": "Unstructured interview: discovery; the participant sets the topics."
+    },
+    {
+     "text": "Depends on interviewer skill; hard to compare or time",
+     "bin": 1,
+     "why": "Unstructured interview: depends on interviewer skill; hard to compare or time."
+    },
+    {
+     "text": "A script plus neutral probes",
+     "bin": 2,
+     "why": "Semi-structured = script + neutral probes."
+    },
+    {
+     "text": "Comparable AND allows some discovery",
+     "bin": 2,
+     "why": "Semi-structured: comparable and allows some discovery."
+    },
+    {
+     "text": "Bad probes can lead; slower to analyze",
+     "bin": 2,
+     "why": "Semi-structured weaknesses: bad probes can lead; slower to analyze."
+    },
+    {
+     "text": "Scalable, no interviewer, good for confirmation",
+     "bin": 3,
+     "why": "Survey: scalable; no interviewer; good for confirmation."
+    },
+    {
+     "text": "Shallow, no discovery, and you need hundreds of respondents",
+     "bin": 3,
+     "why": "Survey: shallow, no discovery, self-report. Use hundreds for surveys."
+    },
+    {
+     "text": "A driving simulator: reproducible, clean, comparable data",
+     "bin": 4,
+     "why": "Controlled observation: reproducible and systematic; clean, comparable data."
+    },
+    {
+     "text": "Not natural; Hawthorne effect (people act differently when watched)",
+     "bin": 4,
+     "why": "Controlled observation: not natural; Hawthorne effect."
+    },
+    {
+     "text": "SHRP2: 3,500 drivers, 2 PB of data, $50M, because crashes are rare",
+     "bin": 5,
+     "why": "Naturalistic observation: ecologically valid, but needs many subjects and is costly."
+    },
+    {
+     "text": "Ecologically valid and finds new issues, but not controlled",
+     "bin": 5,
+     "why": "Naturalistic observation: ecologically valid; finds new issues; not controlled."
+    },
+    {
+     "text": "Observe while they talk you through it: shows real reasoning and workarounds",
+     "bin": 6,
+     "why": "Contextual inquiry: observe while they talk you through it."
+    },
+    {
+     "text": "Not for confidential, very long, in-the-head or non-interruptible tasks (surgery)",
+     "bin": 6,
+     "why": "Contextual inquiry does not fit confidential, very long, in-the-head or non-interruptible tasks."
+    }
+   ]
+  },
+  {
+   "id": "sort_leading",
+   "title": "Leading or neutral?",
+   "intro": "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion. Sort each interview question.",
+   "layout": "row",
+   "bins": [
+    "Leading question",
+    "Neutral question"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "'Was there a problem with the fit?'",
+     "bin": 0,
+     "why": "It assumes/cues an answer. Better: 'What led you to return it?'"
+    },
+    {
+     "text": "'What led you to return it?'",
+     "bin": 1,
+     "why": "Open and neutral: it does not suggest an answer."
+    },
+    {
+     "text": "'Don't you find phone menus frustrating?'",
+     "bin": 0,
+     "why": "It states an opinion and cues a negative answer."
+    },
+    {
+     "text": "'Walk me through what happened the last time you called a support line.'",
+     "bin": 1,
+     "why": "Neutral: asks for the story without suggesting how it went."
+    },
+    {
+     "text": "'Do you contact support by chat or email?'",
+     "bin": 0,
+     "why": "It supplies the categories and leaves out phone, in-person, forums, and so on."
+    },
+    {
+     "text": "'How, if at all, do you usually reach support?'",
+     "bin": 1,
+     "why": "Neutral: no categories supplied."
+    },
+    {
+     "text": "'Tell me about the last time you needed help from a company's customer support.'",
+     "bin": 1,
+     "why": "A good semi-structured opening question: open and neutral."
+    },
+    {
+     "text": "Probe: 'What happened next?'",
+     "bin": 1,
+     "why": "A neutral probe (sequence). Probes must not suggest an answer."
+    },
+    {
+     "text": "Probe: 'What did you mean by \"it went nowhere\"?'",
+     "bin": 1,
+     "why": "A neutral probe (clarify). Probes must not suggest an answer."
+    },
+    {
+     "text": "A question that asks about only one side",
+     "bin": 0,
+     "why": "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion."
+    },
+    {
+     "text": "A question that reveals your own opinion",
+     "bin": 0,
+     "why": "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion."
+    },
+    {
+     "text": "A question that supplies the answer categories",
+     "bin": 0,
+     "why": "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion."
+    }
+   ]
+  },
+  {
+   "id": "sort_analysis",
+   "title": "Which analysis step?",
+   "intro": "Coding -> affinity mapping -> thematic analysis -> (then) quantitative analysis. Sort each activity into its step.",
+   "layout": "row",
+   "bins": [
+    "Coding",
+    "Affinity mapping",
+    "Thematic analysis",
+    "Quantitative analysis"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "Put short labels on the data",
+     "bin": 0,
+     "why": "Coding: put short labels on data."
+    },
+    {
+     "text": "Keep an ID for each quote, like P2-3",
+     "bin": 0,
+     "why": "Coding: keep an ID for each quote (P2-3)."
+    },
+    {
+     "text": "Keep a codebook: name, definition, rule",
+     "bin": 0,
+     "why": "Coding: keep a codebook (name, definition, rule)."
+    },
+    {
+     "text": "Labels come bottom-up (from the data) or top-down (from theory)",
+     "bin": 0,
+     "why": "Codes come bottom-up or top-down, usually a mix."
+    },
+    {
+     "text": "P1-1 long-wait, P1-2 gave-up",
+     "bin": 0,
+     "why": "These are codes: short labels with quote IDs."
+    },
+    {
+     "text": "Cluster labels by meaning, not by participant or question",
+     "bin": 1,
+     "why": "Affinity mapping: cluster labels by meaning."
+    },
+    {
+     "text": "Walk the wall: merge, split, clone",
+     "bin": 1,
+     "why": "Affinity mapping: cluster -> walk the wall (merge, split, clone) -> name each cluster with a sentence."
+    },
+    {
+     "text": "Name each cluster with a sentence",
+     "bin": 1,
+     "why": "Affinity mapping ends by naming each cluster with a sentence."
+    },
+    {
+     "text": "Cluster: 'context is lost between channels' (repeat-info, handoffs)",
+     "bin": 1,
+     "why": "A named cluster of codes is the output of affinity mapping."
+    },
+    {
+     "text": "Check against the research question",
+     "bin": 2,
+     "why": "Thematic analysis: assign themes to clusters and check them against the research question."
+    },
+    {
+     "text": "Turn themes into needs",
+     "bin": 2,
+     "why": "Thematic analysis turns themes into needs."
+    },
+    {
+     "text": "The step that identifies needs",
+     "bin": 2,
+     "why": "Thematic analysis is the step that identifies needs (Quiz 6, 58%)."
+    },
+    {
+     "text": "Ask: can the need be phrased as a verb?",
+     "bin": 2,
+     "why": "Thematic analysis: what were they trying to do, what was missing, can the need be phrased as a verb?"
+    },
+    {
+     "text": "Theme: 'users carry the burden of re-explaining'",
+     "bin": 2,
+     "why": "A theme assigned to a cluster is thematic analysis."
+    },
+    {
+     "text": "Only estimates frequency or severity",
+     "bin": 3,
+     "why": "Quantitative analysis comes after and only estimates frequency or severity."
+    },
+    {
+     "text": "'3/3 couldn't tell what was happening'",
+     "bin": 3,
+     "why": "A count like 3/3 is quantitative: it estimates frequency."
+    }
+   ]
+  },
+  {
+   "id": "sort_requirements",
+   "title": "Outcome or solution?",
+   "intro": "Needs and requirements describe the outcome (verbs). Solutions name an implementation (nouns). Sort each line.",
+   "layout": "row",
+   "bins": [
+    "Need / requirement (the outcome)",
+    "Solution (an implementation)"
+   ],
+   "maxItems": 11,
+   "items": [
+    {
+     "text": "Changes are available",
+     "bin": 0,
+     "why": "A requirement states the starting condition and desired outcome WITHOUT implementation details."
+    },
+    {
+     "text": "A recovery button",
+     "bin": 1,
+     "why": "A button is an implementation. A requirement states the starting condition and desired outcome WITHOUT implementation details."
+    },
+    {
+     "text": "Previous changes are available after a restart",
+     "bin": 0,
+     "why": "A requirement states the starting condition and desired outcome WITHOUT implementation details."
+    },
+    {
+     "text": "A 'restore' button",
+     "bin": 1,
+     "why": "A solution, not a requirement (Quiz 5, 48%)."
+    },
+    {
+     "text": "An index of changes",
+     "bin": 1,
+     "why": "A solution: it names a thing to build."
+    },
+    {
+     "text": "A Dropbox backup link",
+     "bin": 1,
+     "why": "A solution: it names a specific implementation."
+    },
+    {
+     "text": "'I need dark mode'",
+     "bin": 1,
+     "why": "Dark mode is a solution. The need is 'read at night without being blinded'."
+    },
+    {
+     "text": "Read at night without being blinded",
+     "bin": 0,
+     "why": "Needs are verbs, solutions are nouns. If users name a thing, ask what they are trying to do."
+    },
+    {
+     "text": "Save work to return to it later",
+     "bin": 0,
+     "why": "A need phrased as a verb: 'they fail when work isn't saved' becomes 'save work to return to it later'."
+    },
+    {
+     "text": "Know that their issue is progressing toward a resolution",
+     "bin": 0,
+     "why": "Needs are verbs, solutions are nouns. If users name a thing, ask what they are trying to do."
+    },
+    {
+     "text": "Have their case context follow them across agents and channels",
+     "bin": 0,
+     "why": "Needs are verbs, solutions are nouns. If users name a thing, ask what they are trying to do."
+    }
+   ]
+  },
+  {
+   "id": "sort_prototype_diff",
+   "title": "A real prototype difference?",
+   "intro": "Your two prototypes must differ in how users do the task. Which differences count?",
+   "layout": "row",
+   "bins": [
+    "Counts as a real difference",
+    "Does not count"
+   ],
+   "maxItems": 7,
+   "items": [
+    {
+     "text": "A different interaction style",
+     "bin": 0,
+     "why": "M2's two prototypes must differ in HOW users do the task: interaction style, device, or information structure."
+    },
+    {
+     "text": "A different device",
+     "bin": 0,
+     "why": "M2's two prototypes must differ in HOW users do the task: interaction style, device, or information structure."
+    },
+    {
+     "text": "A different information structure",
+     "bin": 0,
+     "why": "M2's two prototypes must differ in HOW users do the task: interaction style, device, or information structure."
+    },
+    {
+     "text": "Different colours",
+     "bin": 1,
+     "why": "Colours, fonts, rearranged elements, or renamed buttons don't count as a different prototype."
+    },
+    {
+     "text": "Different fonts",
+     "bin": 1,
+     "why": "Colours, fonts, rearranged elements, or renamed buttons don't count as a different prototype."
+    },
+    {
+     "text": "The same elements, rearranged",
+     "bin": 1,
+     "why": "Colours, fonts, rearranged elements, or renamed buttons don't count as a different prototype."
+    },
+    {
+     "text": "Renamed buttons",
+     "bin": 1,
+     "why": "Colours, fonts, rearranged elements, or renamed buttons don't count as a different prototype."
+    }
+   ]
+  },
+  {
+   "id": "sort_paper",
+   "title": "What can paper test?",
+   "intro": "Paper (low-fi) prototypes are fast and cheap, but they cannot test everything.",
+   "layout": "row",
+   "bins": [
+    "Paper is GOOD for testing",
+    "Paper is NOT good for testing"
+   ],
+   "maxItems": 9,
+   "items": [
+    {
+     "text": "The concept",
+     "bin": 0,
+     "why": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology, and screen contents."
+    },
+    {
+     "text": "Missing features",
+     "bin": 0,
+     "why": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology, and screen contents."
+    },
+    {
+     "text": "Navigation and flow",
+     "bin": 0,
+     "why": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology, and screen contents."
+    },
+    {
+     "text": "Terminology",
+     "bin": 0,
+     "why": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology, and screen contents."
+    },
+    {
+     "text": "Screen contents",
+     "bin": 0,
+     "why": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology, and screen contents."
+    },
+    {
+     "text": "Look and feel",
+     "bin": 1,
+     "why": "Paper prototypes are NOT good for look, feel and efficiency, response time, or natural exploration."
+    },
+    {
+     "text": "Efficiency",
+     "bin": 1,
+     "why": "Paper prototypes are NOT good for look, feel and efficiency, response time, or natural exploration."
+    },
+    {
+     "text": "Response time",
+     "bin": 1,
+     "why": "Paper prototypes are NOT good for look, feel and efficiency, response time, or natural exploration."
+    },
+    {
+     "text": "Natural exploration",
+     "bin": 1,
+     "why": "Paper prototypes are NOT good for look, feel and efficiency, response time, or natural exploration."
+    }
+   ]
+  },
+  {
+   "id": "sort_within_between",
+   "title": "Within or between?",
+   "intro": "Two ways to compare two designs in a user study. Sort each property.",
+   "layout": "row",
+   "bins": [
+    "Within-group",
+    "Between-group"
+   ],
+   "maxItems": 9,
+   "items": [
+    {
+     "text": "Each person tries both designs",
+     "bin": 0,
+     "why": "Within-group: each person tries both designs. Fewer people, but learning and fatigue order effects, so counterbalance the order."
+    },
+    {
+     "text": "Each person tries one design",
+     "bin": 1,
+     "why": "Between-group: each person tries one design. Needs more people, and group differences can bias results."
+    },
+    {
+     "text": "Needs fewer people",
+     "bin": 0,
+     "why": "Within-group: each person tries both designs. Fewer people, but learning and fatigue order effects, so counterbalance the order."
+    },
+    {
+     "text": "Needs more people",
+     "bin": 1,
+     "why": "Between-group: each person tries one design. Needs more people, and group differences can bias results."
+    },
+    {
+     "text": "Suffers learning and fatigue order effects",
+     "bin": 0,
+     "why": "Within-group: each person tries both designs. Fewer people, but learning and fatigue order effects, so counterbalance the order."
+    },
+    {
+     "text": "You must counterbalance the order",
+     "bin": 0,
+     "why": "Within-group: each person tries both designs. Fewer people, but learning and fatigue order effects, so counterbalance the order."
+    },
+    {
+     "text": "Group differences can bias the results",
+     "bin": 1,
+     "why": "Between-group: each person tries one design. Needs more people, and group differences can bias results."
+    },
+    {
+     "text": "The right choice with only 6 participants",
+     "bin": 0,
+     "why": "Within-group needs fewer people (Quiz 7)."
+    },
+    {
+     "text": "Two prototypes, 5 participants",
+     "bin": 0,
+     "why": "Within-group with the order counterbalanced: every participant tries both prototypes."
+    }
+   ]
+  },
+  {
+   "id": "sort_prompts",
+   "title": "Task prompt check",
+   "intro": "A usability-test prompt should be a scenario, not instructions, with no hidden help.",
+   "layout": "row",
+   "bins": [
+    "Good task prompt",
+    "Bad task prompt"
+   ],
+   "maxItems": 8,
+   "items": [
+    {
+     "text": "'Use e-Transfer to send $20 to Alex.'",
+     "bin": 1,
+     "why": "Hidden help: it uses the UI's own label and tells them what to do."
+    },
+    {
+     "text": "'You owe Alex $20 for dinner. Pay them back.'",
+     "bin": 0,
+     "why": "A scenario with context and no instructions."
+    },
+    {
+     "text": "'Your headphones arrived broken. Get it sorted out.'",
+     "bin": 0,
+     "why": "A scenario with context, no instructions and no hidden help."
+    },
+    {
+     "text": "'Tap Returns, then Start return.'",
+     "bin": 1,
+     "why": "These are instructions using the UI's labels."
+    },
+    {
+     "text": "Gives a scenario and context",
+     "bin": 0,
+     "why": "Good prompts give a scenario and context, let users choose details, and give no instructions."
+    },
+    {
+     "text": "Lets users choose the details",
+     "bin": 0,
+     "why": "Good prompts give a scenario and context, let users choose details, and give no instructions."
+    },
+    {
+     "text": "Gives step-by-step instructions",
+     "bin": 1,
+     "why": "Bad prompts give instructions or hidden help (using the UI's own labels)."
+    },
+    {
+     "text": "Uses the UI's own labels",
+     "bin": 1,
+     "why": "That is hidden help. Bad prompts give instructions or hidden help (using the UI's own labels)."
+    }
+   ]
+  },
+  {
+   "id": "sort_gestalt",
+   "title": "Gestalt laws",
+   "intro": "Perception is holistic: we see shapes, not separate lines. Match each description or lecture example to its Gestalt law.",
+   "layout": "row",
+   "bins": [
+    "Proximity",
+    "Similarity",
+    "Continuity",
+    "Closure",
+    "Symmetry",
+    "Figure / ground"
+   ],
+   "maxItems": 12,
+   "items": [
+    {
+     "text": "Group items that are close together",
+     "bin": 0,
+     "why": "Proximity: we group items that are close together."
+    },
+    {
+     "text": "Spacing groups form fields and toolbar buttons",
+     "bin": 0,
+     "why": "Proximity: spacing creates the groups."
+    },
+    {
+     "text": "Treat items that look alike as the same kind",
+     "bin": 1,
+     "why": "Similarity: items that look alike are seen as the same kind."
+    },
+    {
+     "text": "Unread emails are bold, read ones are not",
+     "bin": 1,
+     "why": "Similarity (Gmail example): same look = same kind."
+    },
+    {
+     "text": "See continuous forms, not segments",
+     "bin": 2,
+     "why": "Continuity: we see continuous forms, not segments."
+    },
+    {
+     "text": "Truncated messages seem to continue off screen",
+     "bin": 2,
+     "why": "Continuity (Gmail example)."
+    },
+    {
+     "text": "Complete open figures into wholes",
+     "bin": 3,
+     "why": "Closure: we complete open figures into wholes."
+    },
+    {
+     "text": "A partly hidden key or icon reads as whole",
+     "bin": 3,
+     "why": "Closure: the hidden part is filled in."
+    },
+    {
+     "text": "Simplify scenes into symmetric shapes",
+     "bin": 4,
+     "why": "Symmetry: we simplify scenes into symmetric shapes."
+    },
+    {
+     "text": "Overlapping brackets read as pairs",
+     "bin": 4,
+     "why": "Symmetry: [ ] and { } read as pairs."
+    },
+    {
+     "text": "Split a scene into foreground and background",
+     "bin": 5,
+     "why": "Figure/ground: we split a scene into foreground and background."
+    },
+    {
+     "text": "The white active tab looks in front of the grey tabs",
+     "bin": 5,
+     "why": "Figure/ground (Gmail example)."
+    }
+   ]
+  },
+  {
+   "id": "sort_vision_guides",
+   "title": "What guides vision?",
+   "intro": "Vision is guided by four things: innate biases (Gestalt), experience, context, and task.",
+   "layout": "row",
+   "bins": [
+    "Innate biases (Gestalt)",
+    "Experience",
+    "Context",
+    "Task"
+   ],
+   "maxItems": 6,
+   "items": [
+    {
+     "text": "We look for structure",
+     "bin": 0,
+     "why": "Innate biases: we look for structure, which is Gestalt."
+    },
+    {
+     "text": "A button was in one place on the previous screen, so users expect it there with the same function",
+     "bin": 1,
+     "why": "Experience: keep things consistent."
+    },
+    {
+     "text": "Calculator and phone keypads put the digits in different orders, yet people adapt to each",
+     "bin": 2,
+     "why": "Context: the same thing looks different depending on what is around it."
+    },
+    {
+     "text": "The same thing looks different depending on what is around it",
+     "bin": 2,
+     "why": "That is context."
+    },
+    {
+     "text": "Our goals filter what we notice",
+     "bin": 3,
+     "why": "Task: our goals filter what we notice."
+    },
+    {
+     "text": "Design rule: keep layouts consistent",
+     "bin": 1,
+     "why": "Experience: users expect things where they were before."
+    }
+   ]
+  },
+  {
+   "id": "sort_memory_principles",
+   "title": "What should the interface do?",
+   "intro": "Design so users don't have to remember. Match each lecture example to its memory principle.",
+   "layout": "row",
+   "bins": [
+    "Carry information for the user",
+    "Chunk information",
+    "Remind the user",
+    "Clean up after the user",
+    "Recognition over recall"
+   ],
+   "maxItems": 9,
+   "items": [
+    {
+     "text": "Freeze the header row in a gradebook so labels stay visible while scrolling",
+     "bin": 0,
+     "why": "Carry information: the interface holds the column labels so working memory doesn't have to."
+    },
+    {
+     "text": "Auto-format phone and card numbers as the user types",
+     "bin": 1,
+     "why": "Chunk information: grouped digits are fewer items to hold."
+    },
+    {
+     "text": "Autocomplete",
+     "bin": 1,
+     "why": "The lecture lists autocomplete under 'chunk information'."
+    },
+    {
+     "text": "Gmail nudges about emails you haven't replied to",
+     "bin": 2,
+     "why": "Remind the user."
+    },
+    {
+     "text": "Prompt to save before closing",
+     "bin": 3,
+     "why": "Clean up after the user."
+    },
+    {
+     "text": "Auto-insert the closing bracket",
+     "bin": 3,
+     "why": "Clean up after the user."
+    },
+    {
+     "text": "Netflix 'continue watching'",
+     "bin": 4,
+     "why": "Recognition over recall: show it instead of making users remember it."
+    },
+    {
+     "text": "Chat quick-reply options",
+     "bin": 4,
+     "why": "Recognition over recall: the options are shown."
+    },
+    {
+     "text": "Keynote shows each font rendered in its own style",
+     "bin": 4,
+     "why": "Recognition over recall: you recognize the font instead of recalling its name."
+    }
+   ]
+  },
+  {
+   "id": "sort_wm_ltm",
+   "title": "Working or long-term memory?",
+   "intro": "Working memory is small and volatile. Long-term memory is large and lossy.",
+   "layout": "row",
+   "bins": [
+    "Working memory",
+    "Long-term memory"
+   ],
+   "maxItems": 12,
+   "items": [
+    {
+     "text": "Holds things for the current task: the goal, what's done, what's next",
+     "bin": 0,
+     "why": "Working memory: about 4 items (the focus of attention), volatile, cleared when the task ends. Searchlights pointed at a few items."
+    },
+    {
+     "text": "Holds everything you know",
+     "bin": 1,
+     "why": "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail. A dark warehouse full of stuff."
+    },
+    {
+     "text": "Capacity of about 4 items",
+     "bin": 0,
+     "why": "Working memory: about 4 items (the focus of attention), volatile, cleared when the task ends. Searchlights pointed at a few items."
+    },
+    {
+     "text": "Very large capacity",
+     "bin": 1,
+     "why": "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail. A dark warehouse full of stuff."
+    },
+    {
+     "text": "Volatile: new items, distractions or a task switch push old items out",
+     "bin": 0,
+     "why": "Working memory: about 4 items (the focus of attention), volatile, cleared when the task ends. Searchlights pointed at a few items."
+    },
+    {
+     "text": "Lossy: keeps the gist, loses arbitrary detail",
+     "bin": 1,
+     "why": "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail. A dark warehouse full of stuff."
+    },
+    {
+     "text": "Metaphor: searchlights pointed at a few items",
+     "bin": 0,
+     "why": "Working memory: about 4 items (the focus of attention), volatile, cleared when the task ends. Searchlights pointed at a few items."
+    },
+    {
+     "text": "Metaphor: a dark warehouse full of stuff",
+     "bin": 1,
+     "why": "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail. A dark warehouse full of stuff."
+    },
+    {
+     "text": "Cleared when the task ends",
+     "bin": 0,
+     "why": "Working memory: about 4 items (the focus of attention), volatile, cleared when the task ends. Searchlights pointed at a few items."
+    },
+    {
+     "text": "Doing 17 + 26 wipes out the row of numbers you just saw",
+     "bin": 0,
+     "why": "Interference demo: task switching hurts working memory."
+    },
+    {
+     "text": "'Remembering' the word SLEEP that was never on the list",
+     "bin": 1,
+     "why": "False-memory demo: long-term memory keeps concepts, not details."
+    },
+    {
+     "text": "Keeps concepts, not details",
+     "bin": 1,
+     "why": "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail. A dark warehouse full of stuff."
+    }
+   ]
+  },
+  {
+   "id": "sort_action_laws",
+   "title": "Decide, move, or wait?",
+   "intro": "Every interaction has three stages, each with its own law: perceive + decide (Hick-Hyman), move (Fitts), wait (the 0.1 / 1 / 10 s limits).",
+   "layout": "row",
+   "bins": [
+    "Decide (Hick-Hyman)",
+    "Move (Fitts)",
+    "Wait (0.1 / 1 / 10 s)"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "T = a + b * log2(n)",
+     "bin": 0,
+     "why": "Hick-Hyman: n = number of equally likely options."
+    },
+    {
+     "text": "T = a + b * log2(1 + D/W)",
+     "bin": 1,
+     "why": "Fitts: D = distance to the target's centre, W = width along the direction of movement."
+    },
+    {
+     "text": "Reaction time",
+     "bin": 0,
+     "why": "Perceive + decide = reaction time (Hick-Hyman)."
+    },
+    {
+     "text": "Movement time",
+     "bin": 1,
+     "why": "Move = movement time (Fitts)."
+    },
+    {
+     "text": "Index of difficulty",
+     "bin": 1,
+     "why": "ID = log2(1 + D/W) is Fitts' index of difficulty."
+    },
+    {
+     "text": "Put frequent options first",
+     "bin": 0,
+     "why": "Design for deciding: frequent options first."
+    },
+    {
+     "text": "Keep options in the same place (practice removes search)",
+     "bin": 0,
+     "why": "Design for deciding."
+    },
+    {
+     "text": "Make options look like what they do",
+     "bin": 0,
+     "why": "Design for deciding: natural mapping makes choosing faster."
+    },
+    {
+     "text": "Make the whole target clickable",
+     "bin": 1,
+     "why": "Design for pointing: large targets."
+    },
+    {
+     "text": "Leave space between targets (Send far from Trash)",
+     "bin": 1,
+     "why": "Design for pointing: spacing prevents wrong hits."
+    },
+    {
+     "text": "Screen edges and corners are easiest to hit",
+     "bin": 1,
+     "why": "Fitts: the cursor stops at the edge, so effective W is infinite and ID -> 0."
+    },
+    {
+     "text": "Show a spinner or progress",
+     "bin": 2,
+     "why": "1 s limit: finish, or show the system is busy."
+    },
+    {
+     "text": "Show a button press state or echo the input",
+     "bin": 2,
+     "why": "0.1 s limit: show the action was received."
+    },
+    {
+     "text": "Keep steps short and help users recover from interruptions",
+     "bin": 2,
+     "why": "10 s limit: how long we can hold a step in working memory."
+    },
+    {
+     "text": "Fixed human limits that practice doesn't change",
+     "bin": 2,
+     "why": "The 3 deadlines are fixed limits."
+    }
+   ]
+  },
+  {
+   "id": "sort_slip_types",
+   "title": "Types of slips",
+   "intro": "Capture, mode, or motor? Slips are wrong actions.",
+   "layout": "row",
+   "bins": [
+    "Capture slip",
+    "Mode slip",
+    "Motor slip"
+   ],
+   "maxItems": 7,
+   "items": [
+    {
+     "text": "An automatic habit takes over a familiar sequence",
+     "bin": 0,
+     "why": "Capture slip: the habit captures the action."
+    },
+    {
+     "text": "Enter means 'new line' in email, so you send half-finished chat messages",
+     "bin": 0,
+     "why": "Capture slip: the email habit takes over in chat."
+    },
+    {
+     "text": "The system isn't in the state you expected",
+     "bin": 1,
+     "why": "Mode slip."
+    },
+    {
+     "text": "Typing a search with the wrong keyboard language set",
+     "bin": 1,
+     "why": "Mode slip: the keyboard was in a different mode than you thought."
+    },
+    {
+     "text": "The hand doesn't do what you intended",
+     "bin": 2,
+     "why": "Motor slip."
+    },
+    {
+     "text": "Hitting Cmd+Q (quit app) instead of Cmd+W (close window)",
+     "bin": 2,
+     "why": "Motor slip: neighbouring keys."
+    },
+    {
+     "text": "Hitting Trash because it sits right next to Archive",
+     "bin": 2,
+     "why": "Motor slip: neighbouring targets."
+    }
+   ]
+  },
+  {
+   "id": "sort_mistake_types",
+   "title": "Types of mistakes",
+   "intro": "Rule-based, knowledge-based, or memory-lapse? Mistakes are wrong reasoning.",
+   "layout": "row",
+   "bins": [
+    "Rule-based mistake",
+    "Knowledge-based mistake",
+    "Memory-lapse mistake"
+   ],
+   "maxItems": 7,
+   "items": [
+    {
+     "text": "Applying a familiar rule in the wrong situation",
+     "bin": 0,
+     "why": "Rule-based mistake."
+    },
+    {
+     "text": "Switching OS: the red button closes only the window on macOS, but the app on Windows",
+     "bin": 0,
+     "why": "Rule-based: your old rule is wrong on the new system."
+    },
+    {
+     "text": "Reasoning from incomplete information in a new situation",
+     "bin": 1,
+     "why": "Knowledge-based mistake."
+    },
+    {
+     "text": "'If I delete the cloud copy, does the local copy go too?'",
+     "bin": 1,
+     "why": "Knowledge-based: you have to guess from incomplete information."
+    },
+    {
+     "text": "Guessing whether a webcam is under Accessories or Peripherals",
+     "bin": 1,
+     "why": "Knowledge-based: incomplete information about the grouping."
+    },
+    {
+     "text": "Forgetting the plan after an interruption",
+     "bin": 2,
+     "why": "Memory-lapse mistake."
+    },
+    {
+     "text": "Answering the same email twice",
+     "bin": 2,
+     "why": "Memory-lapse: you forgot you had already done it."
+    }
+   ]
+  },
+  {
+   "id": "sort_error_tools",
+   "title": "Four tools against errors",
+   "intro": "Affordance (can I do it?), signifier (how do I know?), constraint (wrong action impossible), recovery (easy to see, easy to undo).",
+   "layout": "row",
+   "bins": [
+    "Affordance",
+    "Signifier",
+    "Constraint",
+    "Recovery"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "What an object lets you do",
+     "bin": 0,
+     "why": "Affordance: what an object lets you do. Ask: can I do it?"
+    },
+    {
+     "text": "'Can I do it?'",
+     "bin": 0,
+     "why": "That question is the affordance."
+    },
+    {
+     "text": "A relationship between the object and the person",
+     "bin": 0,
+     "why": "A high shelf affords reaching for a tall person, not a short one."
+    },
+    {
+     "text": "A handle can be pulled",
+     "bin": 0,
+     "why": "The handle affords pulling."
+    },
+    {
+     "text": "A visible cue to what you can do and where",
+     "bin": 1,
+     "why": "Signifier. Ask: how do I know?"
+    },
+    {
+     "text": "'How do I know?'",
+     "bin": 1,
+     "why": "That question is the signifier."
+    },
+    {
+     "text": "A raised 3D button",
+     "bin": 1,
+     "why": "A signifier. Flat design removed signifiers and hid affordances."
+    },
+    {
+     "text": "Makes the wrong action impossible, not refused after the fact",
+     "bin": 2,
+     "why": "That is a constraint."
+    },
+    {
+     "text": "HDMI fits only one way",
+     "bin": 2,
+     "why": "Constraint."
+    },
+    {
+     "text": "A blender won't start until the cup is on",
+     "bin": 2,
+     "why": "Constraint."
+    },
+    {
+     "text": "A numeric-only keyboard for card numbers",
+     "bin": 2,
+     "why": "Constraint: letters cannot be typed at all."
+    },
+    {
+     "text": "You can't pick a departure date before arrival",
+     "bin": 2,
+     "why": "Constraint."
+    },
+    {
+     "text": "Highlight each bad field with its own message",
+     "bin": 3,
+     "why": "Recovery: make errors easy to see."
+    },
+    {
+     "text": "Mail's 10-second unsend",
+     "bin": 3,
+     "why": "Recovery: make errors easy to undo."
+    },
+    {
+     "text": "Undo / redo",
+     "bin": 3,
+     "why": "Recovery. Undo helps with both mistakes and slips."
+    }
+   ]
+  },
+  {
+   "id": "sort_dark_patterns",
+   "title": "Dark pattern -> limit exploited",
+   "intro": "Dark patterns weaponize human limits. Which cognitive limit does each trick exploit?",
+   "layout": "row",
+   "bins": [
+    "Perception",
+    "Memory",
+    "Decisions",
+    "Action"
+   ],
+   "maxItems": 10,
+   "items": [
+    {
+     "text": "Ads made to look like content",
+     "bin": 0,
+     "why": "Perception. Lecture example: Gmail Promotions ads styled like emails (CNIL fine, 325M euros, Sept 2025)."
+    },
+    {
+     "text": "Sponsored results placed where people expect real results",
+     "bin": 0,
+     "why": "Perception: put things where people expect to click. Lecture example: Amazon sponsored results."
+    },
+    {
+     "text": "Key info hidden in the periphery",
+     "bin": 0,
+     "why": "Perception: peripheral vision is weak."
+    },
+    {
+     "text": "Markups hidden among many fees at checkout",
+     "bin": 1,
+     "why": "Memory: overload with numbers. Lecture example: DoorDash checkout (Chicago, $18M)."
+    },
+    {
+     "text": "Silent renewals: nobody reminds you",
+     "bin": 1,
+     "why": "Memory: don't remind."
+    },
+    {
+     "text": "In-game currency with no fixed price per dollar",
+     "bin": 1,
+     "why": "Memory: overload with numbers. Lecture example: Roblox Robux."
+    },
+    {
+     "text": "Options kept off screen so you have to recall them",
+     "bin": 1,
+     "why": "Memory: force recall."
+    },
+    {
+     "text": "The pricier fare is pre-selected",
+     "bin": 2,
+     "why": "Decisions: pre-select the designer's choice. Lecture example: Air Canada."
+    },
+    {
+     "text": "5 confusingly worded economy plans",
+     "bin": 2,
+     "why": "Decisions: disguise options / overwhelm. Lecture example: Air Canada."
+    },
+    {
+     "text": "137 vendor consent settings",
+     "bin": 2,
+     "why": "Decisions: overwhelm with options. Lecture example: The Guardian."
+    },
+    {
+     "text": "Account deletion buried at the bottom of a long list",
+     "bin": 2,
+     "why": "Decisions: overwhelm with options. Lecture example: Google account deletion."
+    },
+    {
+     "text": "'Annual, billed monthly' with the non-refundable term buried",
+     "bin": 2,
+     "why": "Decisions: leave out key info. Lecture example: Adobe (DOJ/FTC, $150M, Mar 2026)."
+    },
+    {
+     "text": "Fake X close buttons on ads",
+     "bin": 3,
+     "why": "Action: fake signifiers."
+    },
+    {
+     "text": "Marketing checkboxes re-checked when you scroll",
+     "bin": 3,
+     "why": "Action: quietly undo choices. Lecture example: United."
+    },
+    {
+     "text": "A Subscribe button swapped in under Play in under 0.1 s",
+     "bin": 3,
+     "why": "Action: the target changes under your finger."
+    },
+    {
+     "text": "A big yellow button for their choice, a small blue 'No thanks' link for yours",
+     "bin": 3,
+     "why": "Action: large or bright target for the designer's choice. Lecture example: Prime."
+    }
+   ]
+  },
+  {
+   "id": "sort_severity",
+   "title": "Severity 0-4",
+   "intro": "Severity is judged on frequency, impact and persistence. Match each description to its score.",
+   "layout": "row",
+   "bins": [
+    "0 Not a problem",
+    "1 Cosmetic",
+    "2 Minor",
+    "3 Major",
+    "4 Catastrophe"
+   ],
+   "maxItems": 7,
+   "items": [
+    {
+     "text": "Noticeable but not costly",
+     "bin": 1,
+     "why": "1 = cosmetic."
+    },
+    {
+     "text": "One of the three aspects is bad",
+     "bin": 2,
+     "why": "2 = minor."
+    },
+    {
+     "text": "Two of the three aspects are bad",
+     "bin": 3,
+     "why": "3 = major."
+    },
+    {
+     "text": "All three bad: common, blocks the task or loses data, persistent",
+     "bin": 4,
+     "why": "4 = catastrophe."
+    },
+    {
+     "text": "A vague error message: common, high impact, not persistent",
+     "bin": 3,
+     "why": "Lecture sign-up form example: two of three bad = 3."
+    },
+    {
+     "text": "An expected number format that isn't specified: first try only, low impact",
+     "bin": 2,
+     "why": "Lecture sign-up form example: 2."
+    },
+    {
+     "text": "An error at the top of the page, in peripheral vision: common, high impact, persistent",
+     "bin": 4,
+     "why": "Lecture sign-up form example: 4. Fix: move it next to 'Create account'."
+    }
+   ]
+  },
+  {
+   "id": "sort_pour",
+   "title": "WCAG: POUR",
+   "intro": "Perceivable, Operable, Understandable, Robust. Sort each guideline or failure.",
+   "layout": "row",
+   "bins": [
+    "Perceivable",
+    "Operable",
+    "Understandable",
+    "Robust"
+   ],
+   "maxItems": 12,
+   "items": [
+    {
+     "text": "Never rely on colour alone",
+     "bin": 0,
+     "why": "Perceivable. Red-green colour blindness affects 8% of men and 0.5% of women."
+    },
+    {
+     "text": "Zoom to 200% with no side-scrolling",
+     "bin": 0,
+     "why": "Perceivable: zoom must not break the layout."
+    },
+    {
+     "text": "Contrast of 4.5:1 or higher",
+     "bin": 0,
+     "why": "Perceivable. 1:1 = none, 21:1 = black on white; only lightness counts."
+    },
+    {
+     "text": "Never grey on grey",
+     "bin": 0,
+     "why": "Perceivable: that is a contrast failure."
+    },
+    {
+     "text": "Large, reachable targets",
+     "bin": 1,
+     "why": "Operable (Fitts)."
+    },
+    {
+     "text": "Everything works with the keyboard alone",
+     "bin": 1,
+     "why": "Operable: Tab through all controls."
+    },
+    {
+     "text": "A Delete button that appears only on mouse hover breaks this",
+     "bin": 1,
+     "why": "Operable: keyboard users tabbing through never see it."
+    },
+    {
+     "text": "A file picker alongside drag-and-drop",
+     "bin": 1,
+     "why": "Operable: simple alternatives to precise gestures."
+    },
+    {
+     "text": "Don't make people remember",
+     "bin": 2,
+     "why": "Understandable (links to L13)."
+    },
+    {
+     "text": "Good error messages",
+     "bin": 2,
+     "why": "Understandable."
+    },
+    {
+     "text": "Plain language",
+     "bin": 2,
+     "why": "Understandable."
+    },
+    {
+     "text": "Clearly visible labels",
+     "bin": 2,
+     "why": "Understandable."
+    },
+    {
+     "text": "Works with assistive technology",
+     "bin": 3,
+     "why": "Robust."
+    },
+    {
+     "text": "Alt text on every image",
+     "bin": 3,
+     "why": "Robust: screen readers read the code, not the look."
+    },
+    {
+     "text": "A real page title and heading tags",
+     "bin": 3,
+     "why": "Robust: screen readers read the code, not the look."
+    },
+    {
+     "text": "Descriptive link names, not 'read more'",
+     "bin": 3,
+     "why": "Robust."
+    }
+   ]
+  },
+  {
+   "id": "sort_impairments",
+   "title": "Permanent, temporary, situational",
+   "intro": "Impairments can be permanent, temporary, or situational.",
+   "layout": "row",
+   "bins": [
+    "Permanent",
+    "Temporary",
+    "Situational"
+   ],
+   "maxItems": 9,
+   "items": [
+    {
+     "text": "Deaf from birth or injury",
+     "bin": 0,
+     "why": "Hearing, permanent."
+    },
+    {
+     "text": "An ear infection",
+     "bin": 1,
+     "why": "Hearing, temporary."
+    },
+    {
+     "text": "At a concert or in a noisy workshop",
+     "bin": 2,
+     "why": "Hearing, situational."
+    },
+    {
+     "text": "Tremor, arthritis, limited use of hands",
+     "bin": 0,
+     "why": "Physical, permanent."
+    },
+    {
+     "text": "A broken finger or sore muscles",
+     "bin": 1,
+     "why": "Physical, temporary."
+    },
+    {
+     "text": "Holding a cup; phone on a shaky bus",
+     "bin": 2,
+     "why": "Physical, situational."
+    },
+    {
+     "text": "ADHD, dyslexia, memory loss",
+     "bin": 0,
+     "why": "Cognitive, permanent."
+    },
+    {
+     "text": "A concussion or lack of sleep",
+     "bin": 1,
+     "why": "Cognitive, temporary."
+    },
+    {
+     "text": "Stress; reading in a second language",
+     "bin": 2,
+     "why": "Cognitive, situational."
+    }
+   ]
+  }
+ ],
+ "deadlines": [
+  {
+   "button": "Print",
+   "story": "You click Print. Nothing on screen changes. 2.5 seconds later a 'Sent to printer' message appears.",
+   "ack": -1,
+   "busy": -1,
+   "done": 2.5,
+   "hold": 0,
+   "answer": "both",
+   "why": "Nothing showed the click was received within 0.1 s, and nothing finished or showed 'busy' within 1 s. Users don't link result to action and keep clicking: duplicate print jobs."
+  },
+  {
+   "button": "Submit",
+   "story": "You click Submit. A spinner appears 3 seconds later.",
+   "ack": -1,
+   "busy": 3.0,
+   "done": 5.0,
+   "hold": 0,
+   "answer": "both",
+   "why": "Guide practice A12: nothing acknowledged the click within 0.1 s, and no finish or busy indicator appeared within 1 s, so users will click again."
+  },
+  {
+   "button": "Save",
+   "story": "The button shows a pressed state at once. A spinner appears at 0.4 s. The save finishes after 4 s.",
+   "ack": 0.03,
+   "busy": 0.4,
+   "done": 4.0,
+   "hold": 0,
+   "answer": "none",
+   "why": "Acknowledged within 0.1 s, and 'busy' was shown within 1 s. Both limits are met; a long task is fine if the system shows it is busy."
+  },
+  {
+   "button": "Upload",
+   "story": "The button shows a pressed state at once. Then nothing at all for 3 seconds. Then 'Upload complete'.",
+   "ack": 0.03,
+   "busy": -1,
+   "done": 3.0,
+   "hold": 0,
+   "answer": "1",
+   "why": "The press state met the 0.1 s limit. But the system neither finished nor showed it was busy within 1 s, so users doubt it worked and click again."
+  },
+  {
+   "button": "Like",
+   "story": "The button does not react. The counter updates 0.6 s after your click.",
+   "ack": -1,
+   "busy": -1,
+   "done": 0.6,
+   "hold": 0,
+   "answer": "0.1",
+   "why": "It finished within 1 s, but nothing showed the action was received within 0.1 s, the limit for perceiving cause and effect."
+  },
+  {
+   "button": "Search",
+   "story": "The button shows a pressed state at once. Results appear after 0.7 s.",
+   "ack": 0.03,
+   "busy": -1,
+   "done": 0.7,
+   "hold": 0,
+   "answer": "none",
+   "why": "Acknowledged within 0.1 s and finished within 1 s. No busy indicator is needed when the task finishes in time."
+  },
+  {
+   "button": "Pay",
+   "story": "The button shows a pressed state 0.4 s after your click. 'Payment received' appears at 0.9 s.",
+   "ack": 0.4,
+   "busy": -1,
+   "done": 0.9,
+   "hold": 0,
+   "answer": "0.1",
+   "why": "0.4 s is too late to perceive cause and effect (0.1 s limit). It did finish within 1 s."
+  },
+  {
+   "button": "Export",
+   "story": "Pressed state at once. A progress bar appears at 0.8 s. The export finishes after 6 s.",
+   "ack": 0.03,
+   "busy": 0.8,
+   "done": 6.0,
+   "hold": 0,
+   "answer": "none",
+   "why": "Acknowledged within 0.1 s, and the system showed it was busy within 1 s."
+  },
+  {
+   "button": "Next step",
+   "story": "The setup guide shows every instruction as ONE long paragraph. Carrying out the 'step' takes far longer than 10 seconds before you can look back at the text.",
+   "ack": 0.03,
+   "busy": -1,
+   "done": 0.3,
+   "hold": 25,
+   "answer": "10",
+   "why": "10 s is how long we can hold a step in working memory. A step this long is pushed out of memory: the Nanaimo bars recipe as one paragraph vs. numbered steps. Keep steps short."
+  },
+  {
+   "button": "Verify",
+   "story": "Pressed state at once, result at 0.5 s. But the screen then asks you to keep a long instruction in your head for about 30 seconds while you do something else.",
+   "ack": 0.03,
+   "busy": -1,
+   "done": 0.5,
+   "hold": 30,
+   "answer": "10",
+   "why": "The 0.1 s and 1 s limits were met. The 10 s limit was not: keep steps short and help users recover from interruptions."
+  },
+  {
+   "button": "Send",
+   "story": "You click Send. No press state. A spinner appears at 1.5 s and the message is sent at 2 s.",
+   "ack": -1,
+   "busy": 1.5,
+   "done": 2.0,
+   "hold": 0,
+   "answer": "both",
+   "why": "No acknowledgement within 0.1 s, and the busy indicator came after the 1 s limit."
+  },
+  {
+   "button": "A",
+   "story": "You press a key. The letter appears on screen half a second later.",
+   "ack": 0.5,
+   "busy": -1,
+   "done": 0.5,
+   "hold": 0,
+   "answer": "0.1",
+   "why": "The interface must echo the input within 0.1 s, or users don't link the result to their action."
+  }
+ ],
+ "heuristics": [
+  "Visibility of system status",
+  "Match between system and the real world",
+  "User control and freedom",
+  "Consistency and standards",
+  "Error prevention",
+  "Recognition rather than recall",
+  "Flexibility and efficiency of use",
+  "Aesthetic and minimalist design",
+  "Help users recognize, diagnose, and recover from errors",
+  "Help and documentation"
+ ],
+ "bughunt": [
+  {
+   "id": "vague",
+   "spot": "banner",
+   "title": "The error message is vague",
+   "detail": "'Invalid input' does not say which field is wrong or why.",
+   "heuristics": [
+    9
+   ],
+   "severity": 3,
+   "frequency": true,
+   "impact": true,
+   "persistence": false,
+   "reason": "Common and high impact, but not persistent once you figure it out. Two of three aspects bad = 3 (major).",
+   "fix": "Put a specific message next to each bad field, for example 'Postal code must be 6 characters'."
+  },
+  {
+   "id": "periphery",
+   "spot": "banner",
+   "title": "The error is at the top of the page",
+   "detail": "It sits in peripheral vision, away from where the user is looking (the Create account button). See L12.",
+   "heuristics": [
+    1
+   ],
+   "severity": 4,
+   "frequency": true,
+   "impact": true,
+   "persistence": true,
+   "reason": "Common, high impact, and it keeps happening. All three aspects bad = 4 (catastrophe).",
+   "fix": "Show the message next to the field and the Create account button."
+  },
+  {
+   "id": "format",
+   "spot": "postal",
+   "title": "The expected format is not stated",
+   "detail": "Nothing tells the user how the postal code should be typed.",
+   "heuristics": [
+    5,
+    6
+   ],
+   "severity": 2,
+   "frequency": true,
+   "impact": false,
+   "persistence": false,
+   "reason": "First try only, low impact. One of three aspects bad = 2 (minor).",
+   "fix": "Add a hint or placeholder ('A1A 1A1'), auto-format as the user types, or use a constrained input."
+  },
+  {
+   "id": "help",
+   "spot": "help",
+   "title": "The Help link",
+   "detail": "Nothing here breaks 'Help and documentation'.",
+   "heuristics": [],
+   "severity": 0,
+   "frequency": false,
+   "impact": false,
+   "persistence": false,
+   "reason": "If nothing breaks a heuristic, report nothing for it. Don't force a problem for every heuristic (Quiz 12 trap, 62%).",
+   "fix": "No fix needed."
+  }
+ ],
+ "texts": {
+  "fitts_takeaways": [
+   "T = a + b * log2(1 + D/W).  ID = log2(1 + D/W) is the index of difficulty.",
+   "The D/W ratio decides the time. Doubling the distance or halving the width adds 1 to ID.",
+   "Lecture example: D=300, W=40 -> ID = log2(8.5) = about 3.1.  D=600, W=40 -> ID = 4.  D=600, W=80 -> about 3.1 again.",
+   "Edges and corners: the cursor stops there, so effective W is infinite and ID -> 0.",
+   "W is measured along the direction of movement. Grow the dimension you are moving along.",
+   "Making a small target larger helps a lot; making a large target larger helps little."
+  ],
+  "hick_takeaways": [
+   "T = a + b * log2(n), for n EQUALLY LIKELY options.",
+   "More options take longer, but each doubling adds about the same time: 8 options is not 8x slower than 1.",
+   "Hick's basic law doesn't apply when options aren't equally likely: in the lecture demo, 8 options with one 80% likely took about as long as 4 equal options.",
+   "An expected option is fast; uncertainty slows you. Hyman extended the formula to use uncertainty.",
+   "Many unfamiliar options: search dominates and time grows with every item (linear), not with every doubling."
+  ],
+  "deadline_rules": [
+   "0.1 s: limit for perceiving cause and effect. Show the action was received (button press state, echo the input).",
+   "1 s: longest pause acceptable in conversation. Finish, or show the system is busy (spinner, progress).",
+   "10 s: how long we can hold a step in working memory. Keep steps short and help users recover from interruptions.",
+   "These are fixed human limits that practice doesn't change."
+  ],
+  "bughunt_tips": [
+   "Write-up: where it is, what the problem is, which heuristic it breaks, its severity, and a concrete fix.",
+   "Severity 0-4 is judged on frequency, impact and persistence: one bad = 2, two bad = 3, all three bad = 4.",
+   "3-5 evaluators usually find about 75% of problems. Evaluators work on their own.",
+   "Go through the interface twice. Don't force a problem for every heuristic."
+  ]
+ }
+}

@@ -35,6 +35,7 @@ const Look& LookFor(const std::string& id) {
       {"cache", {skinA, Color{230, 200, 70, 255}, Color{220, 190, 60, 255}, Color{70, 64, 50, 255}, 4, 0}},
       {"hix", {skinC, Color{30, 30, 40, 255}, Color{70, 130, 230, 255}, Color{36, 40, 60, 255}, 4, X_HEADBAND}},
       {"fitz", {skinC, Color{30, 30, 40, 255}, Color{230, 96, 70, 255}, Color{36, 40, 60, 255}, 4, X_HEADBAND}},
+      {"agent", {skinB, Color{30, 28, 30, 255}, Color{34, 38, 54, 255}, Color{28, 30, 42, 255}, 0, X_GLASSES | X_HEADSET}},
       {"tab", {skinB, Color{90, 40, 60, 255}, Color{40, 160, 140, 255}, Color{40, 44, 60, 255}, 2, X_KEYBOARD}},
   };
   auto it = looks.find(id);

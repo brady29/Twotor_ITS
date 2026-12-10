@@ -1,482 +1,1116 @@
 {
-  "_comment": "All dialogue lives here. Edit freely; no recompile needed. 'look' picks a character drawing (jensen, gail, norm, sev, wren, dex, mira, pip, paige, iris, cache, hix, fitz, tab). NPC x/y are positions inside the 1280x720 room (floor is roughly x 90-1190, y 250-640).",
-  "title": "A Day at Novidia",
-  "company": "Novidia",
-  "ceo": "Jensen H",
-  "interruptions": [
-    "That answer cost 0.3 GPU-hours. Worth it.",
-    "The jacket is watching. The jacket believes in you.",
-    "Have you tried answering with more cores?",
-    "Is this the chip unveiling? No? I'll just leave this chip here anyway.",
-    "I timed that in GPU-hours. It rounded to a feeling.",
-    "Fun fact: this hallway conversation is now a keynote.",
-    "The spotlight follows me. Nobody knows who operates it.",
-    "Somebody cue the fog! ... Somebody un-cue the fog!",
-    "I had a slide for this. I have a slide for everything.",
-    "Lunch was 0.75 GPU-hours. I tracked your chewing.",
-    "The jacket has requested your badge photo. For its wall.",
-    "If this monster wins, I'm promoting it.",
-    "Quick question: what if the answer had ray tracing?",
-    "My feelings right now: 12 GPU-hours of pride.",
-    "Don't mind me. Just accidentally unveiling a chip. Carry on.",
-    "The jacket parked in my spot again. It outranks me in the garage.",
-    "In GPU-hours, you are doing great. In regular hours, also great.",
-    "I would help, but my only move is 'add more cores'."
-  ],
-  "levels": [
+ "_comment": "All dialogue lives here. Edit freely; no recompile needed. 'look' picks a character drawing (jensen, gail, norm, sev, wren, dex, mira, pip, paige, iris, cache, hix, fitz, tab). NPC x/y are positions inside the 1280x720 room (floor is roughly x 90-1190, y 250-640).",
+ "title": "A Day at Novidia",
+ "company": "Novidia",
+ "ceo": "Jensen H",
+ "interruptions": [
+  "That answer cost 0.3 GPU-hours. Worth it.",
+  "The jacket is watching. The jacket believes in you.",
+  "Have you tried answering with more cores?",
+  "Is this the chip unveiling? No? I'll just leave this chip here anyway.",
+  "I timed that in GPU-hours. It rounded to a feeling.",
+  "Fun fact: this hallway conversation is now a keynote.",
+  "The spotlight follows me. Nobody knows who operates it.",
+  "Somebody cue the fog! ... Somebody un-cue the fog!",
+  "I had a slide for this. I have a slide for everything.",
+  "Lunch was 0.75 GPU-hours. I tracked your chewing.",
+  "The jacket has requested your badge photo. For its wall.",
+  "If this monster wins, I'm promoting it.",
+  "Quick question: what if the answer had ray tracing?",
+  "My feelings right now: 12 GPU-hours of pride.",
+  "Don't mind me. Just accidentally unveiling a chip. Carry on.",
+  "The jacket parked in my spot again. It outranks me in the garage.",
+  "In GPU-hours, you are doing great. In regular hours, also great.",
+  "I would help, but my only move is 'add more cores'.",
+  "Has anyone seen the Jacket? It badged out at 2 AM again. It says it was 'at a fitting'.",
+  "The Jacket has a new friend. A trench coat. Very quiet. Asks a lot of questions about the vault."
+ ],
+ "levels": [
+  {
+   "id": 1,
+   "hour": "8:00",
+   "name": "Badge-in",
+   "room": "lobby",
+   "lectures": "L2-3",
+   "topic": "HCI basics, six views of interaction, Norman's gulfs, mistakes vs. slips, usability",
+   "doubleXp": false,
+   "boss": {
+    "name": "The Gulf Wyrm",
+    "style": "wyrm",
+    "tagline": "It lives in the gap between what you meant and what happened.",
+    "taunts": [
+     "MIND THE GAP.",
+     "How do you work this? You don't.",
+     "What happened? You'll never know."
+    ]
+   },
+   "minigames": [
+    "sort_gulfs",
+    "sort_mistake_slip",
+    "sort_views"
+   ],
+   "intro": [
     {
-      "id": 1, "hour": "8:00", "name": "Badge-in", "room": "lobby", "lectures": "L2-3",
-      "topic": "HCI basics, six views of interaction, Norman's gulfs, mistakes vs. slips, usability",
-      "doubleXp": false,
-      "boss": { "name": "The Gulf Wyrm", "style": "wyrm", "tagline": "It lives in the gap between what you meant and what happened.",
-                "taunts": ["MIND THE GAP.", "How do you work this? You don't.", "What happened? You'll never know."] },
-      "minigames": ["sort_gulfs", "sort_mistake_slip", "sort_views"],
-      "intro": [
-        { "who": "jensen", "text": "Welcome to Novidia, intern! I'm Jensen H. This is my jacket. The jacket has been here longer than you, so it outranks you." },
-        { "who": "jensen", "text": "Your onboarding takes one day. In GPU-hours, that's a lot. We measure everything in GPU-hours. Including this sentence." },
-        { "who": "jensen", "text": "First: badge in, learn what HCI even is, and survive your first Design Review. A Bad UI lives behind that door. We don't talk about how it got in." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You crossed both gulfs before 9 AM! I haven't seen onboarding this fast since we taught the jacket to use the elevator." },
-        { "who": "jensen", "text": "Next stop: the User Research Lab. They will ask about your feelings. Answer in GPU-hours." }
-      ],
-      "npcs": [
-        { "id": "gail", "name": "Gail", "role": "Security desk", "look": "gail", "x": 300, "y": 330, "lines": [
-          "Badge, please. ... Fine. For the record, the jacket's badge has Level 9 clearance. Yours opens the lobby and one (1) fridge.",
-          "Orientation fact: HCI is about the design, evaluation and implementation of interactive computing systems for human use.",
-          "Four pieces: human, computer, interaction, task. A 'computer' is ANY interactive computing system. My thermostat counts. A mechanical barometer does not.",
-          "History lesson. B-17 pilots kept landing gear-up, because the gear and flap levers looked identical and sat side by side.",
-          "Fitts and Jones studied 460 'pilot error' reports. Chapanis fixed the levers with shape coding: a wheel for gear, a wedge for flaps.",
-          "Those errors were slips, and the moral is on our wall: don't blame the user for faulty design. I blame the turnstile daily."
-        ] },
-        { "id": "norm", "name": "Norm", "role": "Facilities", "look": "norm", "x": 640, "y": 520, "lines": [
-          "Name's Norm. I maintain the two gulfs in this lobby. Mind the gap.",
-          "Gulf of execution: 'How do I work this? What can I do?' You cross it by forming a goal, forming an intention, specifying actions, then performing them.",
-          "Gulf of evaluation: 'What happened? Is this what I wanted?' You cross it by perceiving the state, interpreting it, and comparing it with your goal.",
-          "A mistake is wrong reasoning: a wrong goal or plan, a misread signal, a wrong conclusion. Mistakes can happen in BOTH gulfs.",
-          "A slip is a wrong action, at the perform step. Wanting espresso from our drip machine is a mistake. Pouring the grounds into the carafe is a slip. I've done both today."
-        ] },
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 960, "y": 340, "lines": [
-          "Sev. QA. I rate everything from 0 to 4. This lobby: severity 2. Your handshake: 1, cosmetic.",
-          "Usability components: learnability, memorability, effectiveness, efficiency, visibility, errors, satisfaction. In short: don't make users think.",
-          "Effective means you can reach the goal. Efficient means it's fast. Our 12-step parking site is effective but not efficient.",
-          "Usefulness = utility plus usability. It has the functions AND people can use them. Human-centred design means involving users at every step.",
-          "There are six views of interaction: dialogue, transmission, tool use, optimal behaviour, experience, control. The one you pick decides what you measure.",
-          "Transmission is signal lost in noise, like an ATM not registering your card. Control is correcting until the gap to the goal closes. That briefing: severity 0. Go."
-        ] }
-      ]
+     "who": "jensen",
+     "text": "Welcome to Novidia, intern! I'm Jensen H. This is my jacket. The jacket has been here longer than you, so it outranks you."
     },
     {
-      "id": 2, "hour": "9:00", "name": "User Research Lab", "room": "research", "lectures": "L4-5",
-      "topic": "Needs vs. solutions, the needs 2x2, interviews, surveys, observation, contextual inquiry, recruiting, leading questions",
-      "doubleXp": false,
-      "boss": { "name": "The Latent Lurker", "style": "lurker", "tagline": "The need nobody mentions, because nobody knows it's there.",
-                "taunts": ["You didn't even know you needed that answer.", "Just ASK them what they want. What could go wrong?", "Don't you agree that I'm winning?"] },
-      "minigames": ["sort_needs", "sort_methods", "sort_leading"],
-      "intro": [
-        { "who": "jensen", "text": "Ladies and gentlemen... oh. It's just you. Well, the fog machine was already running, so we continue." },
-        { "who": "jensen", "text": "Users told me they wanted faster chips. So I made faster chips. Then they wanted even faster chips. Research suggests I may be missing something." },
-        { "who": "jensen", "text": "Go find out what people actually NEED. I'd do it myself, but every answer I hear sounds like 'more cores'." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You found a latent need! I have one too: a second jacket, so the first jacket can take a vacation. It has 900 GPU-hours of leave saved up." },
-        { "who": "jensen", "text": "Next: the sticky-note war room. Bring nothing sticky. They have enough." }
-      ],
-      "npcs": [
-        { "id": "wren", "name": "Dr. Wren", "role": "User researcher", "look": "wren", "x": 280, "y": 360, "lines": [
-          "[P1-1] 'researcher is tired.' [P1-2] 'researcher now speaks only in sticky notes.' Cluster name: this is fine.",
-          "NOTE: a need is something that must be true for the goal to be reachable in a context. Needs are VERBS. Solutions are NOUNS.",
-          "NOTE: 'I need dark mode' is a solution. The need is 'read at night without being blinded'. If they name a thing, ask what they're trying to do.",
-          "NOTE: the 2x2. Aware + met = SATISFIED need (Ctrl+Z works). Aware + unmet = PAIN POINT (wants a custom shortcut, can't make one).",
-          "NOTE: Unaware + met = LATENT-SATISFIED (ABS brakes; noticed only if they vanish). Unaware + unmet = LATENT need (same 6 clicks every day, accepts it).",
-          "NOTE: interviews and surveys rely on self-report, so they mostly surface needs users are aware of. OBSERVATION finds latent needs. Stick that on your forehead."
-        ] },
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 680, "y": 540, "lines": [
-          "I'm Dex. I used to write survey questions like 'How much do you love our product: a lot, or enormously?' I'm in recovery.",
-          "Structured interview: easy to plan, comparable answers, but rigid - you only learn what you asked. Unstructured: great for discovery, the participant sets the topics, but hard to compare.",
-          "Semi-structured is a script plus neutral probes: comparable AND some discovery. Surveys scale and are good for confirmation, but they're shallow and can't discover.",
-          "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion. Bad: 'Was there a problem with the fit?' Better: 'What led you to return it?'",
-          "Running one: pilot first. Then intro, consent, questions, cool-off, thank them. Two interviewers - one asks, one takes notes. One question at a time. Don't argue. Even smiling can lead.",
-          "Recruiting: you and the client are NOT representative users. Cover the range, including extreme users and non-users, and screen first. 5 to 10 people for interviews; hundreds for surveys."
-        ] },
-        { "id": "mira", "name": "Mira", "role": "Observation room", "look": "mira", "x": 1000, "y": 350, "lines": [
-          "Shh. I'm observing. Controlled observation is reproducible, with clean, comparable data - like our driving simulator. But it's not natural, and people act differently when watched. That's the Hawthorne effect. Stop posing.",
-          "Naturalistic observation is ecologically valid and finds new issues. But it's uncontrolled, needs many subjects and costs a lot. SHRP2 watched 3,500 drivers - 2 petabytes, 50 million dollars - because crashes are rare.",
-          "Contextual inquiry: you observe while they talk you through the task. You see real reasoning and real workarounds.",
-          "It's not for confidential, very long, in-the-head or non-interruptible tasks. Nobody wants 'and why that artery?' in the middle of surgery.",
-          "New project, and you want to discover needs? Start by observing users in context. Now excuse me - the jacket is behind the glass and it's behaving VERY naturally."
-        ] }
-      ]
+     "who": "jensen",
+     "text": "Your onboarding takes one day. In GPU-hours, that's a lot. We measure everything in GPU-hours. Including this sentence."
     },
     {
-      "id": 3, "hour": "10:00", "name": "Sticky-Note War Room", "room": "warroom", "lectures": "L6",
-      "topic": "Coding -> affinity mapping -> thematic analysis -> needs; the role of quantitative analysis",
-      "doubleXp": false,
-      "boss": { "name": "The Clutter Cluster", "style": "cluster", "tagline": "Four thousand sticky notes with one shared grudge.",
-                "taunts": ["Sort me by participant. I dare you.", "That's a solution, not a need!", "100% of 3 users agree with me."] },
-      "minigames": ["sort_analysis"],
-      "intro": [
-        { "who": "jensen", "text": "This is the war room. We are at war with a wall." },
-        { "who": "jensen", "text": "Somewhere under four thousand sticky notes is a user need. And possibly my car keys." },
-        { "who": "jensen", "text": "I offered to analyze the interviews with more cores. Wren handed me a sticky note. It said 'no'." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You tamed the wall! I'll name a chip after it: 'The Wall 9000'. I'm told that's just a wall with more cores." },
-        { "who": "jensen", "text": "Next: the whiteboard room. Markers are rationed. One marker costs 40 GPU-hours." }
-      ],
-      "npcs": [
-        { "id": "wren", "name": "Dr. Wren", "role": "User researcher", "look": "wren", "x": 300, "y": 350, "lines": [
-          "[W-1] 'welcome to the wall.' [W-2] 'the wall has opinions.'",
-          "STEP 1, CODING: put short labels on the data. Codes come bottom-up from the data or top-down from theory. Usually a mix.",
-          "Make several passes. Keep an ID on every quote, like P2-3. Keep a codebook: name, definition, rule.",
-          "STEP 2, AFFINITY MAPPING: cluster the labels by MEANING. Not by participant. Not by question.",
-          "Then walk the wall: merge, split, clone. Name each cluster with a SENTENCE.",
-          "STEP 3, THEMATIC ANALYSIS: assign themes to clusters, check them against the research question, then turn themes into needs. THIS is the step that identifies needs."
-        ] },
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 980, "y": 380, "lines": [
-          "I count things. Quantitative analysis comes AFTER the themes, and it only estimates frequency or severity.",
-          "Example: '3 of 3 couldn't tell what was happening.' Counts, not percentages. Three people are not '100% of humanity'.",
-          "To turn a theme into a need, ask: what were they trying to do? What was missing or unreliable? Can you phrase it as a verb?",
-          "'They fail when work isn't saved' becomes the need 'save work to return to it later'. Not 'an autosave button' - that's a solution. Severity of mixing those up: 3."
-        ] },
-        { "id": "pip", "name": "Pip", "role": "Fellow intern", "look": "pip", "x": 640, "y": 560, "lines": [
-          "Help. I clustered all the notes by participant and Dr. Wren just... sighed in yellow.",
-          "So it goes: coding, then affinity mapping, then thematic analysis, then needs. I wrote that on a sticky note. Then I lost the sticky note. On the wall.",
-          "Example from the support study: the codes 'long-wait', 'bot-loop' and 'gave-up' cluster into 'support doesn't move me toward a resolution'.",
-          "Theme: users abandon support when progress stalls. Need: KNOW that their issue is progressing toward a resolution. A verb! I did a verb!"
-        ] }
-      ]
-    },
-    {
-      "id": 4, "hour": "11:00", "name": "Whiteboard Room", "room": "whiteboard", "lectures": "L7-8",
-      "topic": "Tasks, HTA and plans, requirements vs. solutions, simple/moderate/complex tasks, low-fi prototypes, flow diagrams",
-      "doubleXp": false,
-      "boss": { "name": "The Tangle Tree", "style": "tangle", "tagline": "An HTA that grew without a single plan.",
-                "taunts": ["Step 3 comes before step 1. The numbers said so.", "Requirement: a big red button. (That's a solution.)", "Every path leads back to me."] },
-      "minigames": ["sort_requirements", "sort_prototype_diff"],
-      "intro": [
-        { "who": "jensen", "text": "The whiteboard room! Every great product starts as a drawing I don't understand." },
-        { "who": "jensen", "text": "I proposed solving this task with more cores. I was told to 'define the task first'. Insubordination. Proceed." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You untangled it! In my day we had no plans. Just vibes and a 40-pin connector." },
-        { "who": "jensen", "text": "Lunch is next. Lunch is 0.75 GPU-hours. It is also a usability test. Everything here is also a usability test." }
-      ],
-      "npcs": [
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 320, "y": 350, "lines": [
-          "A task is a goal plus an ordered set of actions. An action is the smallest task worth analyzing.",
-          "Hierarchical task analysis: decompose the task into subtasks and actions. Stop when it's no longer useful.",
-          "Then write a PLAN for each parent node. Plan types: fixed sequence, optional (if X do Y), wait for an event, cycle, time-sharing, discretionary.",
-          "The trap only 16% of the class dodged: HTA numbering does NOT set execution order. The plans do.",
-          "Check for omissions, and keep each level balanced. I once shipped an HTA where step 3 was 'trick the user'. Dark times."
-        ] },
-        { "id": "pip", "name": "Pip", "role": "Fellow intern", "look": "pip", "x": 940, "y": 360, "lines": [
-          "Requirements! They're what users must know, have, or be able to do: a starting condition plus a desired outcome. No implementation details.",
-          "'Previous changes are available after a restart' is a requirement. 'A restore button' is a solution. I keep a swear jar for nouns.",
-          "Pick 3 tasks. Simple is an ordinary path. Moderate adds a decision point. Complex adds recovery and dependencies.",
-          "Generate several solutions, walk each one through the 3 tasks, and prototype the one that supports most of them."
-        ] },
-        { "id": "paige", "name": "Paige", "role": "The 'computer'", "look": "paige", "x": 640, "y": 560, "lines": [
-          "I'm Paige. I play the 'computer' in paper prototype tests. I swap the paper screens. My refresh rate is one Paige per second.",
-          "Low-fi paper prototypes are fast, cheap and easy to change, and they keep attention on the big picture.",
-          "Add a flow diagram: screens as boxes, actions or events on the arrows, EVERY path shown.",
-          "If you build two prototypes to compare, they must differ in HOW users do the task: interaction style, device, or information structure.",
-          "New colours, fonts, rearranged elements or renamed buttons don't count. That's the same prototype in a different jacket. Don't tell the jacket I said that."
-        ] }
-      ]
-    },
-    {
-      "id": 5, "hour": "12:00", "name": "Lunch Usability Test", "room": "cafeteria", "lectures": "L9-11",
-      "topic": "Study planning, roles, task prompts without hidden help, recording outcomes, within- vs. between-group, counterbalancing, fix failures first, fidelity, navigation maps",
-      "doubleXp": false,
-      "boss": { "name": "The Order-Effect Ogre", "style": "ogre", "tagline": "It tested both designs in the same order on everyone. It learned nothing. It is very tired.",
-                "taunts": ["Tap 'Answer', then tap 'Correct'. Oops, hidden help.", "40% of 5 users fear me.", "I fix the cosmetic problems first!"] },
-      "minigames": ["sort_paper", "sort_within_between", "sort_prompts"],
-      "intro": [
-        { "who": "jensen", "text": "Lunch! Today's special is the new cafeteria kiosk. Nobody has ever successfully ordered soup." },
-        { "who": "jensen", "text": "I suggested giving the kiosk more cores. Sev suggested 'watching five people use it'. We compromised: you do it." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "The soup remains undefeated, but YOU passed. Now the afternoon: the hard half. Lectures 12 to 18." },
-        { "who": "jensen", "text": "It's worth double XP. I approved it myself. The jacket co-signed." }
-      ],
-      "npcs": [
-        { "id": "paige", "name": "Paige", "role": "The 'computer'", "look": "paige", "x": 300, "y": 360, "lines": [
-          "Welcome to the lunch test. 5 users find most problems in a qualitative study. And one user with a prototype beats 50 with a finished product.",
-          "Roles: the facilitator reads the script, stays neutral and prompts think-aloud. The 'computer' - me - swaps screens and logs actions. Observers observe.",
-          "Always tell participants: we're testing the interface, not you.",
-          "Task prompts: give a scenario and context, let users choose the details, give no instructions, and NO hidden help - that's using the UI's own labels.",
-          "Bad: 'Use e-Transfer to send $20 to Alex.' Better: 'You owe Alex $20 for dinner. Pay them back.'"
-        ] },
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 960, "y": 350, "lines": [
-          "Record every attempt. Success: they reached the success condition. Fail: they gave up or the facilitator moved on. Log errors and assists too.",
-          "Pick no-help or minimal-help for ALL sessions, and log every assist.",
-          "Within-group: each person tries both designs. Needs fewer people - the right call with only 6 participants - but learning and fatigue cause order effects. So counterbalance the order.",
-          "Between-group: each person tries one design. Needs more people, and group differences can bias results.",
-          "Analysis: one row per attempt, summarize by task, group incidents. Fix failure-causing problems FIRST, even if they're less frequent.",
-          "Report '2 of 5 users', not percentages, and back each change with evidence. This soup: severity 4. It blocks the task."
-        ] },
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 640, "y": 560, "lines": [
-          "Paper prototypes are good for the concept, missing features, navigation and flow, terminology and screen contents.",
-          "They're NOT good for look, feel and efficiency, response time, or natural exploration.",
-          "Fidelity has three dimensions: interactivity, visuals, content. Low is paper. Medium is a wireframe - clickable along fixed paths, real labels, greyscale. High is coded.",
-          "Check your navigation map for orphan pages you can't reach, dead ends with no way back, and paths that are too long.",
-          "HTA upper levels map to top menus, lower levels to submenus, plans to screen order. I once designed a dead end on purpose. It was a cancellation page. I'm sorry."
-        ] }
-      ]
-    },
-    {
-      "id": 6, "hour": "1:00", "name": "Display Lab", "room": "display", "lectures": "L12",
-      "topic": "Perception, Gestalt laws, experience/context/task, the eye isn't a camera, peripheral vision",
-      "doubleXp": true,
-      "boss": { "name": "The Peripheral Phantom", "style": "phantom", "tagline": "You can only see it when you aren't looking at it.",
-                "taunts": ["I put the error message over THERE. Did you see it? No.", "Your eye is a camera. Trust me.", "Look away. I'm sharper in the corner of your eye."] },
-      "minigames": ["sort_gestalt"],
-      "intro": [
-        { "who": "jensen", "text": "The Display Lab. Sixteen thousand nits. Do not look directly at the demo wall. Or do. Perception is biased anyway." },
-        { "who": "jensen", "text": "People see what they expect to see. For example, right now I see a standing ovation." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You defeated something you could barely see! That's also our competitive strategy. I'm kidding. I can't see them either." },
-        { "who": "jensen", "text": "Next: the Memory Leak Bay. I forget why it's called that." }
-      ],
-      "npcs": [
-        { "id": "iris", "name": "Iris", "role": "Display tech", "look": "iris", "x": 300, "y": 350, "lines": [
-          "I'm Iris. Rule one of this lab: perception is biased. We see what we expect to see. The screen you designed is not the screen in the user's head.",
-          "Vision is guided by four things: innate biases - we look for structure, that's Gestalt - plus experience, context, and task.",
-          "Gestalt is German for 'form'. Perception is holistic: we see shapes, not separate lines.",
-          "Proximity: we group items that are close together. Similarity: items that look alike seem the same kind - unread emails bold, read ones not.",
-          "Continuity: we see continuous forms, so truncated messages seem to continue off screen. Closure: we complete open figures, so a partly hidden icon reads as whole.",
-          "Symmetry: overlapping brackets read as pairs. Figure/ground: the white active tab looks in front of the grey tabs. That's all six."
-        ] },
-        { "id": "norm", "name": "Norm", "role": "Facilities", "look": "norm", "x": 660, "y": 560, "lines": [
-          "Experience: if a button was in one place on the last screen, folks expect it there again, with the same function. Keep things consistent. I learned that the day they moved the light switches.",
-          "Context: the same thing looks different depending on what's around it. Calculator and phone keypads put the digits in different orders, and people adapt to each.",
-          "Task: our goals filter what we notice. Ask me how many monitors are in here - no idea. Ask me which ones flicker."
-        ] },
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 990, "y": 360, "lines": [
-          "The eye is not a camera. It compares instead of measuring. We're sensitive to differences - edges, contrast - not absolute brightness or colour. That's why misleading charts work.",
-          "Peripheral vision is weak. Only about 1% of the visual field, the fovea, is sharp. The periphery is low resolution and mainly picks up motion.",
-          "Eyes move about 4 times a second and the brain fills in the rest.",
-          "Maria enters an invalid postal code. The error shows far from the field, in her periphery. She never sees it. Put the error NEXT to the field. Severity of not doing that: 4.",
-          "Rules to quote: group related items, keep layouts consistent and organized, use multiple cues - colour plus icon plus text - and put important messages where the user is looking."
-        ] }
-      ]
-    },
-    {
-      "id": 7, "hour": "2:00", "name": "Memory Leak Bay", "room": "memory", "lectures": "L13",
-      "topic": "Working vs. long-term memory, chunking, recognition over recall, the 5 design principles",
-      "doubleXp": true,
-      "boss": { "name": "The Recall Wraith", "style": "wraith", "tagline": "It hides every option and asks you to type it from memory.",
-                "taunts": ["What was option B again? Type it from memory.", "Hold these 12 things in your head. I'll wait.", "I never remind. I never clean up."] },
-      "minigames": ["sort_memory_principles", "sort_wm_ltm"],
-      "intro": [
-        { "who": "jensen", "text": "The Memory Leak Bay. Something in here leaks memory. Possibly me. What were we talking about?" },
-        { "who": "jensen", "text": "I fixed human memory once. I added more cores. To a human. HR has the details." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "You remembered everything! I will treasure this moment forever. Or for about ten seconds - whichever one is working memory." },
-        { "who": "jensen", "text": "To the Speed Lab! Walk fast. They're timing the hallway." }
-      ],
-      "npcs": [
-        { "id": "cache", "name": "Cache", "role": "Memory engineer", "look": "cache", "x": 300, "y": 350, "lines": [
-          "Hi, I'm... one sec. Cache! I'm Cache. Working memory holds about 4 items, and my name is apparently number five.",
-          "Working memory holds things for the current task: the goal, what's done, what's next. It's volatile - new items, distractions or a task switch push old items out, and it's cleared when the task ends.",
-          "Long-term memory is very large but lossy: it keeps the gist and loses arbitrary detail.",
-          "Picture working memory as searchlights pointed at a few items, and long-term memory as a dark warehouse full of stuff.",
-          "Chunking helps: group items into meaningful units. 1 3 5 7 9 11 13 is seven items - or ONE chunk: 'odd numbers 1 to 13'."
-        ] },
-        { "id": "wren", "name": "Dr. Wren", "role": "User researcher", "look": "wren", "x": 980, "y": 360, "lines": [
-          "NOTE: interference demo. Do 17 + 26 between seeing and recalling a row of numbers, and the row is gone. Task switching hurts working memory.",
-          "NOTE: false-memory demo. After bed, rest, tired, doze... most people 'remember' SLEEP. It was never on the list. Long-term memory keeps concepts, not details.",
-          "NOTE: Blake et al., 2015. Few people could draw the Apple logo from memory. Many couldn't even pick it out of look-alikes.",
-          "NOTE: recall is hard. Recognition is easier - but still imperfect. BIG STICKY: design the interface so users don't have to remember."
-        ] },
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 640, "y": 560, "lines": [
-          "Five things the interface should do. One: CARRY information for the user - freeze the header row so column labels stay visible while scrolling.",
-          "Two: CHUNK information - auto-format phone and card numbers as people type; autocomplete.",
-          "Three: REMIND the user - like nudges about emails you haven't replied to. Four: CLEAN UP after the user - prompt to save before closing, auto-insert the closing bracket.",
-          "Five: RECOGNITION over recall - 'continue watching', quick-reply options, showing each font rendered in its own style.",
-          "In my dark-pattern days I did the reverse: kept the cancel option off screen, so people had to recall it existed. The jacket still won't look at me."
-        ] }
-      ]
-    },
-    {
-      "id": 8, "hour": "3:00", "name": "Speed Lab", "room": "speed", "lectures": "L14-15",
-      "topic": "Hick-Hyman, Fitts, the 0.1 / 1 / 10 s deadlines, flat vs. nested menus, Dock zoom",
-      "doubleXp": true,
-      "boss": { "name": "The Fitts Fiend", "style": "fiend", "tagline": "Tiny. Far away. Never at the edge of the screen.",
-                "taunts": ["Catch me! I'm 4 pixels wide.", "I made the button WIDER. You were moving UP.", "Spinner? You'll get a spinner in 3 seconds."] },
-      "minigames": ["hick", "fitts", "deadline"],
-      "intro": [
-        { "who": "jensen", "text": "The Speed Lab! Here we measure how fast humans decide, move and wait. I do all three at once. It's called a keynote." },
-        { "who": "jensen", "text": "Hix and Fitz run this lab. They're twins. One of them is twice as far away and twice as wide, so it evens out." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "Fast! By my math you answered in 0.003 GPU-hours. Speaking of fast... (reaches into jacket)" },
-        { "who": "jensen", "text": "...No. No. I promised Legal: no unveiling chips in hallways. To the incident review!" }
-      ],
-      "npcs": [
-        { "id": "hix", "name": "Hix", "role": "Decision timing", "look": "hix", "x": 280, "y": 350, "lines": [
-          "I'm Hix. Every interaction has three stages: perceive and decide, move, then wait. I do deciding. Hick-Hyman law: T = a + b * log2(n).",
-          "n is the number of EQUALLY LIKELY options. log2(n) is the number of halvings until one option is left. So each doubling adds about the same time. 8 options is not 8 times slower than 1.",
-          "If the options aren't equally likely, the basic law doesn't apply. In the demo, 8 options with one 80% likely took about as long as 4 equal options.",
-          "With many UNFAMILIAR options, search takes over and time grows with every item - linear - not with every doubling. That's why a brand-new 30-icon home screen is slow.",
-          "Design for deciding: make options look like what they do, keep them in the same place, put frequent ones first. With practice, experts beat my law.",
-          "Flat menus are faster when familiar. Nested menus have fewer options per level, but ambiguous groups cost time. Is a webcam in Peripherals or Accessories? Group only when the names are obvious."
-        ] },
-        { "id": "fitz", "name": "Fitz", "role": "Pointing range", "look": "fitz", "x": 1000, "y": 350, "lines": [
-          "Fitz. I do moving. Fitts' law: T = a + b * log2(1 + D/W). D is the distance to the target's centre. W is its width ALONG the direction of movement.",
-          "log2(1 + D/W) is the index of difficulty, ID. The D/W RATIO decides the time. Double the distance or halve the width, and ID goes up by 1.",
-          "D=300, W=40: ID is log2(8.5), about 3.1. D=600, W=40: log2(16) = 4. D=600, W=80: back to about 3.1. A larger far target compensates.",
-          "Screen edges and corners are the easiest targets: the cursor stops there, so the effective width is infinite and ID goes to 0. Only 19% of the class got that one.",
-          "Making a small target larger helps a lot. Making a large one larger helps little. And Dock zoom doesn't help clicking at all - the clickable area is the same. It only helps recognition.",
-          "Design for pointing: large targets, space between them - keep Send far from Trash - and frequent targets where errors are rare, like the screen edge."
-        ] },
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 640, "y": 560, "lines": [
-          "I time the waiting. Three deadlines. Fixed human limits; practice doesn't change them.",
-          "0.1 seconds: the limit for perceiving cause and effect. Show that the action was received. Miss it and users keep clicking. Hello, duplicate print jobs.",
-          "1 second: the longest pause acceptable in conversation. Finish, or show that you're busy. Miss it and users doubt it worked and click again.",
-          "10 seconds: how long we can hold a step in working memory. Keep steps short. Think of a recipe as one paragraph versus numbered steps.",
-          "There's no single right interface; every choice is a trade-off. A typed date field is fine for your birthday. A date picker is better for 'this Friday' - no recall needed.",
-          "Jensen's response time to 'is the chip ready?': 0.02 seconds. Accuracy of the response: severity 3."
-        ] }
-      ]
-    },
-    {
-      "id": 9, "hour": "4:00", "name": "Incident Review", "room": "incident", "lectures": "L16",
-      "topic": "Mistake and slip subtypes, affordance vs. signifier, constraints, recovery",
-      "doubleXp": true,
-      "boss": { "name": "The Modal Menace", "style": "modal", "tagline": "Are you sure? [OK] [OK] [OK]",
-                "taunts": ["Are you sure? There is no Cancel.", "It's the user's fault. It's always the user's fault.", "Undo? I don't know that word."] },
-      "minigames": ["sort_slip_types", "sort_mistake_types", "sort_error_tools"],
-      "intro": [
-        { "who": "jensen", "text": "Incident review. Somebody pressed the big red button. In fairness, I made it big. And red. And unlabeled. And next to the coffee button." },
-        { "who": "jensen", "text": "We run blameless post-mortems here. We blame the design. My proposed fix is more cores. The committee is 'considering' it." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "Root cause: the button. Corrective action: a second, bigger button that undoes the first button. I call it... Undo Ultra." },
-        { "who": "jensen", "text": "(the fog machine starts) Not now! ... The Ethics Council is next. Stand up straight. They can smell a pre-ticked checkbox." }
-      ],
-      "npcs": [
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 300, "y": 350, "lines": [
-          "Incident review. Good design does two things: it PREVENTS errors and helps users RECOVER. Errors are where the design failed to bridge a gulf. Not the user's fault.",
-          "Mistake: the user misunderstands the system - wrong goal, misread signal, wrong conclusion. Slip: they understood, but did the wrong action.",
-          "Mistake types. Rule-based: a familiar rule in the wrong situation - the red window button does something different on every OS.",
-          "Knowledge-based: reasoning from incomplete information in a new situation - 'if I delete the cloud copy, does the local copy go too?' Memory-lapse: forgetting the plan after an interruption, like answering the same email twice.",
-          "Slip types. Capture: a habit takes over - Enter means new line in email, so you send half-finished chats. Mode: the system isn't in the state you expected - wrong keyboard language. Motor: the hand misfires - Cmd+Q instead of Cmd+W.",
-          "Exam traps. The 7:00 alarm rings at night: misread the AM/PM toggle? Mistake. Toggled PM by accident? Slip. Undo helps with BOTH. A clearer label mostly prevents mistakes."
-        ] },
-        { "id": "norm", "name": "Norm", "role": "Facilities", "look": "norm", "x": 980, "y": 360, "lines": [
-          "Affordance: what an object lets you do. It's a relationship between object and person. A high shelf affords reaching for a tall fella, not for me. Ask: 'can I do it?'",
-          "Signifier: a visible cue to what you can do and where. Ask: 'how do I know?' A raised 3D button is one. Flat design removed signifiers and hid affordances.",
-          "They're independent. Swipe-to-delete: affordance, no signifier. A 'Room 1714' label styled like a link you can't click: signifier, no affordance. Mismatches cause errors.",
-          "Constraint: makes the wrong action impossible - not refused after the fact. HDMI fits one way. A blender won't start without the cup. You can't pick a departure date before arrival.",
-          "Recovery: errors will happen, so make them easy to see and easy to undo. Highlight each bad field with its own message. A 10-second unsend. Undo and redo."
-        ] },
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 640, "y": 560, "lines": [
-          "Against mistakes: give clear, correct information, give feedback so mistakes are caught quickly, and let people backtrack. Mistakes are the harder fix - usually a redesign, clearer info, or training.",
-          "Against slips: make actions reversible, offer undo, and make risky actions hard to do by accident. Often it's just better UI: spacing, layout, highlights, constraints.",
-          "I once put 'Delete account' right next to 'Save'. On purpose. That's not a slip. That's a confession."
-        ] }
-      ]
-    },
-    {
-      "id": 10, "hour": "5:00", "name": "Ethics Council", "room": "ethics", "lectures": "L17",
-      "topic": "Nielsen's 10 heuristics, severity 0-4 from frequency/impact/persistence, dark patterns by cognitive limit",
-      "doubleXp": true,
-      "boss": { "name": "The Dark Pattern Lord", "style": "darklord", "tagline": "ACCEPT ALL. (no thanks)",
-                "taunts": ["I pre-selected the wrong answer for you. You're welcome.", "Your hearts auto-renew at full price.", "There was a 'skip' link. It was grey. On grey."] },
-      "minigames": ["bughunt", "sort_dark_patterns"],
-      "intro": [
-        { "who": "jensen", "text": "The Ethics Council meets at five. Attendance is optional. The 'optional' checkbox is pre-ticked, grey, and four pixels wide. Dex designed it. Years ago." },
-        { "who": "jensen", "text": "We don't do that anymore. Today you judge interfaces properly: with ten heuristics and a number from zero to four." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "The council thanks you. Dex is crying, but in an ethical way." },
-        { "who": "jensen", "text": "One more room before my keynote. It's the one that matters to everybody." }
-      ],
-      "npcs": [
-        { "id": "sev", "name": "Sev", "role": "QA lead", "look": "sev", "x": 300, "y": 350, "lines": [
-          "My time to shine. Heuristic evaluation: a cheap expert review of an interface against a short list of principles. Evaluators work on their own - no designers present - and merge their problems afterward.",
-          "3 to 5 evaluators usually find about 75% of problems.",
-          "Nielsen's ten. 1: visibility of system status. 2: match between system and the real world. 3: user control and freedom. 4: consistency and standards. 5: error prevention.",
-          "6: recognition rather than recall. 7: flexibility and efficiency of use. 8: aesthetic and minimalist design. 9: help users recognize, diagnose and recover from errors. 10: help and documentation.",
-          "Severity, 0 to 4, from three aspects: frequency, impact, persistence. 1 is cosmetic. 2 is minor: one aspect bad. 3 is major: two bad. 4 is catastrophe: all three.",
-          "Write-up: where, what, which heuristic, severity, concrete fix. Go through the interface twice. And do NOT invent a problem for every heuristic. If nothing breaks 'help and documentation', report nothing."
-        ] },
-        { "id": "dex", "name": "Dex", "role": "Designer (reformed)", "look": "dex", "x": 980, "y": 360, "lines": [
-          "Dark patterns. I know them all. They use what we know about human limits AGAINST users - deception, steering, pressure - for money, engagement, or data.",
-          "PERCEPTION: make ads look like content, put things where people expect to click, make the user's option look weaker, hide key info in the periphery.",
-          "MEMORY: overload with numbers, interrupt, don't remind - silent renewals - or keep options off screen to force recall. Like a checkout that hides its markup among many fees.",
-          "DECISIONS: pre-select or highlight the designer's choice, overwhelm with options - one consent screen had 137 vendor settings - disguise options, leave out key info.",
-          "ACTION: a large bright target for the designer's choice and a tiny weak one for yours. Fake signifiers, like fake X buttons. Quietly re-checking boxes when you scroll.",
-          "I built a 'No thanks' link once. Blue. Tiny. Next to a huge yellow button. I see it when I close my eyes."
-        ] },
-        { "id": "wren", "name": "Dr. Wren", "role": "User researcher", "look": "wren", "x": 640, "y": 560, "lines": [
-          "NOTE: the sign-up form example. Vague error message = severity 3. Common, high impact, not persistent.",
-          "NOTE: expected number format not specified = severity 2. First try only, low impact.",
-          "NOTE: error at the top of the page, in peripheral vision = severity 4. Common, high impact, persistent. FIX: move it next to 'Create account'.",
-          "NOTE TO SELF: heuristics map to lectures. Status = deadlines. Recognition = memory. Error prevention = constraints. Minimalist = perception. Cluster name: it all connects."
-        ] }
-      ]
-    },
-    {
-      "id": 11, "hour": "6:00", "name": "Accessibility Audit", "room": "access", "lectures": "L18",
-      "topic": "Impairment types, WCAG POUR, contrast 4.5:1, keyboard access, screen readers",
-      "doubleXp": true,
-      "boss": { "name": "The Low-Contrast Ghost", "style": "ghost", "tagline": "Grey text. Grey background. Grey intentions.",
-                "taunts": ["Can't read me? Works on MY monitor.", "My Delete button only appears on hover.", "Link, read more. Link, read more. Link, read more."] },
-      "minigames": ["sort_pour", "sort_impairments"],
-      "intro": [
-        { "who": "jensen", "text": "Accessibility audit. I asked if we could fix accessibility with more cores. Tab said no. Tab said it without touching a mouse, which was somehow more intimidating." },
-        { "who": "jensen", "text": "Fun fact: the jacket is fully keyboard-navigable." }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "Now the building works for everyone. Even the jacket's parking spot got a curb cut." },
-        { "who": "jensen", "text": "Intern... it's time. Seven o'clock. My keynote. You're the opening act. And the closing act. And the Q&A." }
-      ],
-      "npcs": [
-        { "id": "tab", "name": "Tab", "role": "Accessibility lead", "look": "tab", "x": 300, "y": 350, "lines": [
-          "I'm Tab. I've navigated this whole building without a mouse. Not being able to use a product is a design problem.",
-          "20% of people are born with an impairment. 80% will have one by age 85. And impairments can be permanent, temporary or situational.",
-          "Hearing: deaf from birth, an ear infection, or just a loud concert. Physical: arthritis, a broken finger, or holding a cup. Cognitive: dyslexia, a concussion, or plain stress.",
-          "WCAG has four principles: POUR. PERCEIVABLE: never rely on colour alone, zoom to 200% with no side-scrolling, and contrast of 4.5 to 1 or higher.",
-          "OPERABLE: large, reachable targets; EVERYTHING works with the keyboard alone - no Delete button that appears only on hover - and simple alternatives to precise gestures, like a file picker next to drag-and-drop.",
-          "UNDERSTANDABLE: clearly visible labels, recognition over recall, good error messages, plain language. ROBUST: it works with assistive technology."
-        ] },
-        { "id": "iris", "name": "Iris", "role": "Display tech", "look": "iris", "x": 980, "y": 360, "lines": [
-          "Contrast: 1 to 1 is none, 21 to 1 is black on white. The minimum is 4.5 to 1. Hue doesn't count - only lightness. Never grey on grey. I'm looking at you, ghost in the next room.",
-          "Red-green colour blindness affects 8% of men and 0.5% of women. So colour is never the only cue.",
-          "Screen readers read the CODE, not the look. Two pages that look identical can sound completely different.",
-          "A tagged page reads: 'heading level 1, Book a study room'. An untagged one reads: 'IMG_2041.img, image... link, read more... edit text, blank.'",
-          "So: a real page title and heading tags, alt text on every image, labels on every field and button, and descriptive link names. Not 'read more'."
-        ] },
-        { "id": "norm", "name": "Norm", "role": "Facilities", "look": "norm", "x": 640, "y": 560, "lines": [
-          "Design for all. Curb cuts help strollers and luggage too. Text messaging grew out of a 1960s device for deaf users. And more 18-to-25-year-olds use subtitles than folks my age.",
-          "The testing tools - WAVE, Accessibility Scanner, Accessibility Inspector, the vision-deficiency simulator in Chrome DevTools - are minimum checks. You still need to test with diverse users.",
-          "WebAIM Million 2025: 95% of the top million home pages failed at least one check. 79% had low contrast. 56% had images missing alt text. 48% had missing form labels. 45% had empty links.",
-          "Why bother? It helps everyone, a diverse test pool finds more problems, it's the right thing to do - and you can be sued. Domino's lost a case brought by a blind customer who couldn't order with a screen reader."
-        ] }
-      ]
-    },
-    {
-      "id": 12, "hour": "7:00", "name": "FINAL BOSS: Jensen's Keynote", "room": "keynote", "lectures": "L2-18",
-      "topic": "Mock exam: 30 mixed MCQs weighted to Lectures 12-18 (out of 60), then 2 short answers you self-mark",
-      "doubleXp": true,
-      "boss": { "name": "Jensen's Keynote", "style": "keynote", "tagline": "Thirty slides. Two short answers. One fog machine.",
-                "taunts": ["That slide did not land. The jacket winced.", "Bold answer. Wrong, but bold.", "The fog machine is disappointed."] },
-      "minigames": [],
-      "intro": [
-        { "who": "jensen", "text": "(spotlight) (fog) Ladies and gentlemen, interns of all ages!" },
-        { "who": "jensen", "text": "Tonight I unveil the future. But first: thirty questions, two marks each. Then two short answers. I'm told this is called 'an exam'. I prefer 'interactive keynote'." },
-        { "who": "jensen", "text": "For each short answer: name the concept, apply it to the scenario, give a concrete fix. That's how I do chips, too. Begin!" }
-      ],
-      "outro": [
-        { "who": "jensen", "text": "Standing ovation! You are hereby promoted from intern to 'person the jacket nods at'." },
-        { "who": "jensen", "text": "Now go to sleep. The real one is Saturday at 8:30 AM: about 50 minutes for the MCQs, about 12 minutes per short answer. No GPU-hours required." }
-      ],
-      "npcs": []
+     "who": "jensen",
+     "text": "First: badge in, learn what HCI even is, and survive your first Design Review. A Bad UI lives behind that door. We don't talk about how it got in."
     }
-  ]
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You crossed both gulfs before 9 AM! I haven't seen onboarding this fast since we taught the jacket to use the elevator."
+    },
+    {
+     "who": "jensen",
+     "text": "Next stop: the User Research Lab. They will ask about your feelings. Answer in GPU-hours."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "gail",
+     "name": "Gail",
+     "role": "Security desk",
+     "look": "gail",
+     "x": 300,
+     "y": 330,
+     "lines": [
+      "Badge, please. ... Fine. For the record, the jacket's badge has Level 9 clearance. Yours opens the lobby and one (1) fridge.",
+      "Orientation fact: HCI is about the design, evaluation and implementation of interactive computing systems for human use.",
+      "Four pieces: human, computer, interaction, task. A 'computer' is ANY interactive computing system. My thermostat counts. A mechanical barometer does not.",
+      "History lesson. B-17 pilots kept landing gear-up, because the gear and flap levers looked identical and sat side by side.",
+      "Fitts and Jones studied 460 'pilot error' reports. Chapanis fixed the levers with shape coding: a wheel for gear, a wedge for flaps.",
+      "Those errors were slips, and the moral is on our wall: don't blame the user for faulty design. I blame the turnstile daily."
+     ]
+    },
+    {
+     "id": "norm",
+     "name": "Norm",
+     "role": "Facilities",
+     "look": "norm",
+     "x": 640,
+     "y": 520,
+     "lines": [
+      "Name's Norm. I maintain the two gulfs in this lobby. Mind the gap.",
+      "Gulf of execution: 'How do I work this? What can I do?' You cross it by forming a goal, forming an intention, specifying actions, then performing them.",
+      "Gulf of evaluation: 'What happened? Is this what I wanted?' You cross it by perceiving the state, interpreting it, and comparing it with your goal.",
+      "A mistake is wrong reasoning: a wrong goal or plan, a misread signal, a wrong conclusion. Mistakes can happen in BOTH gulfs.",
+      "A slip is a wrong action, at the perform step. Wanting espresso from our drip machine is a mistake. Pouring the grounds into the carafe is a slip. I've done both today."
+     ]
+    },
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 960,
+     "y": 340,
+     "lines": [
+      "Sev. QA. I rate everything from 0 to 4. This lobby: severity 2. Your handshake: 1, cosmetic.",
+      "Usability components: learnability, memorability, effectiveness, efficiency, visibility, errors, satisfaction. In short: don't make users think.",
+      "Effective means you can reach the goal. Efficient means it's fast. Our 12-step parking site is effective but not efficient.",
+      "Usefulness = utility plus usability. It has the functions AND people can use them. Human-centred design means involving users at every step.",
+      "There are six views of interaction: dialogue, transmission, tool use, optimal behaviour, experience, control. The one you pick decides what you measure.",
+      "Transmission is signal lost in noise, like an ATM not registering your card. Control is correcting until the gap to the goal closes. That briefing: severity 0. Go."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "hour": "9:00",
+   "name": "User Research Lab",
+   "room": "research",
+   "lectures": "L4-5",
+   "topic": "Needs vs. solutions, the needs 2x2, interviews, surveys, observation, contextual inquiry, recruiting, leading questions",
+   "doubleXp": false,
+   "boss": {
+    "name": "The Latent Lurker",
+    "style": "lurker",
+    "tagline": "The need nobody mentions, because nobody knows it's there.",
+    "taunts": [
+     "You didn't even know you needed that answer.",
+     "Just ASK them what they want. What could go wrong?",
+     "Don't you agree that I'm winning?"
+    ]
+   },
+   "minigames": [
+    "sort_needs",
+    "sort_methods",
+    "sort_leading"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "Ladies and gentlemen... oh. It's just you. Well, the fog machine was already running, so we continue."
+    },
+    {
+     "who": "jensen",
+     "text": "Users told me they wanted faster chips. So I made faster chips. Then they wanted even faster chips. Research suggests I may be missing something."
+    },
+    {
+     "who": "jensen",
+     "text": "Go find out what people actually NEED. I'd do it myself, but every answer I hear sounds like 'more cores'."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You found a latent need! I have one too: a second jacket, so the first jacket can take a vacation. It has 900 GPU-hours of leave saved up."
+    },
+    {
+     "who": "jensen",
+     "text": "Next: the sticky-note war room. Bring nothing sticky. They have enough."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "wren",
+     "name": "Dr. Wren",
+     "role": "User researcher",
+     "look": "wren",
+     "x": 280,
+     "y": 360,
+     "lines": [
+      "[P1-1] 'researcher is tired.' [P1-2] 'researcher now speaks only in sticky notes.' Cluster name: this is fine.",
+      "NOTE: a need is something that must be true for the goal to be reachable in a context. Needs are VERBS. Solutions are NOUNS.",
+      "NOTE: 'I need dark mode' is a solution. The need is 'read at night without being blinded'. If they name a thing, ask what they're trying to do.",
+      "NOTE: the 2x2. Aware + met = SATISFIED need (Ctrl+Z works). Aware + unmet = PAIN POINT (wants a custom shortcut, can't make one).",
+      "NOTE: Unaware + met = LATENT-SATISFIED (ABS brakes; noticed only if they vanish). Unaware + unmet = LATENT need (same 6 clicks every day, accepts it).",
+      "NOTE: interviews and surveys rely on self-report, so they mostly surface needs users are aware of. OBSERVATION finds latent needs. Stick that on your forehead."
+     ]
+    },
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 680,
+     "y": 540,
+     "lines": [
+      "I'm Dex. I used to write survey questions like 'How much do you love our product: a lot, or enormously?' I'm in recovery.",
+      "Structured interview: easy to plan, comparable answers, but rigid - you only learn what you asked. Unstructured: great for discovery, the participant sets the topics, but hard to compare.",
+      "Semi-structured is a script plus neutral probes: comparable AND some discovery. Surveys scale and are good for confirmation, but they're shallow and can't discover.",
+      "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion. Bad: 'Was there a problem with the fit?' Better: 'What led you to return it?'",
+      "Running one: pilot first. Then intro, consent, questions, cool-off, thank them. Two interviewers - one asks, one takes notes. One question at a time. Don't argue. Even smiling can lead.",
+      "Recruiting: you and the client are NOT representative users. Cover the range, including extreme users and non-users, and screen first. 5 to 10 people for interviews; hundreds for surveys."
+     ]
+    },
+    {
+     "id": "mira",
+     "name": "Mira",
+     "role": "Observation room",
+     "look": "mira",
+     "x": 1000,
+     "y": 350,
+     "lines": [
+      "Shh. I'm observing. Controlled observation is reproducible, with clean, comparable data - like our driving simulator. But it's not natural, and people act differently when watched. That's the Hawthorne effect. Stop posing.",
+      "Naturalistic observation is ecologically valid and finds new issues. But it's uncontrolled, needs many subjects and costs a lot. SHRP2 watched 3,500 drivers - 2 petabytes, 50 million dollars - because crashes are rare.",
+      "Contextual inquiry: you observe while they talk you through the task. You see real reasoning and real workarounds.",
+      "It's not for confidential, very long, in-the-head or non-interruptible tasks. Nobody wants 'and why that artery?' in the middle of surgery.",
+      "New project, and you want to discover needs? Start by observing users in context. Now excuse me - the jacket is behind the glass and it's behaving VERY naturally."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "hour": "10:00",
+   "name": "Sticky-Note War Room",
+   "room": "warroom",
+   "lectures": "L6",
+   "topic": "Coding -> affinity mapping -> thematic analysis -> needs; the role of quantitative analysis",
+   "doubleXp": false,
+   "boss": {
+    "name": "The Clutter Cluster",
+    "style": "cluster",
+    "tagline": "Four thousand sticky notes with one shared grudge.",
+    "taunts": [
+     "Sort me by participant. I dare you.",
+     "That's a solution, not a need!",
+     "100% of 3 users agree with me."
+    ]
+   },
+   "minigames": [
+    "sort_analysis"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "This is the war room. We are at war with a wall."
+    },
+    {
+     "who": "jensen",
+     "text": "Somewhere under four thousand sticky notes is a user need. And possibly my car keys."
+    },
+    {
+     "who": "jensen",
+     "text": "I offered to analyze the interviews with more cores. Wren handed me a sticky note. It said 'no'."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You tamed the wall! I'll name a chip after it: 'The Wall 9000'. I'm told that's just a wall with more cores."
+    },
+    {
+     "who": "jensen",
+     "text": "Next: the whiteboard room. Markers are rationed. One marker costs 40 GPU-hours."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "wren",
+     "name": "Dr. Wren",
+     "role": "User researcher",
+     "look": "wren",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "[W-1] 'welcome to the wall.' [W-2] 'the wall has opinions.'",
+      "STEP 1, CODING: put short labels on the data. Codes come bottom-up from the data or top-down from theory. Usually a mix.",
+      "Make several passes. Keep an ID on every quote, like P2-3. Keep a codebook: name, definition, rule.",
+      "STEP 2, AFFINITY MAPPING: cluster the labels by MEANING. Not by participant. Not by question.",
+      "Then walk the wall: merge, split, clone. Name each cluster with a SENTENCE.",
+      "STEP 3, THEMATIC ANALYSIS: assign themes to clusters, check them against the research question, then turn themes into needs. THIS is the step that identifies needs."
+     ]
+    },
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 980,
+     "y": 380,
+     "lines": [
+      "I count things. Quantitative analysis comes AFTER the themes, and it only estimates frequency or severity.",
+      "Example: '3 of 3 couldn't tell what was happening.' Counts, not percentages. Three people are not '100% of humanity'.",
+      "To turn a theme into a need, ask: what were they trying to do? What was missing or unreliable? Can you phrase it as a verb?",
+      "'They fail when work isn't saved' becomes the need 'save work to return to it later'. Not 'an autosave button' - that's a solution. Severity of mixing those up: 3."
+     ]
+    },
+    {
+     "id": "pip",
+     "name": "Pip",
+     "role": "Fellow intern",
+     "look": "pip",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "Help. I clustered all the notes by participant and Dr. Wren just... sighed in yellow.",
+      "So it goes: coding, then affinity mapping, then thematic analysis, then needs. I wrote that on a sticky note. Then I lost the sticky note. On the wall.",
+      "Example from the support study: the codes 'long-wait', 'bot-loop' and 'gave-up' cluster into 'support doesn't move me toward a resolution'.",
+      "Theme: users abandon support when progress stalls. Need: KNOW that their issue is progressing toward a resolution. A verb! I did a verb!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "hour": "11:00",
+   "name": "Whiteboard Room",
+   "room": "whiteboard",
+   "lectures": "L7-8",
+   "topic": "Tasks, HTA and plans, requirements vs. solutions, simple/moderate/complex tasks, low-fi prototypes, flow diagrams",
+   "doubleXp": false,
+   "boss": {
+    "name": "The Tangle Tree",
+    "style": "tangle",
+    "tagline": "An HTA that grew without a single plan.",
+    "taunts": [
+     "Step 3 comes before step 1. The numbers said so.",
+     "Requirement: a big red button. (That's a solution.)",
+     "Every path leads back to me."
+    ]
+   },
+   "minigames": [
+    "sort_requirements",
+    "sort_prototype_diff"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "The whiteboard room! Every great product starts as a drawing I don't understand."
+    },
+    {
+     "who": "jensen",
+     "text": "I proposed solving this task with more cores. I was told to 'define the task first'. Insubordination. Proceed."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You untangled it! In my day we had no plans. Just vibes and a 40-pin connector."
+    },
+    {
+     "who": "jensen",
+     "text": "Lunch is next. Lunch is 0.75 GPU-hours. It is also a usability test. Everything here is also a usability test."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 320,
+     "y": 350,
+     "lines": [
+      "A task is a goal plus an ordered set of actions. An action is the smallest task worth analyzing.",
+      "Hierarchical task analysis: decompose the task into subtasks and actions. Stop when it's no longer useful.",
+      "Then write a PLAN for each parent node. Plan types: fixed sequence, optional (if X do Y), wait for an event, cycle, time-sharing, discretionary.",
+      "The trap only 16% of the class dodged: HTA numbering does NOT set execution order. The plans do.",
+      "Check for omissions, and keep each level balanced. I once shipped an HTA where step 3 was 'trick the user'. Dark times."
+     ]
+    },
+    {
+     "id": "pip",
+     "name": "Pip",
+     "role": "Fellow intern",
+     "look": "pip",
+     "x": 940,
+     "y": 360,
+     "lines": [
+      "Requirements! They're what users must know, have, or be able to do: a starting condition plus a desired outcome. No implementation details.",
+      "'Previous changes are available after a restart' is a requirement. 'A restore button' is a solution. I keep a swear jar for nouns.",
+      "Pick 3 tasks. Simple is an ordinary path. Moderate adds a decision point. Complex adds recovery and dependencies.",
+      "Generate several solutions, walk each one through the 3 tasks, and prototype the one that supports most of them."
+     ]
+    },
+    {
+     "id": "paige",
+     "name": "Paige",
+     "role": "The 'computer'",
+     "look": "paige",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "I'm Paige. I play the 'computer' in paper prototype tests. I swap the paper screens. My refresh rate is one Paige per second.",
+      "Low-fi paper prototypes are fast, cheap and easy to change, and they keep attention on the big picture.",
+      "Add a flow diagram: screens as boxes, actions or events on the arrows, EVERY path shown.",
+      "If you build two prototypes to compare, they must differ in HOW users do the task: interaction style, device, or information structure.",
+      "New colours, fonts, rearranged elements or renamed buttons don't count. That's the same prototype in a different jacket. Don't tell the jacket I said that."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "hour": "12:00",
+   "name": "Lunch Usability Test",
+   "room": "cafeteria",
+   "lectures": "L9-11",
+   "topic": "Study planning, roles, task prompts without hidden help, recording outcomes, within- vs. between-group, counterbalancing, fix failures first, fidelity, navigation maps",
+   "doubleXp": false,
+   "boss": {
+    "name": "The Order-Effect Ogre",
+    "style": "ogre",
+    "tagline": "It tested both designs in the same order on everyone. It learned nothing. It is very tired.",
+    "taunts": [
+     "Tap 'Answer', then tap 'Correct'. Oops, hidden help.",
+     "40% of 5 users fear me.",
+     "I fix the cosmetic problems first!"
+    ]
+   },
+   "minigames": [
+    "sort_paper",
+    "sort_within_between",
+    "sort_prompts"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "Lunch! Today's special is the new cafeteria kiosk. Nobody has ever successfully ordered soup."
+    },
+    {
+     "who": "jensen",
+     "text": "I suggested giving the kiosk more cores. Sev suggested 'watching five people use it'. We compromised: you do it."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "The soup remains undefeated, but YOU passed. Now the afternoon: the hard half. Lectures 12 to 18."
+    },
+    {
+     "who": "jensen",
+     "text": "It's worth double XP. I approved it myself. The jacket co-signed."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "paige",
+     "name": "Paige",
+     "role": "The 'computer'",
+     "look": "paige",
+     "x": 300,
+     "y": 360,
+     "lines": [
+      "Welcome to the lunch test. 5 users find most problems in a qualitative study. And one user with a prototype beats 50 with a finished product.",
+      "Roles: the facilitator reads the script, stays neutral and prompts think-aloud. The 'computer' - me - swaps screens and logs actions. Observers observe.",
+      "Always tell participants: we're testing the interface, not you.",
+      "Task prompts: give a scenario and context, let users choose the details, give no instructions, and NO hidden help - that's using the UI's own labels.",
+      "Bad: 'Use e-Transfer to send $20 to Alex.' Better: 'You owe Alex $20 for dinner. Pay them back.'"
+     ]
+    },
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 960,
+     "y": 350,
+     "lines": [
+      "Record every attempt. Success: they reached the success condition. Fail: they gave up or the facilitator moved on. Log errors and assists too.",
+      "Pick no-help or minimal-help for ALL sessions, and log every assist.",
+      "Within-group: each person tries both designs. Needs fewer people - the right call with only 6 participants - but learning and fatigue cause order effects. So counterbalance the order.",
+      "Between-group: each person tries one design. Needs more people, and group differences can bias results.",
+      "Analysis: one row per attempt, summarize by task, group incidents. Fix failure-causing problems FIRST, even if they're less frequent.",
+      "Report '2 of 5 users', not percentages, and back each change with evidence. This soup: severity 4. It blocks the task."
+     ]
+    },
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "Paper prototypes are good for the concept, missing features, navigation and flow, terminology and screen contents.",
+      "They're NOT good for look, feel and efficiency, response time, or natural exploration.",
+      "Fidelity has three dimensions: interactivity, visuals, content. Low is paper. Medium is a wireframe - clickable along fixed paths, real labels, greyscale. High is coded.",
+      "Check your navigation map for orphan pages you can't reach, dead ends with no way back, and paths that are too long.",
+      "HTA upper levels map to top menus, lower levels to submenus, plans to screen order. I once designed a dead end on purpose. It was a cancellation page. I'm sorry."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "hour": "1:00",
+   "name": "Display Lab",
+   "room": "display",
+   "lectures": "L12",
+   "topic": "Perception, Gestalt laws, experience/context/task, the eye isn't a camera, peripheral vision",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Peripheral Phantom",
+    "style": "phantom",
+    "tagline": "You can only see it when you aren't looking at it.",
+    "taunts": [
+     "I put the error message over THERE. Did you see it? No.",
+     "Your eye is a camera. Trust me.",
+     "Look away. I'm sharper in the corner of your eye."
+    ]
+   },
+   "minigames": [
+    "sort_gestalt",
+    "sort_vision_guides"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "The Display Lab. Sixteen thousand nits. Do not look directly at the demo wall. Or do. Perception is biased anyway."
+    },
+    {
+     "who": "jensen",
+     "text": "People see what they expect to see. For example, right now I see a standing ovation."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You defeated something you could barely see! That's also our competitive strategy. I'm kidding. I can't see them either."
+    },
+    {
+     "who": "jensen",
+     "text": "Next: the Memory Leak Bay. I forget why it's called that."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "iris",
+     "name": "Iris",
+     "role": "Display tech",
+     "look": "iris",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "I'm Iris. Rule one of this lab: perception is biased. We see what we expect to see. The screen you designed is not the screen in the user's head.",
+      "Vision is guided by four things: innate biases - we look for structure, that's Gestalt - plus experience, context, and task.",
+      "Gestalt is German for 'form'. Perception is holistic: we see shapes, not separate lines.",
+      "Proximity: we group items that are close together. Similarity: items that look alike seem the same kind - unread emails bold, read ones not.",
+      "Continuity: we see continuous forms, so truncated messages seem to continue off screen. Closure: we complete open figures, so a partly hidden icon reads as whole.",
+      "Symmetry: overlapping brackets read as pairs. Figure/ground: the white active tab looks in front of the grey tabs. That's all six."
+     ]
+    },
+    {
+     "id": "norm",
+     "name": "Norm",
+     "role": "Facilities",
+     "look": "norm",
+     "x": 660,
+     "y": 560,
+     "lines": [
+      "Experience: if a button was in one place on the last screen, folks expect it there again, with the same function. Keep things consistent. I learned that the day they moved the light switches.",
+      "Context: the same thing looks different depending on what's around it. Calculator and phone keypads put the digits in different orders, and people adapt to each.",
+      "Task: our goals filter what we notice. Ask me how many monitors are in here - no idea. Ask me which ones flicker."
+     ]
+    },
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 990,
+     "y": 360,
+     "lines": [
+      "The eye is not a camera. It compares instead of measuring. We're sensitive to differences - edges, contrast - not absolute brightness or colour. That's why misleading charts work.",
+      "Peripheral vision is weak. Only about 1% of the visual field, the fovea, is sharp. The periphery is low resolution and mainly picks up motion.",
+      "Eyes move about 4 times a second and the brain fills in the rest.",
+      "Maria enters an invalid postal code. The error shows far from the field, in her periphery. She never sees it. Put the error NEXT to the field. Severity of not doing that: 4.",
+      "Rules to quote: group related items, keep layouts consistent and organized, use multiple cues - colour plus icon plus text - and put important messages where the user is looking."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "hour": "2:00",
+   "name": "Memory Leak Bay",
+   "room": "memory",
+   "lectures": "L13",
+   "topic": "Working vs. long-term memory, chunking, recognition over recall, the 5 design principles",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Recall Wraith",
+    "style": "wraith",
+    "tagline": "It hides every option and asks you to type it from memory.",
+    "taunts": [
+     "What was option B again? Type it from memory.",
+     "Hold these 12 things in your head. I'll wait.",
+     "I never remind. I never clean up."
+    ]
+   },
+   "minigames": [
+    "sort_memory_principles",
+    "sort_wm_ltm"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "The Memory Leak Bay. Something in here leaks memory. Possibly me. What were we talking about?"
+    },
+    {
+     "who": "jensen",
+     "text": "I fixed human memory once. I added more cores. To a human. HR has the details."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "You remembered everything! I will treasure this moment forever. Or for about ten seconds - whichever one is working memory."
+    },
+    {
+     "who": "jensen",
+     "text": "To the Speed Lab! Walk fast. They're timing the hallway."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "cache",
+     "name": "Cache",
+     "role": "Memory engineer",
+     "look": "cache",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "Hi, I'm... one sec. Cache! I'm Cache. Working memory holds about 4 items, and my name is apparently number five.",
+      "Working memory holds things for the current task: the goal, what's done, what's next. It's volatile - new items, distractions or a task switch push old items out, and it's cleared when the task ends.",
+      "Long-term memory is very large but lossy: it keeps the gist and loses arbitrary detail.",
+      "Picture working memory as searchlights pointed at a few items, and long-term memory as a dark warehouse full of stuff.",
+      "Chunking helps: group items into meaningful units. 1 3 5 7 9 11 13 is seven items - or ONE chunk: 'odd numbers 1 to 13'."
+     ]
+    },
+    {
+     "id": "wren",
+     "name": "Dr. Wren",
+     "role": "User researcher",
+     "look": "wren",
+     "x": 980,
+     "y": 360,
+     "lines": [
+      "NOTE: interference demo. Do 17 + 26 between seeing and recalling a row of numbers, and the row is gone. Task switching hurts working memory.",
+      "NOTE: false-memory demo. After bed, rest, tired, doze... most people 'remember' SLEEP. It was never on the list. Long-term memory keeps concepts, not details.",
+      "NOTE: Blake et al., 2015. Few people could draw the Apple logo from memory. Many couldn't even pick it out of look-alikes.",
+      "NOTE: recall is hard. Recognition is easier - but still imperfect. BIG STICKY: design the interface so users don't have to remember."
+     ]
+    },
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "Five things the interface should do. One: CARRY information for the user - freeze the header row so column labels stay visible while scrolling.",
+      "Two: CHUNK information - auto-format phone and card numbers as people type; autocomplete.",
+      "Three: REMIND the user - like nudges about emails you haven't replied to. Four: CLEAN UP after the user - prompt to save before closing, auto-insert the closing bracket.",
+      "Five: RECOGNITION over recall - 'continue watching', quick-reply options, showing each font rendered in its own style.",
+      "In my dark-pattern days I did the reverse: kept the cancel option off screen, so people had to recall it existed. The jacket still won't look at me."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "hour": "3:00",
+   "name": "Speed Lab",
+   "room": "speed",
+   "lectures": "L14-15",
+   "topic": "Hick-Hyman, Fitts, the 0.1 / 1 / 10 s deadlines, flat vs. nested menus, Dock zoom",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Fitts Fiend",
+    "style": "fiend",
+    "tagline": "Tiny. Far away. Never at the edge of the screen.",
+    "taunts": [
+     "Catch me! I'm 4 pixels wide.",
+     "I made the button WIDER. You were moving UP.",
+     "Spinner? You'll get a spinner in 3 seconds."
+    ]
+   },
+   "minigames": [
+    "hick",
+    "fitts",
+    "deadline",
+    "sort_action_laws"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "The Speed Lab! Here we measure how fast humans decide, move and wait. I do all three at once. It's called a keynote."
+    },
+    {
+     "who": "jensen",
+     "text": "Hix and Fitz run this lab. They're twins. One of them is twice as far away and twice as wide, so it evens out."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "Fast! By my math you answered in 0.003 GPU-hours. Speaking of fast... (reaches into jacket)"
+    },
+    {
+     "who": "jensen",
+     "text": "...No. No. I promised Legal: no unveiling chips in hallways. To the incident review!"
+    }
+   ],
+   "npcs": [
+    {
+     "id": "hix",
+     "name": "Hix",
+     "role": "Decision timing",
+     "look": "hix",
+     "x": 280,
+     "y": 350,
+     "lines": [
+      "I'm Hix. Every interaction has three stages: perceive and decide, move, then wait. I do deciding. Hick-Hyman law: T = a + b * log2(n).",
+      "n is the number of EQUALLY LIKELY options. log2(n) is the number of halvings until one option is left. So each doubling adds about the same time. 8 options is not 8 times slower than 1.",
+      "If the options aren't equally likely, the basic law doesn't apply. In the demo, 8 options with one 80% likely took about as long as 4 equal options.",
+      "With many UNFAMILIAR options, search takes over and time grows with every item - linear - not with every doubling. That's why a brand-new 30-icon home screen is slow.",
+      "Design for deciding: make options look like what they do, keep them in the same place, put frequent ones first. With practice, experts beat my law.",
+      "Flat menus are faster when familiar. Nested menus have fewer options per level, but ambiguous groups cost time. Is a webcam in Peripherals or Accessories? Group only when the names are obvious."
+     ]
+    },
+    {
+     "id": "fitz",
+     "name": "Fitz",
+     "role": "Pointing range",
+     "look": "fitz",
+     "x": 1000,
+     "y": 350,
+     "lines": [
+      "Fitz. I do moving. Fitts' law: T = a + b * log2(1 + D/W). D is the distance to the target's centre. W is its width ALONG the direction of movement.",
+      "log2(1 + D/W) is the index of difficulty, ID. The D/W RATIO decides the time. Double the distance or halve the width, and ID goes up by 1.",
+      "D=300, W=40: ID is log2(8.5), about 3.1. D=600, W=40: log2(16) = 4. D=600, W=80: back to about 3.1. A larger far target compensates.",
+      "Screen edges and corners are the easiest targets: the cursor stops there, so the effective width is infinite and ID goes to 0. Only 19% of the class got that one.",
+      "Making a small target larger helps a lot. Making a large one larger helps little. And Dock zoom doesn't help clicking at all - the clickable area is the same. It only helps recognition.",
+      "Design for pointing: large targets, space between them - keep Send far from Trash - and frequent targets where errors are rare, like the screen edge."
+     ]
+    },
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "I time the waiting. Three deadlines. Fixed human limits; practice doesn't change them.",
+      "0.1 seconds: the limit for perceiving cause and effect. Show that the action was received. Miss it and users keep clicking. Hello, duplicate print jobs.",
+      "1 second: the longest pause acceptable in conversation. Finish, or show that you're busy. Miss it and users doubt it worked and click again.",
+      "10 seconds: how long we can hold a step in working memory. Keep steps short. Think of a recipe as one paragraph versus numbered steps.",
+      "There's no single right interface; every choice is a trade-off. A typed date field is fine for your birthday. A date picker is better for 'this Friday' - no recall needed.",
+      "Jensen's response time to 'is the chip ready?': 0.02 seconds. Accuracy of the response: severity 3."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "hour": "4:00",
+   "name": "Incident Review",
+   "room": "incident",
+   "lectures": "L16",
+   "topic": "Mistake and slip subtypes, affordance vs. signifier, constraints, recovery",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Modal Menace",
+    "style": "modal",
+    "tagline": "Are you sure? [OK] [OK] [OK]",
+    "taunts": [
+     "Are you sure? There is no Cancel.",
+     "It's the user's fault. It's always the user's fault.",
+     "Undo? I don't know that word."
+    ]
+   },
+   "minigames": [
+    "sort_slip_types",
+    "sort_mistake_types",
+    "sort_error_tools",
+    "sort_mistake_slip"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "Incident review. Somebody pressed the big red button. In fairness, I made it big. And red. And unlabeled. And next to the coffee button."
+    },
+    {
+     "who": "jensen",
+     "text": "We run blameless post-mortems here. We blame the design. My proposed fix is more cores. The committee is 'considering' it."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "Root cause: the button. Corrective action: a second, bigger button that undoes the first button. I call it... Undo Ultra."
+    },
+    {
+     "who": "jensen",
+     "text": "(the fog machine starts) Not now! ... The Ethics Council is next. Stand up straight. They can smell a pre-ticked checkbox."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "Incident review. Good design does two things: it PREVENTS errors and helps users RECOVER. Errors are where the design failed to bridge a gulf. Not the user's fault.",
+      "Mistake: the user misunderstands the system - wrong goal, misread signal, wrong conclusion. Slip: they understood, but did the wrong action.",
+      "Mistake types. Rule-based: a familiar rule in the wrong situation - the red window button does something different on every OS.",
+      "Knowledge-based: reasoning from incomplete information in a new situation - 'if I delete the cloud copy, does the local copy go too?' Memory-lapse: forgetting the plan after an interruption, like answering the same email twice.",
+      "Slip types. Capture: a habit takes over - Enter means new line in email, so you send half-finished chats. Mode: the system isn't in the state you expected - wrong keyboard language. Motor: the hand misfires - Cmd+Q instead of Cmd+W.",
+      "Exam traps. The 7:00 alarm rings at night: misread the AM/PM toggle? Mistake. Toggled PM by accident? Slip. Undo helps with BOTH. A clearer label mostly prevents mistakes."
+     ]
+    },
+    {
+     "id": "norm",
+     "name": "Norm",
+     "role": "Facilities",
+     "look": "norm",
+     "x": 980,
+     "y": 360,
+     "lines": [
+      "Affordance: what an object lets you do. It's a relationship between object and person. A high shelf affords reaching for a tall fella, not for me. Ask: 'can I do it?'",
+      "Signifier: a visible cue to what you can do and where. Ask: 'how do I know?' A raised 3D button is one. Flat design removed signifiers and hid affordances.",
+      "They're independent. Swipe-to-delete: affordance, no signifier. A 'Room 1714' label styled like a link you can't click: signifier, no affordance. Mismatches cause errors.",
+      "Constraint: makes the wrong action impossible - not refused after the fact. HDMI fits one way. A blender won't start without the cup. You can't pick a departure date before arrival.",
+      "Recovery: errors will happen, so make them easy to see and easy to undo. Highlight each bad field with its own message. A 10-second unsend. Undo and redo."
+     ]
+    },
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "Against mistakes: give clear, correct information, give feedback so mistakes are caught quickly, and let people backtrack. Mistakes are the harder fix - usually a redesign, clearer info, or training.",
+      "Against slips: make actions reversible, offer undo, and make risky actions hard to do by accident. Often it's just better UI: spacing, layout, highlights, constraints.",
+      "I once put 'Delete account' right next to 'Save'. On purpose. That's not a slip. That's a confession."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "hour": "5:00",
+   "name": "Ethics Council",
+   "room": "ethics",
+   "lectures": "L17",
+   "topic": "Nielsen's 10 heuristics, severity 0-4 from frequency/impact/persistence, dark patterns by cognitive limit",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Dark Pattern Lord",
+    "style": "darklord",
+    "tagline": "ACCEPT ALL. (no thanks)",
+    "taunts": [
+     "I pre-selected the wrong answer for you. You're welcome.",
+     "Your hearts auto-renew at full price.",
+     "There was a 'skip' link. It was grey. On grey."
+    ]
+   },
+   "minigames": [
+    "bughunt",
+    "sort_dark_patterns",
+    "sort_severity"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "The Ethics Council meets at five. Attendance is optional. The 'optional' checkbox is pre-ticked, grey, and four pixels wide. Dex designed it. Years ago."
+    },
+    {
+     "who": "jensen",
+     "text": "We don't do that anymore. Today you judge interfaces properly: with ten heuristics and a number from zero to four."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "The council thanks you. Dex is crying, but in an ethical way."
+    },
+    {
+     "who": "jensen",
+     "text": "One more room before my keynote. It's the one that matters to everybody."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "sev",
+     "name": "Sev",
+     "role": "QA lead",
+     "look": "sev",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "My time to shine. Heuristic evaluation: a cheap expert review of an interface against a short list of principles. Evaluators work on their own - no designers present - and merge their problems afterward.",
+      "3 to 5 evaluators usually find about 75% of problems.",
+      "Nielsen's ten. 1: visibility of system status. 2: match between system and the real world. 3: user control and freedom. 4: consistency and standards. 5: error prevention.",
+      "6: recognition rather than recall. 7: flexibility and efficiency of use. 8: aesthetic and minimalist design. 9: help users recognize, diagnose and recover from errors. 10: help and documentation.",
+      "Severity, 0 to 4, from three aspects: frequency, impact, persistence. 1 is cosmetic. 2 is minor: one aspect bad. 3 is major: two bad. 4 is catastrophe: all three.",
+      "Write-up: where, what, which heuristic, severity, concrete fix. Go through the interface twice. And do NOT invent a problem for every heuristic. If nothing breaks 'help and documentation', report nothing."
+     ]
+    },
+    {
+     "id": "dex",
+     "name": "Dex",
+     "role": "Designer (reformed)",
+     "look": "dex",
+     "x": 980,
+     "y": 360,
+     "lines": [
+      "Dark patterns. I know them all. They use what we know about human limits AGAINST users - deception, steering, pressure - for money, engagement, or data.",
+      "PERCEPTION: make ads look like content, put things where people expect to click, make the user's option look weaker, hide key info in the periphery.",
+      "MEMORY: overload with numbers, interrupt, don't remind - silent renewals - or keep options off screen to force recall. Like a checkout that hides its markup among many fees.",
+      "DECISIONS: pre-select or highlight the designer's choice, overwhelm with options - one consent screen had 137 vendor settings - disguise options, leave out key info.",
+      "ACTION: a large bright target for the designer's choice and a tiny weak one for yours. Fake signifiers, like fake X buttons. Quietly re-checking boxes when you scroll.",
+      "I built a 'No thanks' link once. Blue. Tiny. Next to a huge yellow button. I see it when I close my eyes."
+     ]
+    },
+    {
+     "id": "wren",
+     "name": "Dr. Wren",
+     "role": "User researcher",
+     "look": "wren",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "NOTE: the sign-up form example. Vague error message = severity 3. Common, high impact, not persistent.",
+      "NOTE: expected number format not specified = severity 2. First try only, low impact.",
+      "NOTE: error at the top of the page, in peripheral vision = severity 4. Common, high impact, persistent. FIX: move it next to 'Create account'.",
+      "NOTE TO SELF: heuristics map to lectures. Status = deadlines. Recognition = memory. Error prevention = constraints. Minimalist = perception. Cluster name: it all connects."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "hour": "6:00",
+   "name": "Accessibility Audit",
+   "room": "access",
+   "lectures": "L18",
+   "topic": "Impairment types, WCAG POUR, contrast 4.5:1, keyboard access, screen readers",
+   "doubleXp": true,
+   "boss": {
+    "name": "The Low-Contrast Ghost",
+    "style": "ghost",
+    "tagline": "Grey text. Grey background. Grey intentions.",
+    "taunts": [
+     "Can't read me? Works on MY monitor.",
+     "My Delete button only appears on hover.",
+     "Link, read more. Link, read more. Link, read more."
+    ]
+   },
+   "minigames": [
+    "sort_pour",
+    "sort_impairments"
+   ],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "Accessibility audit. I asked if we could fix accessibility with more cores. Tab said no. Tab said it without touching a mouse, which was somehow more intimidating."
+    },
+    {
+     "who": "jensen",
+     "text": "Fun fact: the jacket is fully keyboard-navigable."
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "Now the building works for everyone. Even the jacket's parking spot got a curb cut."
+    },
+    {
+     "who": "jensen",
+     "text": "Intern... it's time. Seven o'clock. My keynote. You're the opening act. And the closing act. And the Q&A."
+    }
+   ],
+   "npcs": [
+    {
+     "id": "tab",
+     "name": "Tab",
+     "role": "Accessibility lead",
+     "look": "tab",
+     "x": 300,
+     "y": 350,
+     "lines": [
+      "I'm Tab. I've navigated this whole building without a mouse. Not being able to use a product is a design problem.",
+      "20% of people are born with an impairment. 80% will have one by age 85. And impairments can be permanent, temporary or situational.",
+      "Hearing: deaf from birth, an ear infection, or just a loud concert. Physical: arthritis, a broken finger, or holding a cup. Cognitive: dyslexia, a concussion, or plain stress.",
+      "WCAG has four principles: POUR. PERCEIVABLE: never rely on colour alone, zoom to 200% with no side-scrolling, and contrast of 4.5 to 1 or higher.",
+      "OPERABLE: large, reachable targets; EVERYTHING works with the keyboard alone - no Delete button that appears only on hover - and simple alternatives to precise gestures, like a file picker next to drag-and-drop.",
+      "UNDERSTANDABLE: clearly visible labels, recognition over recall, good error messages, plain language. ROBUST: it works with assistive technology."
+     ]
+    },
+    {
+     "id": "iris",
+     "name": "Iris",
+     "role": "Display tech",
+     "look": "iris",
+     "x": 980,
+     "y": 360,
+     "lines": [
+      "Contrast: 1 to 1 is none, 21 to 1 is black on white. The minimum is 4.5 to 1. Hue doesn't count - only lightness. Never grey on grey. I'm looking at you, ghost in the next room.",
+      "Red-green colour blindness affects 8% of men and 0.5% of women. So colour is never the only cue.",
+      "Screen readers read the CODE, not the look. Two pages that look identical can sound completely different.",
+      "A tagged page reads: 'heading level 1, Book a study room'. An untagged one reads: 'IMG_2041.img, image... link, read more... edit text, blank.'",
+      "So: a real page title and heading tags, alt text on every image, labels on every field and button, and descriptive link names. Not 'read more'."
+     ]
+    },
+    {
+     "id": "norm",
+     "name": "Norm",
+     "role": "Facilities",
+     "look": "norm",
+     "x": 640,
+     "y": 560,
+     "lines": [
+      "Design for all. Curb cuts help strollers and luggage too. Text messaging grew out of a 1960s device for deaf users. And more 18-to-25-year-olds use subtitles than folks my age.",
+      "The testing tools - WAVE, Accessibility Scanner, Accessibility Inspector, the vision-deficiency simulator in Chrome DevTools - are minimum checks. You still need to test with diverse users.",
+      "WebAIM Million 2025: 95% of the top million home pages failed at least one check. 79% had low contrast. 56% had images missing alt text. 48% had missing form labels. 45% had empty links.",
+      "Why bother? It helps everyone, a diverse test pool finds more problems, it's the right thing to do - and you can be sued. Domino's lost a case brought by a blind customer who couldn't order with a screen reader."
+     ]
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "hour": "7:00",
+   "name": "FINAL BOSS: Jensen's Keynote",
+   "room": "keynote",
+   "lectures": "L2-18",
+   "topic": "Mock exam: 30 mixed MCQs weighted to Lectures 12-18 (out of 60), then 2 short answers you self-mark",
+   "doubleXp": true,
+   "boss": {
+    "name": "Jensen's Keynote",
+    "style": "keynote",
+    "tagline": "Thirty slides. Two short answers. One fog machine.",
+    "taunts": [
+     "That slide did not land. The jacket winced.",
+     "Bold answer. Wrong, but bold.",
+     "The fog machine is disappointed."
+    ]
+   },
+   "minigames": [],
+   "intro": [
+    {
+     "who": "jensen",
+     "text": "(spotlight) (fog) Ladies and gentlemen, interns of all ages!"
+    },
+    {
+     "who": "jensen",
+     "text": "Tonight I unveil the future. But first: thirty questions, two marks each. Then two short answers. I'm told this is called 'an exam'. I prefer 'interactive keynote'."
+    },
+    {
+     "who": "jensen",
+     "text": "For each short answer: name the concept, apply it to the scenario, give a concrete fix. That's how I do chips, too. Begin!"
+    }
+   ],
+   "outro": [
+    {
+     "who": "jensen",
+     "text": "Standing ovation! You are hereby promoted from intern to 'person the jacket nods at'."
+    },
+    {
+     "who": "agent",
+     "text": "NOBODY MOVE. Department of Unlicensed Keynotes. Jensen H, you are under arrest for treason."
+    },
+    {
+     "who": "agent",
+     "text": "The charges: smuggling restricted chip blueprints to a foreign adversary, and carrying on a secret affair with one of its spies."
+    },
+    {
+     "who": "jensen",
+     "text": "Impossible. I have never exported anything except enthusiasm. Check the badge logs!"
+    },
+    {
+     "who": "agent",
+     "text": "...Huh. The vault was opened with clearance level 9. Sir, you are a level 6."
+    },
+    {
+     "who": "jensen",
+     "text": "Only one entity in this building outranks me. (The spotlight swings, slowly, to the coat rack.)"
+    },
+    {
+     "who": "agent",
+     "text": "The Jacket. Blueprints in the inside pocket. Love letters from a trench coat, codename Agent Gabardine. Cuff it. By the sleeves."
+    },
+    {
+     "who": "jensen",
+     "text": "Betrayed by my own outerwear. Intern, write this up: one badge, no constraint, no undo. Errors will happen, so make them easy to see and easy to undo."
+    },
+    {
+     "who": "jensen",
+     "text": "Now go to sleep. The real one is Saturday at 8:30 AM: about 50 minutes for the MCQs, about 12 minutes per short answer. I'll be keynoting the trial."
+    }
+   ],
+   "npcs": []
+  }
+ ]
 }

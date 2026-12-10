@@ -1,0 +1,169 @@
+[
+ {
+  "title": "The exam",
+  "lecture": "Sat Dec 12",
+  "facts": [
+   "2 hours, closed book, no electronic aids. All lectures, with emphasis on Lectures 12-18.",
+   "Section A: 30 multiple choice x 2 marks = 60. Budget about 50 minutes.",
+   "Section B: 5 short answers x 8 marks = 40. About 12 minutes each, plus 10 minutes to review.",
+   "Short answers: name the concept, apply it to the specific screen or scenario, give a concrete fix.",
+   "MCQs are similar but not identical to the in-class quizzes: understand why each option is right or wrong."
+  ]
+ },
+ {
+  "title": "Hick-Hyman (deciding)",
+  "lecture": "L14-15",
+  "facts": [
+   "T = a + b * log2(n). n = number of EQUALLY LIKELY options.",
+   "Each doubling of n adds about the same constant time. 8 options is not 8x slower than 1.",
+   "Only for equally likely options: 8 options with one 80% likely took about as long as 4 equal options.",
+   "Many unfamiliar options: search dominates, time grows linearly with every item.",
+   "Design: options that look like what they do, kept in the same place, frequent options first.",
+   "Flat menus are faster when familiar; group items only when group names are obvious."
+  ]
+ },
+ {
+  "title": "Fitts (moving)",
+  "lecture": "L14-15",
+  "facts": [
+   "T = a + b * log2(1 + D/W). ID = log2(1 + D/W).",
+   "D = distance to the target's centre. W = width ALONG the direction of movement.",
+   "The D/W ratio is what matters: doubling D or halving W adds 1 to ID.",
+   "D=300, W=40 -> ID about 3.1.  D=600, W=40 -> ID = 4.  D=600, W=80 -> about 3.1.",
+   "Edges and corners: effective W is infinite, ID -> 0. A top-of-screen menu bar beats in-window menus.",
+   "Enlarging small targets helps most. Dock zoom doesn't help clicking (same clickable area).",
+   "Design: large targets (whole target clickable), space between targets, frequent targets where errors are fewer."
+  ]
+ },
+ {
+  "title": "The 3 deadlines (waiting)",
+  "lecture": "L14-15",
+  "facts": [
+   "0.1 s: perceive cause and effect. Acknowledge the action (press state, echo input). Missed: users keep clicking.",
+   "1 s: longest pause in conversation. Finish or show busy (spinner, progress). Missed: users doubt it worked.",
+   "10 s: how long a step stays in working memory. Keep steps short. Missed: the step is pushed out of memory.",
+   "Fixed human limits; practice doesn't change them.",
+   "Date entry: typed field for a date you know by heart; date picker for a date relative to now."
+  ]
+ },
+ {
+  "title": "Perception",
+  "lecture": "L12",
+  "facts": [
+   "We see what we expect. Vision is guided by innate biases (Gestalt), experience, context, and task.",
+   "Gestalt: proximity, similarity, continuity, closure, symmetry, figure/ground.",
+   "The eye compares, it doesn't measure: sensitive to differences (edges, contrast), not absolute values.",
+   "Only about 1% of the visual field (the fovea) is sharp. The periphery mainly picks up motion.",
+   "Put error messages next to the field, where the user is looking (Maria's postal code).",
+   "Rules: group related items, keep layouts consistent, use multiple cues (colour + icon + text)."
+  ]
+ },
+ {
+  "title": "Memory",
+  "lecture": "L13",
+  "facts": [
+   "Working memory: about 4 items, volatile, cleared when the task ends (searchlights).",
+   "Long-term memory: very large but lossy; keeps the gist, loses arbitrary detail (dark warehouse).",
+   "Chunking: meaningful units count as one item. Recognition is easier than recall (still imperfect).",
+   "Carry information (freeze the header row) - Chunk (auto-format numbers, autocomplete).",
+   "Remind (nudges) - Clean up (prompt to save, closing bracket) - Recognition over recall (continue watching)."
+  ]
+ },
+ {
+  "title": "Errors",
+  "lecture": "L16 (and L3)",
+  "facts": [
+   "Mistake = wrong reasoning (either gulf). Types: rule-based, knowledge-based, memory-lapse.",
+   "Slip = wrong action (perform step). Types: capture, mode, motor.",
+   "Alarm at 7 PM: misread the toggle = mistake; toggled PM by accident = slip.",
+   "Undo helps with BOTH. A clearer label mostly prevents mistakes.",
+   "Affordance (can I do it?) vs. signifier (how do I know?). They are independent.",
+   "Swipe-to-delete: affordance, no signifier. Link-styled 'Room 1714': signifier, no affordance.",
+   "Constraints make the wrong action impossible. Recovery: easy to see, easy to undo."
+  ]
+ },
+ {
+  "title": "Heuristic evaluation",
+  "lecture": "L17",
+  "facts": [
+   "1 Status - 2 Real world - 3 Control/freedom - 4 Consistency - 5 Error prevention",
+   "6 Recognition - 7 Flexibility/efficiency - 8 Minimalist - 9 Recover from errors - 10 Help",
+   "3-5 evaluators find about 75% of problems. Evaluators work alone; merge afterward.",
+   "Write-up: where, what, which heuristic, severity, concrete fix.",
+   "Severity 0-4 from frequency, impact, persistence: one bad = 2, two = 3, all three = 4.",
+   "Sign-up form: vague error = 3; unspecified format = 2; error at top of page = 4.",
+   "Don't force a problem for every heuristic."
+  ]
+ },
+ {
+  "title": "Dark patterns",
+  "lecture": "L17",
+  "facts": [
+   "Deception, steering, or pressure - for money, engagement, or privacy (data harvesting).",
+   "Perception: ads that look like content; the user's option looks weaker; key info in the periphery.",
+   "Memory: overload with numbers; interrupt; silent renewals; force recall.",
+   "Decisions: pre-select or highlight the designer's choice; overwhelm; disguise options; omit key info.",
+   "Action: big bright target for their choice, tiny one for yours; fake signifiers; quietly undo choices."
+  ]
+ },
+ {
+  "title": "Accessibility (WCAG: POUR)",
+  "lecture": "L18",
+  "facts": [
+   "20% of people are born with an impairment; 80% will have one by age 85.",
+   "Impairments are permanent, temporary, or situational. Designing for disability helps everyone (curb cuts).",
+   "Perceivable: not colour alone, contrast 4.5:1 or higher, zoom to 200% without side-scrolling.",
+   "Operable: keyboard-only works (no hover-only Delete), big reachable targets, alternatives to precise gestures.",
+   "Understandable: plain language, visible labels, good error messages, don't make people remember.",
+   "Robust: screen readers read the code, not the look: title, headings, alt text, labels, descriptive links.",
+   "WebAIM Million 2025: 95% of top home pages failed; 79% low contrast, 56% missing alt text."
+  ]
+ },
+ {
+  "title": "HCI basics and Norman",
+  "lecture": "L2-3",
+  "facts": [
+   "A 'computer' is any interactive computing system. A mechanical barometer is not one.",
+   "B-17 gear/flap levers: slips caused by design. Shape coding fixed it. Don't blame the user.",
+   "Execution: goal -> intention -> actions -> perform.  Evaluation: perceive -> interpret -> compare.",
+   "Six views: dialogue, transmission, tool use, optimal behaviour, experience, control.",
+   "Usefulness = utility + usability. Effective = can reach the goal; efficient = fast."
+  ]
+ },
+ {
+  "title": "Needs and needfinding",
+  "lecture": "L4-5",
+  "facts": [
+   "Needs are verbs, solutions are nouns.",
+   "Satisfied / pain point / latent-satisfied / latent. Observation finds latent needs (no self-report).",
+   "Structured, unstructured, semi-structured interviews; survey; controlled vs. naturalistic observation; contextual inquiry.",
+   "Controlled observation: Hawthorne effect. Naturalistic: ecologically valid but costly.",
+   "Leading questions ask one side, cue an answer, supply categories, or reveal your opinion.",
+   "5-10 people for interviews; hundreds for surveys; stop at saturation."
+  ]
+ },
+ {
+  "title": "Analysis, HTA, prototypes",
+  "lecture": "L6-8",
+  "facts": [
+   "Code -> affinity map -> themes -> needs. Thematic analysis identifies needs.",
+   "Quantitative analysis only estimates frequency or severity.",
+   "HTA: plans set the order, not the numbering.",
+   "Requirement = outcome, no implementation details.",
+   "Pick 3 tasks: simple, moderate, complex. Low-fi paper prototypes: a person plays the computer.",
+   "Two prototypes must differ in HOW users do the task, not in colours or fonts."
+  ]
+ },
+ {
+  "title": "User studies",
+  "lecture": "L9-11",
+  "facts": [
+   "5 users find most problems. Tell participants you're testing the interface, not them.",
+   "Prompts: scenario and context, no instructions, no hidden help (the UI's own labels).",
+   "Within-group: fewer people, counterbalance the order. Between-group: more people.",
+   "Fix failure-causing problems first, even if rarer. Report '2/5', not percentages.",
+   "Paper is good for concept, flow, terminology; not for look, feel, efficiency, response time.",
+   "Fidelity: interactivity, visuals, content. Navigation map: orphan pages, dead ends, long paths."
+  ]
+ }
+]

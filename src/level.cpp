@@ -6,6 +6,7 @@
 
 std::string DisplayName(const std::string& look) {
   if (look == "jensen") return "Jensen H  -  CEO, The Jacket's plus-one";
+  if (look == "agent") return "Agent Permit  -  Department of Unlicensed Keynotes";
   return look;
 }
 
