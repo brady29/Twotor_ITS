@@ -105,7 +105,7 @@
      "why": "You knew what you wanted; the hand did the wrong thing. That is a slip (Quiz 11 trap)."
     },
     {
-     "text": "B-17 pilots pulling the gear lever instead of the identical flap lever beside it",
+     "text": "B-17 pilots landing gear-up because the gear and flap levers looked identical and sat side by side",
      "bin": 1,
      "why": "Fitts & Jones (1947): those 'pilot errors' were slips caused by the design. Chapanis fixed them with shape coding."
     },
@@ -1219,7 +1219,7 @@
     {
      "text": "Hitting Cmd+Q (quit app) instead of Cmd+W (close window)",
      "bin": 2,
-     "why": "Motor slip: neighbouring keys."
+     "why": "Motor slip: the hand hit the wrong shortcut."
     },
     {
      "text": "Hitting Trash because it sits right next to Archive",

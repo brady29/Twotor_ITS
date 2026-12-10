@@ -73,10 +73,10 @@
   "lecture": "L12",
   "title": "Maria's postal code",
   "note": "Extra practice built from the guide's L12 notes (not one of the guide's B1-B5)",
-  "prompt": "Maria enters an invalid postal code in a long form and presses Submit. A red error message appears at the very top of the page and she never notices it. Using what you know about perception, explain why, and give design rules that fix it.",
+  "prompt": "Maria enters an invalid postal code. The error message is shown far from the field, and she never notices it. Using what you know about perception, explain why, and give design rules that fix it.",
   "model": [
    "Concept: peripheral vision is weak. Only about 1% of the visual field (the fovea) is sharp; the periphery is low resolution and mainly picks up motion.",
-   "Applied: Maria is looking at the field / the button she just pressed, so an error far from it lands in her periphery and may never be seen. We also see what we expect, and she expects the form to have worked.",
+   "Applied: Maria is looking at the field, so an error far from it lands in her periphery and may never be seen. We also see what we expect, and she expects the form to have worked.",
    "Fix: put the error message next to the field, where the user is looking.",
    "More rules to quote: use multiple cues (colour plus icon plus text, since colour vision is limited); group related items (proximity: the message belongs to its field); keep layouts consistent and organized."
   ]
@@ -99,7 +99,7 @@
   "lecture": "L13",
   "title": "Memory and the gradebook",
   "note": "Extra practice built from the guide's L13 notes",
-  "prompt": "Explain the difference between working memory and long-term memory, and why \"recognition over recall\" follows from it. Then give four things an interface should do about memory limits, each with an example from lecture.",
+  "prompt": "Explain the difference between working memory and long-term memory, and why \"recognition over recall\" follows from it. Then give the five things an interface should do about memory limits, each with an example from lecture.",
   "model": [
    "Working memory holds things for the current task, about 4 items, and is volatile: new items, distractions or a task switch push old items out, and it is cleared when the task ends.",
    "Long-term memory is very large but lossy: it keeps the gist and loses arbitrary detail (the false-memory 'sleep' demo). So recognition is easy and recall is hard: design so users don't have to remember.",

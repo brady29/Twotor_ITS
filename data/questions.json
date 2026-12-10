@@ -35,13 +35,13 @@
   "lecture": "L2",
   "prompt": "What fix did Chapanis propose for the B-17 lever problem?",
   "options": [
-   "Shape coding: a wheel-shaped knob for gear, a wedge for flaps",
+   "Shape coding: a wheel for gear, a wedge for flaps",
    "Longer pilot training",
    "Punishing pilots who landed gear-up",
    "A written checklist taped to the dashboard"
   ],
   "answer": 0,
-  "explanation": "Chapanis proposed shape coding (a wheel for gear, a wedge for flaps) so the levers could be told apart by feel. The design was fixed, not the pilot.",
+  "explanation": "Chapanis proposed shape coding (a wheel for gear, a wedge for flaps). The design was fixed, not the pilot.",
   "uncertain": false
  },
  {
@@ -551,7 +551,7 @@
    "A survey"
   ],
   "answer": 1,
-  "explanation": "Reconstructed from the texting-while-driving quiz question; the guide does not give its key. Reasoning from the guide: self-report is unreliable, a simulator is not natural (Hawthorne effect), and naturalistic observation is ecologically valid.",
+  "explanation": "Reconstructed from the texting-while-driving quiz question; the guide does not give its key. Reasoning from the guide: interviews and surveys rely on self-report, a simulator is not natural (Hawthorne effect), and naturalistic observation is ecologically valid.",
   "uncertain": true
  },
  {
@@ -1581,7 +1581,7 @@
   "id": "L07-07",
   "level": 7,
   "lecture": "L13",
-  "prompt": "After hearing bed, rest, tired, doze... most people 'remember' the word sleep, which was never shown. What does this show?",
+  "prompt": "After a list of sleep words (bed, rest, tired, doze...) most people 'remember' the word sleep, which was never shown. What does this show?",
   "options": [
    "Working memory holds about 4 items",
    "Long-term memory keeps concepts (the gist), not details",
@@ -2333,7 +2333,7 @@
    "A date picker that won't let you pick a departure date before arrival"
   ],
   "answer": 3,
-  "explanation": "A constraint makes the wrong action impossible instead of refusing it after the fact. An error message after submit is recovery, undo is recovery, and a raised button is a signifier.",
+  "explanation": "A constraint makes the wrong action impossible instead of refusing it after the fact. An error message after submit only refuses the action after the fact, undo is recovery, and a raised button is a signifier.",
   "uncertain": false
  },
  {
@@ -2883,7 +2883,7 @@
   "id": "L11-03",
   "level": 11,
   "lecture": "L18",
-  "prompt": "What is the minimum text contrast ratio in the lecture?",
+  "prompt": "What is the minimum contrast ratio in the lecture?",
   "options": [
    "21:1",
    "1:1",
