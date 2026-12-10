@@ -1,0 +1,11 @@
+build/
+build-*/
+out/
+.vs/
+.vscode/
+*.user
+CMakeSettings.json
+save.json
+shots/
+# Personal study notes (the repo is public); the game only needs data/*.json
+hci_study_guide.md

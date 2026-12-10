@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "L01-01",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "Which of these is NOT a 'computer' in the HCI sense (an interactive computing system)?",
+  "options": [
+   "A thermostat",
+   "A kitchen scale",
+   "A mechanical barometer",
+   "A calculator"
+  ],
+  "answer": 2,
+  "explanation": "In HCI a 'computer' is any interactive computing system, not a passive mechanical device. A mechanical barometer is not one; a kitchen scale, thermostat or calculator can be (Quiz 1, only 15% got it).",
+  "uncertain": false
+ },
+ {
+  "id": "L01-02",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "B-17 pilots kept landing with the gear up because the gear and flap levers looked identical and sat side by side. What kind of error was this?",
+  "options": [
+   "Not an error at all, just bad luck",
+   "A mistake: they misunderstood how landing works",
+   "A knowledge-based mistake caused by too little training",
+   "A slip: they knew what to do but operated the wrong control"
+  ],
+  "answer": 3,
+  "explanation": "Fitts & Jones (1947) studied 460 'pilot-error' reports. The pilots understood the task but grabbed the wrong lever: a wrong action, so a slip.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-03",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "What fix did Chapanis propose for the B-17 lever problem?",
+  "options": [
+   "Shape coding: a wheel-shaped knob for gear, a wedge for flaps",
+   "Longer pilot training",
+   "Punishing pilots who landed gear-up",
+   "A written checklist taped to the dashboard"
+  ],
+  "answer": 0,
+  "explanation": "Chapanis proposed shape coding (a wheel for gear, a wedge for flaps) so the levers could be told apart by feel. The design was fixed, not the pilot.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-04",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "What is the main lesson HCI takes from the B-17 story?",
+  "options": [
+   "Only expert users should operate dangerous systems",
+   "Errors are random and cannot be designed away",
+   "Don't blame the user for faulty design",
+   "Users need more training before using complex systems"
+  ],
+  "answer": 2,
+  "explanation": "The 'pilot errors' were caused by identical side-by-side levers. Lesson: don't blame the user for faulty design.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-05",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "In the HCI definition, which four pieces make up the field's subject?",
+  "options": [
+   "Human, computer, interaction, task",
+   "Input, output, memory, processor",
+   "User, designer, client, tester",
+   "Hardware, software, network, data"
+  ],
+  "answer": 0,
+  "explanation": "HCI is concerned with the design, evaluation and implementation of interactive computing systems for human use. The pieces are human (an individual or a group), computer, interaction and task.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-06",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "The ATM did not register your card. Which of the six views of interaction describes this best?",
+  "options": [
+   "Experience: you rated it badly",
+   "Optimal behaviour: you adapted your effort",
+   "Dialogue: too many turns were taken",
+   "Transmission: the signal was lost in noise"
+  ],
+  "answer": 3,
+  "explanation": "Hornbaek & Oulasvirta's transmission view sees interaction as sending a signal that can be lost in noise, like the ATM not registering your card (Quiz 1).",
+  "uncertain": false
+ },
+ {
+  "id": "L01-07",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "Using Ctrl+C or autofill to save effort fits which view of interaction?",
+  "options": [
+   "Transmission: signal lost in noise",
+   "Optimal behaviour: effort adapted to the goal",
+   "Experience: ratings and feelings",
+   "Dialogue: turns taken"
+  ],
+  "answer": 1,
+  "explanation": "The optimal-behaviour view says users adapt their effort to the goal, as with Ctrl+C or autofill.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-08",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "Which view of interaction measures 'correcting until the gap to the goal closes'?",
+  "options": [
+   "Control",
+   "Dialogue",
+   "Tool use",
+   "Experience"
+  ],
+  "answer": 0,
+  "explanation": "The six views: dialogue (turns taken), transmission (signal lost in noise), tool use (did the change happen?), optimal behaviour (effort adapted to the goal), experience (ratings and feelings), control (correcting until the gap to the goal closes).",
+  "uncertain": false
+ },
+ {
+  "id": "L01-09",
+  "level": 1,
+  "lecture": "L2",
+  "prompt": "Why does it matter which of the six views of interaction you pick?",
+  "options": [
+   "Each view only works for one kind of device",
+   "The definition you pick decides what you measure",
+   "It decides which programming language to use",
+   "Only one of them is scientifically correct"
+  ],
+  "answer": 1,
+  "explanation": "Each view comes with its own way to measure interaction (turns, signal loss, change achieved, effort, ratings, gap to goal). The definition you pick decides what you measure.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-10",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "'How do I work this? What can I do?' Which of Norman's gulfs is the user facing?",
+  "options": [
+   "Gulf of execution",
+   "Neither: this is a slip",
+   "Both gulfs at once",
+   "Gulf of evaluation"
+  ],
+  "answer": 0,
+  "explanation": "Gulf of execution: how do I work this, what can I do? Bridge: form a goal -> form an intention -> specify actions -> perform. Gulf of evaluation: what happened, is this what I wanted?",
+  "uncertain": false
+ },
+ {
+  "id": "L01-11",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "Which sequence bridges the gulf of evaluation?",
+  "options": [
+   "Perform -> specify actions -> form an intention",
+   "Perceive the state -> interpret -> compare with the goal",
+   "Compare with the goal -> perform -> perceive the state",
+   "Form a goal -> form an intention -> specify actions -> perform"
+  ],
+  "answer": 1,
+  "explanation": "Evaluation: perceive the state -> interpret -> compare with the goal. Execution: form a goal -> form an intention -> specify actions -> perform.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-12",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "Where in Norman's model can mistakes and slips happen?",
+  "options": [
+   "Mistakes in both gulfs; slips at the perform step",
+   "Slips in both gulfs; mistakes at the perform step",
+   "Mistakes only in execution; slips only in evaluation",
+   "Both only in the gulf of evaluation"
+  ],
+  "answer": 0,
+  "explanation": "Mistakes are wrong reasoning (wrong goal or plan, misread signal, wrong conclusion, missed signal) and can happen in both gulfs. Slips are wrong actions and happen at the perform step.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-13",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "You want an espresso, so you walk up to a drip coffee machine. Then you pour the grounds into the carafe. Which is which?",
+  "options": [
+   "Wanting espresso from a drip machine is a mistake; pouring grounds into the carafe is a slip",
+   "Both are slips",
+   "Both are mistakes",
+   "Wanting espresso is a slip; pouring grounds into the carafe is a mistake"
+  ],
+  "answer": 0,
+  "explanation": "Mistake = wrong reasoning (wrong goal or plan for this machine). Slip = wrong action (you knew where the grounds go but did the wrong thing).",
+  "uncertain": false
+ },
+ {
+  "id": "L01-14",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "A parking website gets you a permit, but only after 12 steps. In usability terms it is...",
+  "options": [
+   "Efficient but not effective",
+   "Effective but not efficient",
+   "Neither effective nor efficient",
+   "Learnable but not memorable"
+  ],
+  "answer": 1,
+  "explanation": "Effectiveness = can you reach the goal? Efficiency = is it fast? The 12-step parking site is effective but not efficient. Efficient but not effective: ChatGPT doing your homework.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-15",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "According to the lecture, usefulness = ...",
+  "options": [
+   "Visibility + few errors",
+   "Utility (has the functions) + usability (people can use them)",
+   "Learnability + memorability",
+   "Efficiency + satisfaction"
+  ],
+  "answer": 1,
+  "explanation": "Usefulness = utility (it has the functions) + usability (people can use them). Human-centred design means involving users at every step.",
+  "uncertain": false
+ },
+ {
+  "id": "L01-16",
+  "level": 1,
+  "lecture": "L3",
+  "prompt": "Which list contains only usability components from the lecture?",
+  "options": [
+   "Utility, novelty, popularity, scalability",
+   "Speed, price, security, branding",
+   "Colour, typography, layout, animation",
+   "Learnability, memorability, effectiveness, efficiency, visibility, errors, satisfaction"
+  ],
+  "answer": 3,
+  "explanation": "Usability components: learnability, memorability, effectiveness, efficiency, visibility, errors (few and recoverable) and satisfaction. In short: don't make users think.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-01",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "A user says: 'I need dark mode.' In needfinding terms this is...",
+  "options": [
+   "A solution; the need is something like 'read at night without being blinded'",
+   "A requirement",
+   "A satisfied need",
+   "A latent need"
+  ],
+  "answer": 0,
+  "explanation": "Needs are verbs, solutions are nouns. 'Dark mode' is a thing (a solution). If users name a thing, ask what they are trying to do.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-02",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Which statement about needs is correct?",
+  "options": [
+   "A need is a noun; a solution is a verb",
+   "A need is something that must be true for the goal to be reachable in a context",
+   "A need is whatever the client wants built",
+   "A need is the feature the user asks for"
+  ],
+  "answer": 1,
+  "explanation": "A need is something that must be true for the goal to be reachable in a context. Needs are verbs, solutions are nouns.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-03",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "ABS brakes: drivers never think about them and would only notice if they disappeared. Which kind of need is this?",
+  "options": [
+   "Latent-satisfied need (user unaware, need met)",
+   "Satisfied need (user aware, need met)",
+   "Pain point (user aware, need unmet)",
+   "Latent need (user unaware, need unmet)"
+  ],
+  "answer": 0,
+  "explanation": "Needs 2x2: aware+met = satisfied (Ctrl+Z works); aware+unmet = pain point; unaware+met = latent-satisfied (ABS brakes); unaware+unmet = latent need.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-04",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "A clerk repeats the same 6-click sequence every day and simply accepts it. This is a...",
+  "options": [
+   "Pain point (user aware, need unmet)",
+   "Latent-satisfied need (user unaware, need met)",
+   "Latent need (user unaware, need unmet)",
+   "Satisfied need (user aware, need met)"
+  ],
+  "answer": 2,
+  "explanation": "The need is unmet, but the user does not see it as a problem: a latent need. A pain point is an unmet need the user is aware of.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-05",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "A user wants a custom keyboard shortcut but the app will not let them make one. This is a...",
+  "options": [
+   "Satisfied need (user aware, need met)",
+   "Latent-satisfied need (user unaware, need met)",
+   "Pain point (user aware, need unmet)",
+   "Latent need (user unaware, need unmet)"
+  ],
+  "answer": 2,
+  "explanation": "The user knows about the gap and it is not met: a pain point.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-06",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Why does observation find latent needs when interviews and surveys mostly do not?",
+  "options": [
+   "Observation is cheaper",
+   "Observation does not rely on self-report",
+   "Observation uses more participants",
+   "Observers ask better questions"
+  ],
+  "answer": 1,
+  "explanation": "Interviews and surveys rely on self-report, so they mostly surface needs users are aware of. Observation finds latent needs because it does not rely on self-report (Quiz 4).",
+  "uncertain": false
+ },
+ {
+  "id": "L02-07",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "The Hawthorne effect is a weakness of which method, and what is it?",
+  "options": [
+   "Controlled observation: people act differently when watched",
+   "Unstructured interviews: the interviewer talks too much",
+   "Surveys: people skip long questions",
+   "Naturalistic observation: there is too much data"
+  ],
+  "answer": 0,
+  "explanation": "Controlled observation (e.g. a driving simulator) is reproducible and gives clean, comparable data, but it is not natural and suffers the Hawthorne effect: people act differently when watched.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-08",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Which interview type gives comparable answers AND leaves some room for discovery?",
+  "options": [
+   "A survey",
+   "Structured",
+   "Semi-structured (a script plus neutral probes)",
+   "Unstructured"
+  ],
+  "answer": 2,
+  "explanation": "Structured: comparable but rigid, you only learn what you asked. Unstructured: discovery but hard to compare. Semi-structured: comparable and allows some discovery (but bad probes can lead; slower to analyze).",
+  "uncertain": false
+ },
+ {
+  "id": "L02-09",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "What is the main weakness of a structured interview?",
+  "options": [
+   "It is rigid and bad for discovery: you only learn what you asked",
+   "It depends heavily on interviewer skill",
+   "It cannot be planned in advance",
+   "Answers cannot be compared"
+  ],
+  "answer": 0,
+  "explanation": "Structured interviews are easy to plan and give comparable answers, but they are rigid and bad for discovery; you only learn what you asked.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-10",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "A survey is the best choice when you want to...",
+  "options": [
+   "Understand a user's reasoning in depth",
+   "Confirm something at scale",
+   "Watch real workarounds as they happen",
+   "Discover needs nobody has thought of yet"
+  ],
+  "answer": 1,
+  "explanation": "Surveys are scalable, need no interviewer and are good for confirmation. They are shallow, allow no discovery and rely on self-report.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-11",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "For which task is contextual inquiry a poor fit?",
+  "options": [
+   "Booking a meeting room",
+   "Filing an expense report at a desk",
+   "Surgery (a task that cannot be interrupted)",
+   "Packing orders in a warehouse"
+  ],
+  "answer": 2,
+  "explanation": "In contextual inquiry you observe while users talk you through the task. It is not for confidential, very long, in-the-head or non-interruptible tasks such as surgery.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-12",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "The SHRP2 naturalistic driving study needed 3,500 drivers, 2 PB of data and $50M. Why so much?",
+  "options": [
+   "Each driver had to be interviewed for hours",
+   "Crashes are rare, so naturalistic observation needs many subjects",
+   "Drivers behaved differently because they were watched",
+   "The driving simulators were expensive"
+  ],
+  "answer": 1,
+  "explanation": "Naturalistic observation is ecologically valid and finds new issues, but it is not controlled, needs many subjects and is costly. Crashes are rare, so you need a huge sample to see any.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-13",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Who should you recruit for needfinding?",
+  "options": [
+   "Whoever is easiest to reach, without screening",
+   "Yourself and the client, since you know the product best",
+   "Only the most frequent users",
+   "People covering the range of activity, including extreme users and non-users, screened first"
+  ],
+  "answer": 3,
+  "explanation": "You and the client are not representative users. Cover the range of activity, including extreme users and non-users, and screen candidates first.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-14",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "How many participants does the lecture suggest?",
+  "options": [
+   "Exactly 30 for every method",
+   "As many as possible for every method",
+   "Hundreds for interviews; 5-10 for surveys",
+   "5-10 for interviews or contextual inquiry; hundreds for surveys or naturalistic studies"
+  ],
+  "answer": 3,
+  "explanation": "Use 5-10 for interviews or contextual inquiry and hundreds for surveys or naturalistic studies. For qualitative work, stop at saturation.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-15",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Which is the better, non-leading interview question?",
+  "options": [
+   "What led you to return it?",
+   "Was there a problem with the fit?",
+   "Did you return it because it was too small or too big?",
+   "Don't you find the return process annoying?"
+  ],
+  "answer": 0,
+  "explanation": "Leading questions ask only one side, cue or assume an answer, supply the categories, or reveal your opinion. Bad: 'Was there a problem with the fit?' Better: 'What led you to return it?'",
+  "uncertain": false
+ },
+ {
+  "id": "L02-16",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "What is wrong with asking 'Do you contact support by chat or email?'",
+  "options": [
+   "It reveals the interviewer's opinion",
+   "It supplies the categories and leaves out phone, in-person, forums and so on",
+   "It is too open-ended",
+   "Nothing: it is a neutral question"
+  ],
+  "answer": 1,
+  "explanation": "Supplying the categories is one way to lead. Better: 'How, if at all, do you usually reach support?'",
+  "uncertain": false
+ },
+ {
+  "id": "L02-17",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "What is the correct flow for running an interview (after piloting it)?",
+  "options": [
+   "Questions -> consent -> intro -> thank them",
+   "Intro -> consent -> questions -> cool-off -> thank them",
+   "Consent -> questions -> intro -> cool-off",
+   "Intro -> questions -> consent -> cool-off"
+  ],
+  "answer": 1,
+  "explanation": "Pilot first; then intro -> consent (they can stop any time and still get what was promised) -> questions (start recording) -> cool-off ('anything to add?') -> thank them.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-18",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "Which is good interview practice according to the lecture?",
+  "options": [
+   "Correct participants when their answers are wrong",
+   "Two interviewers: one asks, one takes notes; one question at a time; don't argue",
+   "One interviewer asks several questions at once to save time",
+   "Smile and nod at the answers you were hoping for"
+  ],
+  "answer": 1,
+  "explanation": "Use two interviewers (one asks, one takes notes), ask one question at a time, and don't argue. Non-verbal cues such as smiling or rushing can lead too.",
+  "uncertain": false
+ },
+ {
+  "id": "L02-19",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "You are starting a new project and want to discover user needs. What is the best first step?",
+  "options": [
+   "Run a structured interview",
+   "Send a survey to hundreds of people",
+   "Observe users in context",
+   "Build a prototype and test it"
+  ],
+  "answer": 2,
+  "explanation": "Guide (Quiz 5, 47% correct): to discover needs on a new project, start by observing users in context. Marked uncertain because the answer key was not confirmed.",
+  "uncertain": true
+ },
+ {
+  "id": "L02-20",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "An unstructured interview mostly finds...",
+  "options": [
+   "Both pain points and latent needs",
+   "Only needs you already asked about",
+   "Only pain points",
+   "Only satisfied needs"
+  ],
+  "answer": 0,
+  "explanation": "Guide (Quiz 4, 26% correct): an unstructured interview finds both pain points and latent needs, because the participant sets the topics. This one was flagged to check at office hours.",
+  "uncertain": true
+ },
+ {
+  "id": "L02-21",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "A team wants to know how drivers really use their phones while driving. Which method gives the most ecologically valid picture?",
+  "options": [
+   "A structured interview",
+   "Naturalistic observation",
+   "Controlled observation in a simulator",
+   "A survey"
+  ],
+  "answer": 1,
+  "explanation": "Reconstructed from the texting-while-driving quiz question; the guide does not give its key. Reasoning from the guide: self-report is unreliable, a simulator is not natural (Hawthorne effect), and naturalistic observation is ecologically valid.",
+  "uncertain": true
+ },
+ {
+  "id": "L02-22",
+  "level": 2,
+  "lecture": "L4-5",
+  "prompt": "You recruit 10 people who all use self-checkout every day. What does this sample mostly show you?",
+  "options": [
+   "Nothing useful, because 10 is too few for any method",
+   "How frequent users behave; it misses the rest of the range, such as extreme users and non-users",
+   "Statistically reliable frequencies for the whole population",
+   "The needs of every kind of shopper"
+  ],
+  "answer": 1,
+  "explanation": "Reconstructed from a quiz question; the guide does not give its key. Reasoning from the guide: cover the range of activity including extreme users and non-users, and 5-10 people is fine for interviews or contextual inquiry.",
+  "uncertain": true
+ },
+ {
+  "id": "L03-01",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "What is the correct order of qualitative analysis?",
+  "options": [
+   "Needs -> coding -> thematic analysis -> affinity mapping",
+   "Thematic analysis -> coding -> affinity mapping -> needs",
+   "Coding -> affinity mapping -> thematic analysis -> needs",
+   "Affinity mapping -> coding -> needs -> thematic analysis"
+  ],
+  "answer": 2,
+  "explanation": "Coding (short labels on data) -> affinity mapping (cluster labels by meaning) -> thematic analysis (themes, checked against the research question) -> needs.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-02",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "Which step of the analysis identifies the needs?",
+  "options": [
+   "Quantitative analysis",
+   "Thematic analysis",
+   "Affinity mapping",
+   "Coding"
+  ],
+  "answer": 1,
+  "explanation": "Thematic analysis is the step that identifies needs (Quiz 6, 58%): assign themes to clusters, check them against the research question, then turn themes into needs.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-03",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "What is the role of quantitative analysis in this pipeline?",
+  "options": [
+   "It comes first and produces the codes",
+   "It replaces thematic analysis",
+   "It identifies the latent needs",
+   "It comes after and only estimates frequency or severity"
+  ],
+  "answer": 3,
+  "explanation": "Quantitative analysis comes after and only estimates frequency or severity, e.g. '3/3 couldn't tell what was happening'.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-04",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "In affinity mapping, labels are clustered by...",
+  "options": [
+   "The order they were collected",
+   "Meaning",
+   "Participant",
+   "Interview question"
+  ],
+  "answer": 1,
+  "explanation": "Cluster labels by meaning, not by participant or question. Steps: cluster -> walk the wall (merge, split, clone) -> name each cluster with a sentence.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-05",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "Where do codes come from?",
+  "options": [
+   "From the affinity map",
+   "Only from existing theory",
+   "Only from the research question",
+   "Bottom-up from the data or top-down from theory, usually a mix"
+  ],
+  "answer": 3,
+  "explanation": "Codes come bottom-up (from the data) or top-down (from theory), usually a mix. Make several passes.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-06",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "What does a codebook contain for each code?",
+  "options": [
+   "Theme, need, solution",
+   "Frequency, impact, persistence",
+   "Participant, date, location",
+   "Name, definition, rule"
+  ],
+  "answer": 3,
+  "explanation": "Keep a codebook with a name, definition and rule for each code. (Frequency, impact and persistence are the severity aspects from L17.)",
+  "uncertain": false
+ },
+ {
+  "id": "L03-07",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "During coding, what should every quote keep attached to it?",
+  "options": [
+   "An ID such as P2-3",
+   "A severity score from 0 to 4",
+   "A proposed solution",
+   "The interviewer's opinion of it"
+  ],
+  "answer": 0,
+  "explanation": "Coding: put short labels on data, make several passes, keep an ID for each quote (P2-3) and keep a codebook (name, definition, rule).",
+  "uncertain": false
+ },
+ {
+  "id": "L03-08",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "During 'walk the wall' you may...",
+  "options": [
+   "Sort clusters by participant",
+   "Merge, split and clone clusters",
+   "Delete quotes you disagree with",
+   "Add new interview data"
+  ],
+  "answer": 1,
+  "explanation": "Affinity mapping steps: cluster -> walk the wall (merge, split, clone) -> name each cluster with a sentence.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-09",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "How should each affinity cluster be named?",
+  "options": [
+   "With a single keyword",
+   "With the participant's ID",
+   "With a feature idea",
+   "With a sentence"
+  ],
+  "answer": 3,
+  "explanation": "Name each cluster with a sentence, e.g. 'support doesn't move me toward a resolution', not a one-word label.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-10",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "Theme: 'they fail when work isn't saved'. Which is the correctly phrased need?",
+  "options": [
+   "Save work to return to it later",
+   "A warning pop-up before closing",
+   "A cloud backup service",
+   "An autosave button"
+  ],
+  "answer": 0,
+  "explanation": "Needs are verbs, not solutions. 'They fail when work isn't saved' becomes the need 'save work to return to it later'. The other options are solutions (nouns).",
+  "uncertain": false
+ },
+ {
+  "id": "L03-11",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "Which questions help turn a theme into a need?",
+  "options": [
+   "Which feature should we build? How much will it cost?",
+   "Which participant said it? When did they say it?",
+   "What were they trying to do? What was missing or unreliable? Can it be phrased as a verb?",
+   "How many users clicked it? How long did it take?"
+  ],
+  "answer": 2,
+  "explanation": "To turn themes into needs ask: what were they trying to do, what was missing or unreliable, and can the need be phrased as a verb?",
+  "uncertain": false
+ },
+ {
+  "id": "L03-12",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "Quotes: 'I waited 40 minutes on hold and gave up' and 'The bot kept looping me back to the FAQ'. Which need follows from this cluster?",
+  "options": [
+   "A bigger FAQ page",
+   "A chatbot with more preset options",
+   "Know that their issue is progressing toward a resolution",
+   "A shorter hold-music playlist"
+  ],
+  "answer": 2,
+  "explanation": "Codes long-wait, bot-loop, gave-up cluster as 'support doesn't move me toward a resolution'. The need is a verb: know that their issue is progressing toward a resolution.",
+  "uncertain": false
+ },
+ {
+  "id": "L03-13",
+  "level": 3,
+  "lecture": "L6",
+  "prompt": "With 3 participants, how should you report that all of them hit a problem?",
+  "options": [
+   "Don't report it; 3 is too few",
+   "As 'statistically significant'",
+   "As a count: 3/3",
+   "As '100% of users'"
+  ],
+  "answer": 2,
+  "explanation": "Optional quantitative analysis estimates frequency with counts, not percentages: '3/3 couldn't tell what was happening', '2/5 users'.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-01",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "In task analysis, a task is...",
+  "options": [
+   "A list of screens",
+   "Any feature of the interface",
+   "A requirement written as a verb",
+   "A goal plus an ordered set of actions"
+  ],
+  "answer": 3,
+  "explanation": "A task is a goal plus an ordered set of actions; an action is the smallest task worth analyzing.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-02",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "Numbering of subtasks in an HTA establishes their...",
+  "options": [
+   "Execution order",
+   "Neither execution order nor importance",
+   "Both execution order and importance",
+   "Importance"
+  ],
+  "answer": 1,
+  "explanation": "HTA numbering doesn't set execution order; plans do (Quiz 5, only 16% correct).",
+  "uncertain": false,
+  "source": "Guide practice A14"
+ },
+ {
+  "id": "L04-03",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "Which of these is a requirement?",
+  "options": [
+   "A 'restore' button",
+   "Previous changes are available after a restart",
+   "A Dropbox backup link",
+   "An index of changes"
+  ],
+  "answer": 1,
+  "explanation": "A requirement states the outcome without the implementation. A restore button, an index of changes and a backup link are all solutions.",
+  "uncertain": false,
+  "source": "Guide practice A15"
+ },
+ {
+  "id": "L04-04",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "In an HTA, what sets the order in which subtasks are carried out?",
+  "options": [
+   "The depth of the hierarchy",
+   "The numbering of the subtasks",
+   "The plan written for each parent node",
+   "Left-to-right position in the diagram"
+  ],
+  "answer": 2,
+  "explanation": "Decompose the task into subtasks and actions, then write a plan for each parent node. Plans set the order, not numbers.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-05",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "When do you stop decomposing in an HTA?",
+  "options": [
+   "When you reach individual mouse movements",
+   "After exactly three levels",
+   "When every node has exactly two children",
+   "When going further is no longer useful"
+  ],
+  "answer": 3,
+  "explanation": "Decompose a task into subtasks and actions and stop when it is no longer useful. Check for omissions and keep each level balanced.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-06",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "A plan that says 'if X, do Y' is which plan type?",
+  "options": [
+   "Fixed sequence",
+   "Cycle",
+   "Optional",
+   "Time-sharing"
+  ],
+  "answer": 2,
+  "explanation": "Plan types: fixed sequence, optional (if X do Y), wait for an event, cycle, time-sharing, discretionary.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-07",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "A requirement describes...",
+  "options": [
+   "The colours and fonts of the screen",
+   "The exact widget to build",
+   "The order of the HTA numbering",
+   "A starting condition plus a desired outcome, without implementation details"
+  ],
+  "answer": 3,
+  "explanation": "Requirements are what users must know, have or be able to do: starting condition plus desired outcome, without implementation details. 'Changes are available' is a requirement; 'a recovery button' is a solution.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-08",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "You pick 3 tasks to design for. What distinguishes them?",
+  "options": [
+   "Simple: for novices; moderate: for regular users; complex: for experts",
+   "Simple: low-fi; moderate: medium-fi; complex: high-fi",
+   "Simple: 1 click; moderate: 5 clicks; complex: 10 clicks",
+   "Simple: an ordinary path; moderate: adds a decision point; complex: adds recovery and dependencies"
+  ],
+  "answer": 3,
+  "explanation": "Pick 3 tasks: simple (an ordinary path), moderate (adds a decision point) and complex (adds recovery and dependencies).",
+  "uncertain": false
+ },
+ {
+  "id": "L04-09",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "You have several candidate solutions. How do you choose which to prototype?",
+  "options": [
+   "Walk each through the 3 tasks and prototype the one that supports most of them",
+   "Prototype the one the client likes best",
+   "Prototype all of them at high fidelity",
+   "Prototype the one that is fastest to code"
+  ],
+  "answer": 0,
+  "explanation": "Generate several solutions, walk each through the 3 tasks, and prototype the one that supports most of them.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-10",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "Which is true of low-fi (paper) prototypes?",
+  "options": [
+   "They should be polished so users take them seriously",
+   "They are best for testing response time",
+   "A person plays the 'computer'; they are fast, cheap and easy to change",
+   "They need working code behind each screen"
+  ],
+  "answer": 2,
+  "explanation": "Low-fi paper prototypes: a person plays the 'computer'. They are fast, cheap and easy to change, and they keep attention on the big picture.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-11",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "What does a flow diagram for a prototype show?",
+  "options": [
+   "Only the happy path, as a numbered list",
+   "Screens as boxes, actions or events on the arrows, every path shown",
+   "The colour palette and typography",
+   "The HTA with plans removed"
+  ],
+  "answer": 1,
+  "explanation": "Include a flow diagram: screens as boxes, actions or events on the arrows, every path shown.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-12",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "Your two M2 prototypes must differ in how users do the task. Which difference does NOT count?",
+  "options": [
+   "A different device",
+   "A different information structure",
+   "Different colours, fonts or renamed buttons",
+   "A different interaction style"
+  ],
+  "answer": 2,
+  "explanation": "The two prototypes must differ in interaction style, device or information structure. Colours, fonts, rearranged elements or renamed buttons don't count.",
+  "uncertain": false
+ },
+ {
+  "id": "L04-13",
+  "level": 4,
+  "lecture": "L7-8",
+  "prompt": "After drawing an HTA, which checks does the lecture recommend?",
+  "options": [
+   "Check that there are no plans left",
+   "Check that every node has a unique colour",
+   "Check for omissions and keep each level balanced",
+   "Check that the numbering matches execution order"
+  ],
+  "answer": 2,
+  "explanation": "Check for omissions and keep each level balanced. Remember numbering does not set execution order; plans do.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-01",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "How many users find most problems in a qualitative usability study (Nielsen)?",
+  "options": [
+   "1",
+   "5",
+   "30",
+   "100"
+  ],
+  "answer": 1,
+  "explanation": "5 users find most problems in a qualitative study (Nielsen). One user with a prototype beats 50 with a finished product.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-02",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "In a paper-prototype test, who swaps the screens and logs actions?",
+  "options": [
+   "The facilitator",
+   "The 'computer'",
+   "The observer",
+   "The participant"
+  ],
+  "answer": 1,
+  "explanation": "Roles: facilitator (reads the script, stays neutral, prompts think-aloud), 'computer' (swaps screens, logs actions), observers.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-03",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "What should you tell participants at the start of a usability test?",
+  "options": [
+   "We are testing the interface, not you",
+   "Try to finish as fast as you can",
+   "There is one correct way to do each task",
+   "Ask us whenever you are stuck and we will show you"
+  ],
+  "answer": 0,
+  "explanation": "Tell participants you are testing the interface, not them. The facilitator stays neutral and prompts think-aloud.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-04",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "Which task prompt is best for a banking-app usability test?",
+  "options": [
+   "You owe Alex $20 for dinner. Pay them back.",
+   "Tap Payments, then e-Transfer, then choose Alex.",
+   "Use e-Transfer to send $20 to Alex.",
+   "Find the e-Transfer button and tell us what it does."
+  ],
+  "answer": 0,
+  "explanation": "Give a scenario and context, let users choose details, don't give instructions, and avoid hidden help (using the UI's own labels such as 'e-Transfer').",
+  "uncertain": false
+ },
+ {
+  "id": "L05-05",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "What is 'hidden help' in a task prompt?",
+  "options": [
+   "Asking the participant to think aloud",
+   "Using the UI's own labels in the prompt",
+   "Giving the participant a scenario",
+   "Letting the participant choose details"
+  ],
+  "answer": 1,
+  "explanation": "Hidden help means the prompt contains the interface's own labels, which tells users what to look for. Bad: 'Use e-Transfer to send $20 to Alex.'",
+  "uncertain": false
+ },
+ {
+  "id": "L05-06",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "In a usability test, a task attempt counts as a 'fail' when...",
+  "options": [
+   "The participant gave up or the facilitator moved on",
+   "The participant asked a question",
+   "The participant took longer than average",
+   "The participant made any error"
+  ],
+  "answer": 0,
+  "explanation": "Record success (reached the success condition), fail (gave up or facilitator moved on), errors and assists.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-07",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "How should help during test sessions be handled?",
+  "options": [
+   "Never write down when you helped",
+   "Help whoever seems to be struggling most",
+   "Decide on no-help or minimal-help for all sessions and log every assist",
+   "Let each facilitator decide per participant"
+  ],
+  "answer": 2,
+  "explanation": "Decide on no-help or minimal-help for all sessions, and log every assist.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-08",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "With only 6 participants, comparing two music apps, you should use...",
+  "options": [
+   "Between-group",
+   "Neither; 6 is too few to test",
+   "Either; it makes no difference",
+   "Within-group"
+  ],
+  "answer": 3,
+  "explanation": "Within-group needs fewer people: each person tries both designs. Counterbalance the order to cancel learning and fatigue effects (Quiz 7).",
+  "uncertain": false,
+  "source": "Guide practice A13"
+ },
+ {
+  "id": "L05-09",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "What is the main threat in a within-group study, and the fix?",
+  "options": [
+   "Hidden help; rewrite the consent form",
+   "Learning and fatigue order effects; counterbalance the order",
+   "The Hawthorne effect; hide the observers",
+   "Group differences; recruit more people"
+  ],
+  "answer": 1,
+  "explanation": "Within-group: each person tries both designs, so the second attempt benefits from learning or suffers fatigue. Counterbalance the order.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-10",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "Which describes a between-group study?",
+  "options": [
+   "Each person tries one design; it needs more people and group differences can bias results",
+   "Two groups test the same design on different days",
+   "Each person tries both designs in a counterbalanced order",
+   "Each person tries both designs; it needs fewer people"
+  ],
+  "answer": 0,
+  "explanation": "Between-group: each person tries one design. It needs more people, and group differences can bias results.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-11",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "After the study, which problems do you fix first?",
+  "options": [
+   "Failure-causing problems, even if they are less frequent",
+   "Cosmetic problems, because they are quick",
+   "The most frequent problems, whatever their effect",
+   "Problems that the designer agrees with"
+  ],
+  "answer": 0,
+  "explanation": "Analysis: one row per attempt, summarize by task, group incidents, and fix failure-causing problems first even if they are less frequent.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-12",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "How should results from 5 participants be reported?",
+  "options": [
+   "As averages only, without examples",
+   "Only the successes need to be reported",
+   "As percentages such as '40% of users'",
+   "As counts such as '2/5 users', each change backed with evidence"
+  ],
+  "answer": 3,
+  "explanation": "Report '2/5 users', not percentages, and back each change with evidence.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-13",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "Paper prototypes are NOT good for testing...",
+  "options": [
+   "Navigation and flow",
+   "Missing features",
+   "Response time, look and feel, and efficiency",
+   "Terminology"
+  ],
+  "answer": 2,
+  "explanation": "Paper prototypes are good for the concept, missing features, navigation and flow, terminology and screen contents. They are not good for look, feel and efficiency, response time or natural exploration.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-14",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "What are the three dimensions of fidelity?",
+  "options": [
+   "Colour, layout, typography",
+   "Speed, cost, size",
+   "Frequency, impact, persistence",
+   "Interactivity, visuals, content"
+  ],
+  "answer": 3,
+  "explanation": "Fidelity has three dimensions: interactivity, visuals and content. Low is paper; medium is a wireframe; high is coded.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-15",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "Which describes a medium-fidelity prototype?",
+  "options": [
+   "Paper screens swapped by a person",
+   "A wireframe: clickable along fixed paths, real labels, greyscale",
+   "A fully coded product",
+   "A flow diagram with boxes and arrows"
+  ],
+  "answer": 1,
+  "explanation": "Low is paper; medium is a wireframe (clickable along fixed paths, real labels, greyscale); high is coded.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-16",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "In a navigation map, an 'orphan page' is a page that...",
+  "options": [
+   "Cannot be reached",
+   "Has no way back",
+   "Has no content yet",
+   "Takes too many steps to reach"
+  ],
+  "answer": 0,
+  "explanation": "Navigation map checks: orphan pages (unreachable), dead ends (no way back) and paths that are too long.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-17",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "How does an HTA map onto navigation?",
+  "options": [
+   "Upper levels -> submenus, lower levels -> top menus, plans -> colours",
+   "Numbering -> screen order, plans -> menu names",
+   "Upper levels -> top menus, lower levels -> submenus, plans -> screen order",
+   "Every action -> its own top-level menu"
+  ],
+  "answer": 2,
+  "explanation": "HTA upper levels map to top menus, lower levels to submenus, and plans to screen order.",
+  "uncertain": false
+ },
+ {
+  "id": "L05-18",
+  "level": 5,
+  "lecture": "L9-11",
+  "prompt": "Which is the better usability-test prompt for a returns flow?",
+  "options": [
+   "Tap Returns, then Start return.",
+   "Use the Returns feature to return your headphones.",
+   "Open the Returns page and press the Start return button.",
+   "Your headphones arrived broken. Get it sorted out."
+  ],
+  "answer": 3,
+  "explanation": "A good prompt is a scenario with context, no instructions and no hidden help. 'Tap Returns, then Start return' gives instructions and uses the UI's labels.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-01",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "In Gmail, unread emails are bold and read ones are not, so they look like two kinds of item. Which Gestalt law is this?",
+  "options": [
+   "Closure",
+   "Proximity",
+   "Similarity",
+   "Continuity"
+  ],
+  "answer": 2,
+  "explanation": "Similarity: we treat items that look alike as the same kind. Gmail: unread emails are bold, read ones aren't.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-02",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Spacing is used to group form fields and toolbar buttons. Which Gestalt law is this?",
+  "options": [
+   "Similarity",
+   "Proximity",
+   "Figure/ground",
+   "Symmetry"
+  ],
+  "answer": 1,
+  "explanation": "Proximity: we group items that are close together. Spacing groups form fields and toolbar buttons.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-03",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Gmail's white active tab looks like it sits in front of the grey tabs. Which Gestalt law is this?",
+  "options": [
+   "Figure/ground",
+   "Proximity",
+   "Continuity",
+   "Closure"
+  ],
+  "answer": 0,
+  "explanation": "Figure/ground: we split a scene into foreground and background. The white active tab looks in front of the grey tabs.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-04",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "A truncated message in a list seems to carry on off screen. Which Gestalt law is this?",
+  "options": [
+   "Closure",
+   "Continuity",
+   "Similarity",
+   "Symmetry"
+  ],
+  "answer": 1,
+  "explanation": "Continuity: we see continuous forms, not segments. Gmail's truncated messages seem to continue off screen.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-05",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "A partly hidden key or icon still reads as a whole object. Which Gestalt law is this?",
+  "options": [
+   "Continuity",
+   "Figure/ground",
+   "Closure",
+   "Proximity"
+  ],
+  "answer": 2,
+  "explanation": "Closure: we complete open figures into wholes. A partly hidden key or icon reads as whole.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-06",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Overlapping brackets like [ ( ] ) are read as pairs. Which Gestalt law is this?",
+  "options": [
+   "Closure",
+   "Symmetry",
+   "Similarity",
+   "Figure/ground"
+  ],
+  "answer": 1,
+  "explanation": "Symmetry: we simplify scenes into symmetric shapes, so overlapping brackets read as pairs.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-07",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "What is the core idea of Gestalt ('form')?",
+  "options": [
+   "We see every detail of the scene at once",
+   "Perception measures absolute brightness accurately",
+   "Perception is holistic: we see shapes, not separate lines",
+   "Perception is the same for every person and context"
+  ],
+  "answer": 2,
+  "explanation": "Gestalt is German for 'form'. The core idea is that perception is holistic, so we see shapes, not separate lines.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-08",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Vision is guided by four things. Which list is right?",
+  "options": [
+   "Colour, contrast, size, motion",
+   "Innate biases (Gestalt), experience, context, task",
+   "Memory, attention, decision, action",
+   "Fovea, periphery, retina, cortex"
+  ],
+  "answer": 1,
+  "explanation": "Perception is biased: vision is guided by innate biases (we look for structure, which is Gestalt), experience, context and task (our goals filter what we notice).",
+  "uncertain": false
+ },
+ {
+  "id": "L06-09",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Calculator and phone keypads put the digits in different orders, yet people adapt to each. This shows the effect of...",
+  "options": [
+   "Closure",
+   "Chunking",
+   "Context",
+   "Peripheral vision"
+  ],
+  "answer": 2,
+  "explanation": "Context: the same thing looks different depending on what's around it. Calculator and phone keypads order the digits differently, yet people adapt to each.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-10",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "A button was at the bottom right on the previous screen. On the next screen users expect...",
+  "options": [
+   "A different function in the same place",
+   "Nothing in particular; every screen is read fresh",
+   "The same button in the same place with the same function",
+   "The button to move so that it gets noticed"
+  ],
+  "answer": 2,
+  "explanation": "Experience: if a button was in one place on a previous screen, users expect it there with the same function. Keep things consistent.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-11",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "'The eye is not a camera.' What does this mean?",
+  "options": [
+   "It compares instead of measuring: we are sensitive to differences, not absolute brightness or colour",
+   "It cannot see colour",
+   "It records everything in the visual field in sharp detail",
+   "It measures absolute brightness precisely"
+  ],
+  "answer": 0,
+  "explanation": "The eye compares instead of measuring: we are sensitive to differences (edges, contrast), not absolute brightness or colour. Comparisons depend on proximity, size and contrast, which is why misleading charts work.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-12",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Roughly how much of the visual field is sharp?",
+  "options": [
+   "About 25%",
+   "About 1% (the fovea)",
+   "About 50%",
+   "Nearly all of it"
+  ],
+  "answer": 1,
+  "explanation": "Only about 1% of the visual field (the fovea) is sharp. The periphery is low resolution and mainly picks up motion. Eyes move about 4 times a second and the brain fills in the rest.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-13",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "What is peripheral vision mainly good at?",
+  "options": [
+   "Reading small text",
+   "Telling similar colours apart",
+   "Seeing fine detail",
+   "Picking up motion"
+  ],
+  "answer": 3,
+  "explanation": "The periphery is low resolution and mainly picks up motion.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-14",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Maria enters an invalid postal code. The error appears at the far edge of the page and she never notices it. What is the fix?",
+  "options": [
+   "Show the same message in two far-away places",
+   "Make the error message a brighter red",
+   "Add a help page explaining postal codes",
+   "Put the error message next to the field, where she is looking"
+  ],
+  "answer": 3,
+  "explanation": "An error shown far from the field, in her periphery, may never be seen. Put important messages such as errors where the user is looking.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-15",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Why should a design use multiple cues (colour plus icon plus text)?",
+  "options": [
+   "Colour vision is limited, so colour alone can be missed",
+   "More decoration makes the interface look richer",
+   "Text is ignored by most users",
+   "Icons are always clearer than text"
+  ],
+  "answer": 0,
+  "explanation": "Design rule: use multiple cues (colour plus icon plus text), since colour vision is limited.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-16",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "Which set of design rules comes from the perception lecture?",
+  "options": [
+   "Spread related items apart so each gets attention",
+   "Make every element the same size and colour",
+   "Group related items, keep layouts consistent, use multiple cues, put important messages where the user is looking",
+   "Rely on users reading the whole screen carefully"
+  ],
+  "answer": 2,
+  "explanation": "Rules to quote: group related items, keep layouts consistent and organized (for example a grid), use multiple cues, and put important messages such as errors where the user is looking.",
+  "uncertain": false
+ },
+ {
+  "id": "L06-17",
+  "level": 6,
+  "lecture": "L12",
+  "prompt": "'We see what we expect to see.' What follows for designers?",
+  "options": [
+   "Users notice everything that is on the screen",
+   "The screen you designed is not the screen in the user's head",
+   "Perception is identical for all users",
+   "Designers can ignore users' past experience"
+  ],
+  "answer": 1,
+  "explanation": "Perception is biased: we see what we expect to see, so the screen you designed is not the screen in the user's head. Our goals (task) filter what we notice.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-01",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "About how many items does working memory hold in the focus of attention?",
+  "options": [
+   "About 20",
+   "About 12",
+   "About 4",
+   "It is unlimited"
+  ],
+  "answer": 2,
+  "explanation": "Working memory holds about 4 items (the focus of attention). Long-term memory is very large.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-02",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "Which pair of weaknesses is correct?",
+  "options": [
+   "Both are volatile",
+   "Working memory is lossy; long-term memory is volatile",
+   "Both are unlimited",
+   "Working memory is volatile; long-term memory is lossy"
+  ],
+  "answer": 3,
+  "explanation": "Working memory is small and volatile: new items, distractions or a task switch push old items out. Long-term memory is large and lossy: it keeps the gist and loses arbitrary detail.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-03",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "Which metaphors does the lecture use for working memory and long-term memory?",
+  "options": [
+   "A camera; a photo album",
+   "A hard drive; a USB stick",
+   "Searchlights pointed at a few items; a dark warehouse full of stuff",
+   "A filing cabinet; a rubbish bin"
+  ],
+  "answer": 2,
+  "explanation": "Working memory: searchlights pointed at a few items. Long-term memory: a dark warehouse full of stuff.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-04",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "When is working memory cleared?",
+  "options": [
+   "Never; it is permanent",
+   "Only when the screen is turned off",
+   "When the task ends; and new items, distractions or a task switch push old items out",
+   "Only after a night's sleep"
+  ],
+  "answer": 2,
+  "explanation": "Working memory holds things for the current task (goal, what's done, what's next). It is volatile and is cleared when the task ends.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-05",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "1 3 5 7 9 11 13 can be remembered as one item once you see 'odd numbers 1-13'. This is called...",
+  "options": [
+   "Chunking",
+   "Closure",
+   "Recognition",
+   "Interference"
+  ],
+  "answer": 0,
+  "explanation": "Chunking: grouping items into meaningful units, each counting as one item. THE CAT RAN UP THE TREE is easier than the same letters at random.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-06",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "In the lecture demo, doing 17 + 26 between seeing and recalling a row of numbers wipes the row out. What does this show?",
+  "options": [
+   "Task switching hurts working memory (interference)",
+   "Long-term memory keeps only the gist",
+   "Chunking does not work for numbers",
+   "Recognition is easier than recall"
+  ],
+  "answer": 0,
+  "explanation": "Interference demo: a new task pushes the old items out of working memory. Task switching hurts working memory.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-07",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "After hearing bed, rest, tired, doze... most people 'remember' the word sleep, which was never shown. What does this show?",
+  "options": [
+   "Working memory holds about 4 items",
+   "Long-term memory keeps concepts (the gist), not details",
+   "People were not paying attention",
+   "Recognition is perfect"
+  ],
+  "answer": 1,
+  "explanation": "False-memory demo: long-term memory is lossy. It keeps concepts, not details.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-08",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "What did the Blake et al. (2015) Apple-logo study show?",
+  "options": [
+   "Recognition is always perfect",
+   "Recall is hard, and recognition is easier but still imperfect",
+   "Logos are stored in working memory",
+   "Everyone can draw a familiar logo from memory"
+  ],
+  "answer": 1,
+  "explanation": "Few people could draw the Apple logo from memory (recall), and many couldn't pick it out of similar options either (recognition is easier but still imperfect).",
+  "uncertain": false
+ },
+ {
+  "id": "L07-09",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "A spreadsheet freezes the header row when you scroll. Which memory principle is this?",
+  "options": [
+   "Cleaning up after the user",
+   "Carrying information for the user",
+   "Chunking",
+   "Recognition over recall"
+  ],
+  "answer": 1,
+  "explanation": "The interface holds the column labels so working memory doesn't have to (L13).",
+  "uncertain": false,
+  "source": "Guide practice A8"
+ },
+ {
+  "id": "L07-10",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "A form auto-formats a phone or card number into groups as you type. Which principle is this?",
+  "options": [
+   "Chunk information",
+   "Clean up after the user",
+   "Carry information for the user",
+   "Remind the user"
+  ],
+  "answer": 0,
+  "explanation": "Chunk information: auto-format phone and card numbers as the user types; autocomplete.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-11",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "Gmail nudges you about emails you haven't replied to. Which principle is this?",
+  "options": [
+   "Carry information for the user",
+   "Chunk information",
+   "Recognition over recall",
+   "Remind the user"
+  ],
+  "answer": 3,
+  "explanation": "Remind the user: Gmail nudges about emails you haven't replied to.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-12",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "An editor prompts you to save before closing, and auto-inserts the closing bracket. Which principle is this?",
+  "options": [
+   "Clean up after the user",
+   "Remind the user",
+   "Chunk information",
+   "Recognition over recall"
+  ],
+  "answer": 0,
+  "explanation": "Clean up after the user: prompt to save before closing; auto-insert the closing bracket.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-13",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "Netflix's 'continue watching' row and Keynote showing each font rendered in its own style are examples of...",
+  "options": [
+   "Recognition over recall",
+   "Chunking",
+   "Cleaning up after the user",
+   "Carrying information for the user"
+  ],
+  "answer": 0,
+  "explanation": "Recognition over recall: Netflix 'continue watching'; chat quick-reply options; Keynote shows each font rendered in its own style.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-14",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "What is the overall design lesson of the memory lecture?",
+  "options": [
+   "Show less information so there is less to forget",
+   "Train users to memorize more",
+   "Design the interface so users don't have to remember",
+   "Rely on long-term memory for details"
+  ],
+  "answer": 2,
+  "explanation": "Working memory is small and volatile, long-term memory is large and lossy, and recognition is easy while recall is hard. So design the interface so users don't have to remember.",
+  "uncertain": false
+ },
+ {
+  "id": "L07-15",
+  "level": 7,
+  "lecture": "L13",
+  "prompt": "Which is easier for people: recall or recognition?",
+  "options": [
+   "Both are equally easy",
+   "Recall is easy; recognition is hard",
+   "Both are impossible without training",
+   "Recognition is easy; recall is hard"
+  ],
+  "answer": 3,
+  "explanation": "Recognition is easy while recall is hard, which is why interfaces should show options instead of asking users to remember them.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-01",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "A login button is 40 px wide and 300 px away. Which change speeds up clicking it the most?",
+  "options": [
+   "Make it 80 px wide",
+   "Both help equally",
+   "Move it to 150 px away",
+   "Neither helps"
+  ],
+  "answer": 1,
+  "explanation": "Fitts' time depends on the ratio D/W. Halving D and doubling W give the same ratio (3.75), so both cut ID by the same amount.",
+  "uncertain": false,
+  "source": "Guide practice A1"
+ },
+ {
+  "id": "L08-02",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Which target is fastest to hit with a mouse?",
+  "options": [
+   "A medium button near the cursor",
+   "A large button mid-screen",
+   "They are all the same",
+   "A small button at the screen corner"
+  ],
+  "answer": 3,
+  "explanation": "An edge or corner target has effectively infinite width because the cursor stops there, so ID -> 0. This is the Quiz 9 trap that only 19% got right.",
+  "uncertain": false,
+  "source": "Guide practice A2"
+ },
+ {
+  "id": "L08-03",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Going from 4 to 8 equally likely menu options, decision time will roughly...",
+  "options": [
+   "Stay the same",
+   "Quadruple",
+   "Increase by a constant amount",
+   "Double"
+  ],
+  "answer": 2,
+  "explanation": "Hick-Hyman: T = a + b*log2(n). Each doubling of n adds about the same time (b * 1).",
+  "uncertain": false,
+  "source": "Guide practice A3"
+ },
+ {
+  "id": "L08-04",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "New users take far longer to find an app on a 30-icon home screen than Hick's law predicts. Most likely because...",
+  "options": [
+   "The icons are too small",
+   "The apps are equally likely",
+   "The apps aren't grouped",
+   "They don't know the apps yet"
+  ],
+  "answer": 3,
+  "explanation": "With unfamiliar options, search dominates and time grows with every item (linear), not with every doubling (Quiz 10, 44%).",
+  "uncertain": false,
+  "source": "Guide practice A4"
+ },
+ {
+  "id": "L08-05",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "A spinner appears 3 seconds after you click Submit, and nothing else happens before that. Which deadline did the system miss?",
+  "options": [
+   "1 s only",
+   "0.1 s only",
+   "Both 0.1 s and 1 s",
+   "10 s"
+  ],
+  "answer": 2,
+  "explanation": "Nothing acknowledged the click within 0.1 s, and no finish or busy indicator appeared within 1 s, so users will click again.",
+  "uncertain": false,
+  "source": "Guide practice A12"
+ },
+ {
+  "id": "L08-06",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "A target is D = 300 px away and W = 40 px wide. What is its index of difficulty?",
+  "options": [
+   "About 8.2",
+   "4",
+   "About 3.1 (log2 of 8.5)",
+   "7.5"
+  ],
+  "answer": 2,
+  "explanation": "ID = log2(1 + D/W) = log2(1 + 300/40) = log2(8.5), about 3.1.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-07",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Target A: D = 300, W = 40. Target B: D = 600, W = 80. Which is faster to hit according to Fitts' law?",
+  "options": [
+   "They take the same time: the D/W ratio is equal",
+   "A, because it is closer",
+   "Cannot be compared",
+   "B, because it is bigger"
+  ],
+  "answer": 0,
+  "explanation": "The D/W ratio decides the time. 300/40 = 600/80 = 7.5, so ID is about 3.1 for both. A larger far target compensates for the distance.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-08",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "You move D = 600 px to a W = 40 px target. What is the ID, and how does it compare with D = 300, W = 40?",
+  "options": [
+   "ID = 3.1; distance does not matter",
+   "ID = 4; doubling the distance added about 1 to the ID",
+   "ID = 15; doubling the distance doubled the ID",
+   "ID = 2; farther targets are easier"
+  ],
+  "answer": 1,
+  "explanation": "log2(1 + 600/40) = log2(16) = 4, versus about 3.1 at D = 300. Doubling the distance or halving the width adds 1 to ID, which adds a constant cost.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-09",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "In Fitts' law, W is the target's size measured...",
+  "options": [
+   "Always horizontally",
+   "Along the direction of movement",
+   "Always as its largest dimension",
+   "As its area"
+  ],
+  "answer": 1,
+  "explanation": "D = distance to the target's centre; W = target width along the direction of movement. Approaching a wide-but-short button from above, W is its height.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-10",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "A wide but short button sits directly above the cursor. Which change makes it faster to click?",
+  "options": [
+   "Make it even wider",
+   "Change its colour",
+   "Make it taller (grow the dimension along the movement direction)",
+   "Nothing: Fitts' law only applies to horizontal movement"
+  ],
+  "answer": 2,
+  "explanation": "W is measured along the direction of movement. Moving vertically, the button's height is W, so making it taller lowers ID. One of Quiz 9's hardest questions (48%).",
+  "uncertain": false
+ },
+ {
+  "id": "L08-11",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Why is the macOS menu bar at the top of the screen faster to hit than a menu inside a window?",
+  "options": [
+   "Its text is larger",
+   "It has more menu items",
+   "It is closer to the centre of the screen",
+   "The cursor stops at the screen edge, so the effective width is infinite"
+  ],
+  "answer": 3,
+  "explanation": "Screen edges and corners are easiest to hit: the cursor stops at the edge, so effective W is infinite, D/W -> 0 and ID -> 0. In-window menus (Google Docs) lack this.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-12",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "The macOS Dock magnifies icons as the cursor approaches. What does this do for clicking speed?",
+  "options": [
+   "It doubles the index of difficulty",
+   "Nothing: the clickable area is the same; zoom only helps recognition when icons are small",
+   "It makes clicking slower because the target moves",
+   "It makes clicking much faster because the target is bigger"
+  ],
+  "answer": 1,
+  "explanation": "Dock zoom makes no difference to clicking, because the clickable area is the same (Zhai et al., CHI 2003). Zoom only helps recognition when icons are small.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-13",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Which is true about enlarging targets?",
+  "options": [
+   "Making a small target larger helps a lot; making a large target larger helps little",
+   "Every extra pixel helps by the same amount",
+   "Size never matters, only distance",
+   "Making a large target larger helps most"
+  ],
+  "answer": 0,
+  "explanation": "Because time depends on log2(1 + D/W), making a small target larger helps a lot, while making a large target larger helps little.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-14",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Hick's basic law assumes the options are...",
+  "options": [
+   "Sorted alphabetically",
+   "Equally likely",
+   "Shown as icons",
+   "Grouped into submenus"
+  ],
+  "answer": 1,
+  "explanation": "n is the number of equally likely options. In the lecture demo, 8 options with one 80% likely took about as long as 4 equal options. Hyman extended the formula to use uncertainty.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-15",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "In the lecture demo there were 8 options, but one of them came up 80% of the time. Reaction time was about the same as for...",
+  "options": [
+   "16 equally likely options",
+   "4 equally likely options",
+   "1 option",
+   "8 equally likely options"
+  ],
+  "answer": 1,
+  "explanation": "Hick's basic law doesn't apply when options aren't equally likely: uncertainty slows you and an expected option is fast. 8 options with one 80% likely took about as long as 4 equal options.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-16",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Every interaction has three stages. Which law or limit goes with each?",
+  "options": [
+   "Perceive + decide: Hick-Hyman; move: Fitts; wait: the 0.1 / 1 / 10 s limits",
+   "Perceive + decide: the 3 deadlines; move: Hick-Hyman; wait: Fitts",
+   "Perceive + decide: Fitts; move: Hick-Hyman; wait: Gestalt",
+   "All three stages are covered by Fitts' law"
+  ],
+  "answer": 0,
+  "explanation": "Perceive + decide (reaction time, Hick-Hyman), move (movement time, Fitts), then wait for the result (the 0.1 / 1 / 10 s limits).",
+  "uncertain": false
+ },
+ {
+  "id": "L08-17",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "What is the 0.1 s limit, and what happens when a system misses it?",
+  "options": [
+   "The limit for perceiving cause and effect; users don't link the result to their action and keep clicking",
+   "The time to move the mouse; users miss the target",
+   "The longest pause acceptable in conversation; users get bored",
+   "How long a step stays in working memory; users forget the step"
+  ],
+  "answer": 0,
+  "explanation": "0.1 s: limit for perceiving cause and effect. The interface must show the action was received (button press state, echo the input). If missed, users keep clicking (e.g. duplicate print jobs).",
+  "uncertain": false
+ },
+ {
+  "id": "L08-18",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "What must an interface do within 1 second?",
+  "options": [
+   "Finish, or show that the system is busy (spinner, progress)",
+   "Finish the whole task, with no exceptions",
+   "Ask the user to confirm",
+   "Play a sound"
+  ],
+  "answer": 0,
+  "explanation": "1 s is the longest pause acceptable in conversation. Finish, or show the system is busy. If missed, users doubt it worked and click again.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-19",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "What is the 10 s limit about?",
+  "options": [
+   "The longest a page may take to load",
+   "The maximum length of an animation",
+   "The time needed to read an error message",
+   "How long we can hold a step in working memory, so keep steps short"
+  ],
+  "answer": 3,
+  "explanation": "10 s: how long we can hold a step in working memory. Keep steps short and help users recover from interruptions (the Nanaimo bars recipe as one paragraph vs. numbered steps).",
+  "uncertain": false
+ },
+ {
+  "id": "L08-20",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Can practice shorten the 0.1 / 1 / 10 s deadlines?",
+  "options": [
+   "No: they are fixed human limits that practice doesn't change",
+   "Yes, but only the 10 s limit",
+   "Only for users under 25",
+   "Yes: experts tolerate much longer delays"
+  ],
+  "answer": 0,
+  "explanation": "The three deadlines are fixed human limits that practice doesn't change.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-21",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "When is a flat menu better than a nested one?",
+  "options": [
+   "Always: nested menus are never useful",
+   "Only when there are fewer than 4 items",
+   "Never: nested menus are always faster",
+   "When the menu is familiar, or when group names would be ambiguous"
+  ],
+  "answer": 3,
+  "explanation": "Flat is faster when the menu is familiar (Hick's law). Nested has fewer options per level, but you must discover paths, and ambiguous groups cost time (is a webcam in Peripherals or Accessories?). Group only when group names are obvious.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-22",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "For entering 'this Friday', which control is better, and why?",
+  "options": [
+   "Neither: dates should not be entered at all",
+   "A date picker, because it doesn't rely on recall",
+   "A typed field, because typing is always faster",
+   "A typed field, because pickers break Fitts' law"
+  ],
+  "answer": 1,
+  "explanation": "Every choice is a trade-off. A typed field is fine for a date you know by heart (date of birth); a date picker is better for a date relative to now ('this Friday'), because it doesn't rely on recall.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-23",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Experts in complex tools often choose faster than Hick's law predicts. Why?",
+  "options": [
+   "They read every option more carefully",
+   "Hick's law only applies to experts",
+   "They have faster eyes",
+   "With practice they rely on memory instead of searching and deciding"
+  ],
+  "answer": 3,
+  "explanation": "Choosing is faster when options map naturally to actions and with practice: experts in complex tools rely on memory and beat Hick's prediction.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-24",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Which is a 'design for deciding' rule from the lecture?",
+  "options": [
+   "Hide rarely used options behind hover",
+   "Make options look like what they do, keep them in the same place, put frequent options first",
+   "Give every option the same icon",
+   "Shuffle options so users stay alert"
+  ],
+  "answer": 1,
+  "explanation": "Design for deciding: make options look like what they do (e.g. Keynote's alignment icons), keep them in the same place (practice removes search), and put frequent options first.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-25",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "Gmail keeps Send and Trash far apart. Which pointing guideline is this?",
+  "options": [
+   "Use zoom to help clicking",
+   "Put all targets at the centre of the screen",
+   "Make targets as small as possible",
+   "Leave space between targets so errors are less likely"
+  ],
+  "answer": 3,
+  "explanation": "Design for pointing: make targets large (the whole target clickable), leave space between targets (Gmail keeps Send and Trash far apart; Apple's window buttons are cramped), and put frequent targets where they cause fewer errors.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-26",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "In Hick-Hyman, what does log2(n) represent?",
+  "options": [
+   "The number of halvings until one option is left",
+   "The number of options squared",
+   "The distance to the target",
+   "The time to press the key"
+  ],
+  "answer": 0,
+  "explanation": "T = a + b*log2(n). log2(n) is the number of halvings until one option is left; a and b depend on the person and device.",
+  "uncertain": false
+ },
+ {
+  "id": "L08-27",
+  "level": 8,
+  "lecture": "L14-15",
+  "prompt": "How does the lecture describe a pointing movement?",
+  "options": [
+   "One slow, steady movement",
+   "A series of equal-sized steps",
+   "A fast ballistic shot followed by slow corrections; small targets need more corrections",
+   "A movement whose time depends only on distance"
+  ],
+  "answer": 2,
+  "explanation": "Pointing is a fast ballistic shot followed by slow corrections. Small targets need more corrections.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-01",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "You set a 7:00 alarm and it rings at 7 PM. Which case is a mistake rather than a slip?",
+  "options": [
+   "It is always a slip",
+   "You forgot to hit Save",
+   "You toggled PM by accident",
+   "You misread the AM/PM toggle"
+  ],
+  "answer": 3,
+  "explanation": "Misreading a signal is wrong reasoning, so it's a mistake. Toggling by accident is a wrong action, so it's a slip (Quiz 11, 38%).",
+  "uncertain": false,
+  "source": "Guide practice A5"
+ },
+ {
+  "id": "L09-02",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "An undo button helps recover from...",
+  "options": [
+   "Slips only",
+   "Both mistakes and slips",
+   "Neither",
+   "Mistakes only"
+  ],
+  "answer": 1,
+  "explanation": "Undo reverses any wrong action, whatever its cause (Quiz 11, 42%).",
+  "uncertain": false,
+  "source": "Guide practice A6"
+ },
+ {
+  "id": "L09-03",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Swipe-left-to-delete in a mail app with no visual hint has...",
+  "options": [
+   "Neither",
+   "A signifier but no affordance",
+   "An affordance but no signifier",
+   "Both an affordance and a signifier"
+  ],
+  "answer": 2,
+  "explanation": "You can do it (affordance), but nothing tells you so (signifier).",
+  "uncertain": false,
+  "source": "Guide practice A7"
+ },
+ {
+  "id": "L09-04",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "A non-clickable 'Room 1714' label is styled like a link. It has...",
+  "options": [
+   "Both an affordance and a signifier",
+   "A signifier but no affordance",
+   "Neither",
+   "An affordance but no signifier"
+  ],
+  "answer": 1,
+  "explanation": "It looks clickable (signifier) but you cannot click it (no affordance). Affordances and signifiers are independent, and mismatches cause errors.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-05",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "A clearer label on a control mostly prevents...",
+  "options": [
+   "Mistakes",
+   "Slips",
+   "Both equally",
+   "Neither"
+  ],
+  "answer": 0,
+  "explanation": "Quiz 11 trap: a clearer label mostly prevents mistakes (misunderstanding). Slips are wrong actions by someone who already understood.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-06",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "What is the difference between a mistake and a slip?",
+  "options": [
+   "There is no difference",
+   "Mistake: caused by the hand; slip: caused by memory",
+   "Mistake: the user misunderstands the system; slip: the user understood but failed to operate it",
+   "Mistake: a wrong action; slip: a wrong goal"
+  ],
+  "answer": 2,
+  "explanation": "Mistake: the user's model of the system is wrong (wrong goal or intention, misread signal, wrong conclusion). Slip: the user understood but did a wrong action, often a careless one.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-07",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "A long-time Windows user clicks the red button on macOS expecting the app to quit, but only the window closes. Which error is this?",
+  "options": [
+   "Rule-based mistake",
+   "Capture slip",
+   "Motor slip",
+   "Memory-lapse mistake"
+  ],
+  "answer": 0,
+  "explanation": "Rule-based mistake: applying a familiar rule in the wrong situation. The red button closes only the window on macOS, the app on Windows, and the app if it's the last window on Ubuntu.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-08",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "'If I delete the cloud copy, does the local copy go too?' The user guesses wrong. Which error is this?",
+  "options": [
+   "Rule-based mistake",
+   "Capture slip",
+   "Mode slip",
+   "Knowledge-based mistake"
+  ],
+  "answer": 3,
+  "explanation": "Knowledge-based mistake: reasoning from incomplete information in a new situation. Another example: guessing whether a webcam is under Accessories or Peripherals.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-09",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "After an interruption, you answer the same email twice. Which error is this?",
+  "options": [
+   "Rule-based mistake",
+   "Motor slip",
+   "Mode slip",
+   "Memory-lapse mistake"
+  ],
+  "answer": 3,
+  "explanation": "Memory-lapse mistake: forgetting the plan after an interruption. Example: answering the same email twice.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-10",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "In email, Enter means a new line. In chat, you keep sending half-finished messages by pressing Enter. Which slip is this?",
+  "options": [
+   "It is a rule-based mistake, not a slip",
+   "Motor slip",
+   "Mode slip",
+   "Capture slip"
+  ],
+  "answer": 3,
+  "explanation": "Capture slip: an automatic habit takes over a familiar sequence. Enter means a new line in email, so you send half-finished chat messages.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-11",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "You type a search and get gibberish because the keyboard was set to the wrong language. Which slip is this?",
+  "options": [
+   "Memory-lapse",
+   "Mode slip",
+   "Capture slip",
+   "Motor slip"
+  ],
+  "answer": 1,
+  "explanation": "Mode slip: the system isn't in the state you expected. Typing a search with the wrong keyboard language set.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-12",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "You mean to press Cmd+W (close window) but hit Cmd+Q (quit app). Which slip is this?",
+  "options": [
+   "Motor slip",
+   "Knowledge-based",
+   "Mode slip",
+   "Capture slip"
+  ],
+  "answer": 0,
+  "explanation": "Motor slip: the hand doesn't do what you intended. Cmd+W vs. Cmd+Q; Archive next to Trash.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-13",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "What defines a constraint?",
+  "options": [
+   "It lets the user undo the action",
+   "It explains the error in plain language",
+   "It warns the user after a wrong action",
+   "It makes the wrong action impossible, not refused after the fact"
+  ],
+  "answer": 3,
+  "explanation": "Constraint: makes the wrong action impossible. HDMI fits one way; a blender won't start until the cup is on; a numeric-only keyboard for card numbers; can't pick a departure date before arrival.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-14",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Which is an example of a constraint?",
+  "options": [
+   "An error message shown after you submit a bad date",
+   "A raised 3D button",
+   "An undo button",
+   "A date picker that won't let you pick a departure date before arrival"
+  ],
+  "answer": 3,
+  "explanation": "A constraint makes the wrong action impossible instead of refusing it after the fact. An error message after submit is recovery, undo is recovery, and a raised button is a signifier.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-15",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "A high shelf can be reached by a tall person but not a short one. This shows that an affordance is...",
+  "options": [
+   "A visible cue",
+   "A learned convention",
+   "A property of the object alone",
+   "A relationship between object and person"
+  ],
+  "answer": 3,
+  "explanation": "Affordance: what an object lets you do. It's a relationship between object and person. Ask: can I do it? A signifier answers: how do I know?",
+  "uncertain": false
+ },
+ {
+  "id": "L09-16",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "What did flat design do, according to the lecture?",
+  "options": [
+   "Made every action reversible",
+   "Added more constraints",
+   "Removed signifiers and hid affordances",
+   "Removed affordances and added signifiers"
+  ],
+  "answer": 2,
+  "explanation": "A raised 3D button is a signifier. Flat design removed signifiers and hid affordances.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-17",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Which is a recovery tool?",
+  "options": [
+   "A raised 3D button",
+   "A numeric-only keyboard for card numbers",
+   "HDMI fitting only one way",
+   "Mail's 10-second unsend"
+  ],
+  "answer": 3,
+  "explanation": "Recovery: errors will happen, so make them easy to see and easy to undo. Highlight each bad field with its own message; Mail's 10-second unsend; undo/redo.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-18",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Mistakes and slips: which gulfs do they belong to?",
+  "options": [
+   "Mistakes: execution only; slips: evaluation only",
+   "Mistakes: execution or evaluation (both); slips: execution",
+   "Both: evaluation only",
+   "Mistakes: evaluation only; slips: both"
+  ],
+  "answer": 1,
+  "explanation": "Mistakes can sit in the gulf of execution or evaluation (Quiz 6: 'both'). Slips sit in execution.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-19",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Which is the right way to design against slips?",
+  "options": [
+   "Write longer documentation",
+   "Make actions reversible, offer undo, and make risky actions hard to do by accident",
+   "Give users more training",
+   "Blame the user and log the incident"
+  ],
+  "answer": 1,
+  "explanation": "Against slips: make actions reversible, offer undo, and make risky actions hard to do by accident. Against mistakes: give clear, correct information, give feedback and let people backtrack.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-20",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Which fix is usually harder: a mistake or a slip?",
+  "options": [
+   "A mistake: it usually needs a redesign, clearer information or training",
+   "They are equally easy",
+   "Neither can be fixed by design",
+   "A slip: it needs retraining every user"
+  ],
+  "answer": 0,
+  "explanation": "Mistakes are harder: usually a redesign, clearer information or training. Slips are often fixed by a better UI (spacing, layout, highlights, constraints, undo).",
+  "uncertain": false
+ },
+ {
+  "id": "L09-21",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "Good design against errors does two things. Which?",
+  "options": [
+   "Blames and retrains the user",
+   "Prevents errors and helps users recover when they happen anyway",
+   "Removes features until no errors are possible",
+   "Hides errors and logs them silently"
+  ],
+  "answer": 1,
+  "explanation": "Good design prevents errors and helps users recover. Errors are where the design failed to bridge a gulf; it's not the user's fault.",
+  "uncertain": false
+ },
+ {
+  "id": "L09-22",
+  "level": 9,
+  "lecture": "L16",
+  "prompt": "On a screen everything is pixels. So how do on-screen affordances work?",
+  "options": [
+   "They are physical, like a door handle",
+   "They are 'perceived' through learned conventions",
+   "They do not exist on screens",
+   "They are created by constraints"
+  ],
+  "answer": 1,
+  "explanation": "A handle can be pulled; on screens everything is pixels, so affordances are 'perceived' through learned conventions.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-01",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Your heuristic evaluation finds nothing that breaks 'Help and documentation'. You should...",
+  "options": [
+   "Drop the heuristic from the list",
+   "Ask the designer what to write",
+   "Find one problem for it anyway",
+   "Report nothing for it"
+  ],
+  "answer": 3,
+  "explanation": "Don't force a problem for every heuristic (Quiz 12).",
+  "uncertain": false,
+  "source": "Guide practice A10"
+ },
+ {
+  "id": "L10-02",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A checkout pre-selects the priciest fare and shows the cheapest fare in grey. Which limits does this exploit?",
+  "options": [
+   "Perception only",
+   "Decision-making only",
+   "Both perception and decision-making",
+   "Neither"
+  ],
+  "answer": 2,
+  "explanation": "Pre-selection steers the decision (the expected option is chosen fast); the weak grey styling exploits perception.",
+  "uncertain": false,
+  "source": "Guide practice A11"
+ },
+ {
+  "id": "L10-03",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "How many evaluators does a heuristic evaluation usually need, and how much do they find?",
+  "options": [
+   "20 evaluators find about 50%",
+   "5 users find 100%",
+   "1 evaluator finds about 95%",
+   "3-5 evaluators find about 75% of problems"
+  ],
+  "answer": 3,
+  "explanation": "Heuristic evaluation is a cheap expert review. 3-5 evaluators usually find about 75% of problems.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-04",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "How do evaluators work in a heuristic evaluation?",
+  "options": [
+   "By watching real users do tasks",
+   "Together in one room with the designers",
+   "By voting on each screen",
+   "On their own, with no designers present; problems are merged afterward"
+  ],
+  "answer": 3,
+  "explanation": "Evaluators work on their own (no designers present), and their problems are merged afterward.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-05",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Severity is judged on which three aspects?",
+  "options": [
+   "Frequency, impact, persistence",
+   "Perception, memory, action",
+   "Learnability, efficiency, satisfaction",
+   "Cost, time, effort"
+  ],
+  "answer": 0,
+  "explanation": "Frequency (most users or a few?), impact (easy to get past, or blocks/costs them?) and persistence (gone once learned, or keeps bothering them?).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-06",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "On the 0-4 severity scale, what is a 3?",
+  "options": [
+   "Catastrophe: all three are bad",
+   "Cosmetic: noticeable but not costly",
+   "Minor: one of the three aspects is bad",
+   "Major: two of the three aspects are bad"
+  ],
+  "answer": 3,
+  "explanation": "0 not a problem; 1 cosmetic; 2 minor (one aspect bad); 3 major (two bad); 4 catastrophe (all three bad: common, blocks the task or loses data, persistent).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-07",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A sign-up form shows a vague 'Invalid input' message. What severity did the lecture give it, and why?",
+  "options": [
+   "2: first try only, low impact",
+   "4: common, high impact and persistent",
+   "3: common and high impact, but not persistent",
+   "1: it is only cosmetic"
+  ],
+  "answer": 2,
+  "explanation": "A vague error message gets 3: common, high impact, not persistent once you figure it out. It breaks 'help users recognize, diagnose and recover from errors'.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-08",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "The form's error message is shown at the top of the page, in peripheral vision. Severity and fix?",
+  "options": [
+   "0: not a problem",
+   "2: minor; add a help page",
+   "1: cosmetic; make the text bold",
+   "4: common, high impact, persistent; move the message next to 'Create account'"
+  ],
+  "answer": 3,
+  "explanation": "An error at the top of the page, in peripheral vision, gets 4 (common, high impact, persistent). Fix it by moving the message next to 'Create account'.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-09",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A field expects a number format that isn't specified. What severity did the lecture give it?",
+  "options": [
+   "3: common and high impact",
+   "4: common, high impact, persistent",
+   "0: not a problem",
+   "2: first try only, low impact"
+  ],
+  "answer": 3,
+  "explanation": "An expected number format that isn't specified gets 2 (first try only, low impact). Fix: a hint or placeholder, auto-format or a constrained input.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-10",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Undo, cancel and clear exits belong to which Nielsen heuristic?",
+  "options": [
+   "Visibility of system status",
+   "Consistency and standards",
+   "Help and documentation",
+   "User control and freedom"
+  ],
+  "answer": 3,
+  "explanation": "H3 User control and freedom: undo, cancel, exits (links to L16).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-11",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Feedback and progress indicators belong to which heuristic?",
+  "options": [
+   "Error prevention",
+   "Visibility of system status",
+   "Match between system and the real world",
+   "Flexibility and efficiency of use"
+  ],
+  "answer": 1,
+  "explanation": "H1 Visibility of system status: feedback and progress. It links to the L15 deadlines.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-12",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Constraints (such as a numeric-only keyboard) belong to which heuristic?",
+  "options": [
+   "Error prevention",
+   "User control and freedom",
+   "Recognition rather than recall",
+   "Aesthetic and minimalist design"
+  ],
+  "answer": 0,
+  "explanation": "H5 Error prevention: constraints (L16).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-13",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Shortcuts, customization and large elements belong to which heuristic?",
+  "options": [
+   "Flexibility and efficiency of use",
+   "Consistency and standards",
+   "Help and documentation",
+   "Visibility of system status"
+  ],
+  "answer": 0,
+  "explanation": "H7 Flexibility and efficiency of use: shortcuts, customization, large elements (L14).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-14",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "'No clutter competing for attention' describes which heuristic?",
+  "options": [
+   "Recognition rather than recall",
+   "Aesthetic and minimalist design",
+   "Match between system and the real world",
+   "Error prevention"
+  ],
+  "answer": 1,
+  "explanation": "H8 Aesthetic and minimalist design: no clutter competing for attention (L12).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-15",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "'Familiar words and order' describes which heuristic?",
+  "options": [
+   "Visibility of system status",
+   "Consistency and standards",
+   "Match between system and the real world",
+   "Recognition rather than recall"
+  ],
+  "answer": 2,
+  "explanation": "H2 Match between system and the real world: familiar words and order. H4 Consistency and standards is about meeting common expectations.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-16",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "What goes into the write-up of one heuristic-evaluation problem?",
+  "options": [
+   "The evaluator's opinion of the designer",
+   "Only the heuristic number",
+   "A list of every heuristic, each with a problem",
+   "Where it is, what the problem is, which heuristic it breaks, its severity, and a concrete fix"
+  ],
+  "answer": 3,
+  "explanation": "Write-up: where it is (which screen), what the problem is, which heuristic it breaks, its severity and a concrete fix.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-17",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Why go through the interface twice in a heuristic evaluation?",
+  "options": [
+   "Once to learn it, once to evaluate; this also tells you about persistence",
+   "To find twice as many problems",
+   "So that each heuristic gets a problem",
+   "Because the first pass doesn't count"
+  ],
+  "answer": 0,
+  "explanation": "Tips: go through the interface twice (once to learn it, once to evaluate, which also tells you about persistence). Don't force a problem for every heuristic.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-18",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Dark patterns work against users for which goals?",
+  "options": [
+   "Frequency, impact or persistence",
+   "Money, engagement or privacy (data harvesting)",
+   "Accessibility, usability or learnability",
+   "Speed, accuracy or satisfaction"
+  ],
+  "answer": 1,
+  "explanation": "Dark patterns use knowledge of human limits against users, through deception, steering or pressure, for money, engagement or privacy.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-19",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A delivery checkout hides markups among many separate fees. Which cognitive limit does this exploit?",
+  "options": [
+   "Action",
+   "None: it is honest pricing",
+   "Perception",
+   "Memory (overload with numbers)"
+  ],
+  "answer": 3,
+  "explanation": "Memory: overload with numbers; interrupt; don't remind (silent renewals); force recall by keeping options off screen. DoorDash checkout hides markups among many fees (Chicago, $18M).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-20",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Fake X close buttons on ads exploit which limit?",
+  "options": [
+   "Perception of colour",
+   "Decisions",
+   "Memory",
+   "Action (fake signifiers)"
+  ],
+  "answer": 3,
+  "explanation": "Action: a large or bright target for the designer's choice, a tiny or weak one for the user's; fake signifiers; quietly undoing choices.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-21",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A consent dialog offers 137 separate vendor settings. Which limit does this exploit?",
+  "options": [
+   "Action",
+   "Perception",
+   "Memory",
+   "Decisions (overwhelm with options)"
+  ],
+  "answer": 3,
+  "explanation": "Decisions: pre-select or highlight the designer's choice; overwhelm with options; disguise options; leave out key info. The Guardian's 137 vendor consent settings.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-22",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "Ads in the Gmail Promotions tab are styled to look like emails. Which limit does this exploit?",
+  "options": [
+   "Action",
+   "Memory",
+   "Decisions",
+   "Perception (ads look like content)"
+  ],
+  "answer": 3,
+  "explanation": "Perception: make ads look like content; put things where people expect to click; make the user's option look weaker; hide key info in the periphery. (CNIL fine, EUR 325M, Sept 2025.)",
+  "uncertain": false
+ },
+ {
+  "id": "L10-23",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A Subscribe button is swapped in under the Play button in under 0.1 s, just as you click. Which limit does this exploit?",
+  "options": [
+   "Decisions",
+   "Action",
+   "Memory",
+   "Perception of colour"
+  ],
+  "answer": 1,
+  "explanation": "The lecture lists this under Action, with Prime's yellow button vs. a blue 'No thanks' link; United re-checks marketing boxes when you scroll; fake X buttons.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-24",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "A subscription renews silently with no reminder. Which limit does this exploit?",
+  "options": [
+   "Memory (don't remind)",
+   "Decisions",
+   "Perception",
+   "Action"
+  ],
+  "answer": 0,
+  "explanation": "Memory: overload with numbers; interrupt; don't remind (silent renewals); force recall by keeping options off screen.",
+  "uncertain": false
+ },
+ {
+  "id": "L10-25",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "What is heuristic evaluation?",
+  "options": [
+   "A survey of user satisfaction",
+   "A cheap expert review of an interface against a short list of principles",
+   "A usability test with 5 users",
+   "A statistical comparison of two designs"
+  ],
+  "answer": 1,
+  "explanation": "Heuristic evaluation is a cheap expert review of an interface against a short list of principles (Nielsen's 10 heuristics, 1994).",
+  "uncertain": false
+ },
+ {
+  "id": "L10-26",
+  "level": 10,
+  "lecture": "L17",
+  "prompt": "'Show the options instead of making users remember them' is which heuristic?",
+  "options": [
+   "Match between system and the real world",
+   "Flexibility and efficiency of use",
+   "Recognition rather than recall",
+   "Help users recognize, diagnose, and recover from errors"
+  ],
+  "answer": 2,
+  "explanation": "H6 Recognition rather than recall: show the options (L13). H9 is about visible, clear error messages.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-01",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "A Delete button appears only on mouse hover. Which WCAG principle does this break most directly?",
+  "options": [
+   "Operable",
+   "Perceivable",
+   "Robust",
+   "Understandable"
+  ],
+  "answer": 0,
+  "explanation": "Keyboard users tabbing through controls never see it. Everything must work with the keyboard alone.",
+  "uncertain": false,
+  "source": "Guide practice A9"
+ },
+ {
+  "id": "L11-02",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "What does POUR stand for in WCAG?",
+  "options": [
+   "Practical, Open, Usable, Reliable",
+   "Perceivable, Organized, Usable, Responsive",
+   "Perceivable, Operable, Understandable, Robust",
+   "Portable, Operable, Universal, Readable"
+  ],
+  "answer": 2,
+  "explanation": "WCAG (Web Content Accessibility Guidelines) has 4 principles: Perceivable, Operable, Understandable, Robust.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-03",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "What is the minimum text contrast ratio in the lecture?",
+  "options": [
+   "21:1",
+   "1:1",
+   "2:1",
+   "4.5:1"
+  ],
+  "answer": 3,
+  "explanation": "Contrast of 4.5:1 or higher. 1:1 = no contrast, 21:1 = black on white.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-04",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "What counts toward the contrast ratio?",
+  "options": [
+   "Hue and saturation equally",
+   "Font size only",
+   "Only hue",
+   "Only lightness; hue doesn't count"
+  ],
+  "answer": 3,
+  "explanation": "Hue doesn't count, only lightness. Never use grey on grey.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-05",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Which statistics does the lecture give about impairments?",
+  "options": [
+   "50% are born with one; 100% will have one by 85",
+   "2% are born with one; 8% will have one by 85",
+   "Impairments affect fewer than 1% of users",
+   "20% of people are born with an impairment; 80% will have one by age 85"
+  ],
+  "answer": 3,
+  "explanation": "20% of people are born with an impairment; 80% will have one by age 85. Not being able to use a product is a design problem.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-06",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Using a phone on a shaky bus, or with one hand because you're holding a cup, is which kind of impairment?",
+  "options": [
+   "Permanent physical impairment",
+   "Temporary cognitive impairment",
+   "Situational physical impairment",
+   "Permanent hearing impairment"
+  ],
+  "answer": 2,
+  "explanation": "Impairments can be permanent (tremor, arthritis), temporary (broken finger, sore muscles) or situational (holding a cup, phone on a shaky bus).",
+  "uncertain": false
+ },
+ {
+  "id": "L11-07",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "A concussion or a lack of sleep is which kind of impairment?",
+  "options": [
+   "Temporary cognitive impairment",
+   "Permanent physical impairment",
+   "Situational hearing impairment",
+   "Permanent cognitive impairment"
+  ],
+  "answer": 0,
+  "explanation": "Cognitive: permanent (ADHD, dyslexia, memory loss), temporary (concussion, lack of sleep), situational (stress, reading in a second language).",
+  "uncertain": false
+ },
+ {
+  "id": "L11-08",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "What does a screen reader read?",
+  "options": [
+   "Only the page title",
+   "The pixels on screen",
+   "The code, not the look",
+   "Only text in bold"
+  ],
+  "answer": 2,
+  "explanation": "Screen readers read the code, not the look. Two visually identical pages can sound completely different in a screen reader.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-09",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Which set of fixes belongs to the Robust principle?",
+  "options": [
+   "Higher contrast and bigger text",
+   "Plain language and good error messages",
+   "Larger buttons and keyboard shortcuts",
+   "A real page title and heading tags, alt text on every image, labels on every field and button, descriptive link names"
+  ],
+  "answer": 3,
+  "explanation": "Robust: works with assistive technology. A real page title and heading tags, alt text on every image, labels on every field and button, descriptive link names (not 'read more').",
+  "uncertain": false
+ },
+ {
+  "id": "L11-10",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Why must a design never rely on colour alone?",
+  "options": [
+   "Screen readers cannot read hue",
+   "Red-green colour blindness affects 8% of men and 0.5% of women",
+   "Colour makes pages load slowly",
+   "Colour always lowers contrast"
+  ],
+  "answer": 1,
+  "explanation": "Perceivable: never rely on colour alone (red-green colour blindness affects 8% of men and 0.5% of women; GitHub has a colour-blind theme).",
+  "uncertain": false
+ },
+ {
+  "id": "L11-11",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Zooming to 200% must not break the layout (no side-scrolling). Which principle is this?",
+  "options": [
+   "Operable",
+   "Understandable",
+   "Perceivable",
+   "Robust"
+  ],
+  "answer": 2,
+  "explanation": "Perceivable: never rely on colour alone, zoom must not break the layout (200% with no side-scrolling), contrast 4.5:1 or higher.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-12",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Offering a file picker alongside drag-and-drop serves which principle?",
+  "options": [
+   "Perceivable",
+   "Understandable",
+   "Robust",
+   "Operable (simple alternatives to precise gestures)"
+  ],
+  "answer": 3,
+  "explanation": "Operable: large, reachable targets (Fitts); everything works with the keyboard alone; simple alternatives to precise gestures (a file picker alongside drag-and-drop).",
+  "uncertain": false
+ },
+ {
+  "id": "L11-13",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Plain language, clearly visible labels and good error messages serve which principle?",
+  "options": [
+   "Understandable",
+   "Operable",
+   "Perceivable",
+   "Robust"
+  ],
+  "answer": 0,
+  "explanation": "Understandable: don't make people remember; clearly visible labels; recognition over recall; good error messages; plain language.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-14",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Curb cuts help people with strollers and luggage, and text messaging grew out of a 1960s device for deaf users. What is the lesson?",
+  "options": [
+   "Accessibility should be added after launch",
+   "Accessibility features are only used by a small minority",
+   "Only physical products need accessibility",
+   "Designing for disability is good design for everyone"
+  ],
+  "answer": 3,
+  "explanation": "Design for all: curb cuts help strollers and luggage; text messaging grew out of the 1960s TDD; more 18-25-year-olds use subtitles than 56-75-year-olds.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-15",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "In the WebAIM Million 2025 report, what share of the top 1M home pages failed at least one check, and what was the most common failure?",
+  "options": [
+   "95% failed; missing form labels (79%) were most common",
+   "50% failed; empty links were most common",
+   "95% failed; low contrast (79%) was most common",
+   "5% failed; missing alt text was most common"
+  ],
+  "answer": 2,
+  "explanation": "95% of the top 1M home pages failed at least one check. 79% had low contrast, 56% had images missing alt text, 48% had missing form labels and 45% had empty links.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-16",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Automated tools such as WAVE or Accessibility Scanner are...",
+  "options": [
+   "Enough on their own to prove a site is accessible",
+   "Only useful for mobile apps",
+   "Minimum checks; you still need to test with diverse users",
+   "A replacement for alt text"
+  ],
+  "answer": 2,
+  "explanation": "Testing tools: WebAIM's WAVE (web), Accessibility Scanner (Android), Accessibility Inspector (Mac), Chrome DevTools' vision-deficiency simulator. These are minimum checks; you still need to test with diverse users.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-17",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Why did Domino's lose its court case?",
+  "options": [
+   "A blind customer couldn't order through its site with a screen reader",
+   "Its prices were hidden among fees",
+   "Its site failed a contrast check by a competitor",
+   "Its site had too many dark patterns"
+  ],
+  "answer": 0,
+  "explanation": "Why bother: it helps everyone, testing with a diverse pool finds more problems, it's the right thing to do, and you can be sued (Domino's lost a case brought by a blind customer).",
+  "uncertain": false
+ },
+ {
+  "id": "L11-18",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "A screen reader announces: 'IMG_2041.img, image ... link, read more ... edit text, blank'. What is wrong with the page?",
+  "options": [
+   "It is untagged: no alt text, no descriptive link names, no field labels",
+   "Its buttons are too small",
+   "Its contrast is below 4.5:1",
+   "It relies on colour alone"
+  ],
+  "answer": 0,
+  "explanation": "Two visually identical pages can sound completely different. The tagged one reads 'heading level 1, Book a study room ...'; the untagged one reads file names, 'read more' and blank fields.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-19",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "Which link name is a problem for screen-reader users?",
+  "options": [
+   "Book a study room",
+   "Contact the help desk",
+   "Read more",
+   "Library opening hours"
+  ],
+  "answer": 2,
+  "explanation": "Robust: screen readers read the code, so use descriptive link names, not 'read more'. In the untagged example page the reader just says 'link, read more'.",
+  "uncertain": false
+ },
+ {
+  "id": "L11-20",
+  "level": 11,
+  "lecture": "L18",
+  "prompt": "How do impairments relate to the earlier lectures on perception, memory and action?",
+  "options": [
+   "They only affect vision",
+   "They limit the same abilities (perceive, decide, remember, act), only more broadly",
+   "They are unrelated to those abilities",
+   "They only matter for permanent disabilities"
+  ],
+  "answer": 1,
+  "explanation": "Every interface asks users to perceive, decide, remember and act, and impairments limit the same abilities covered in L12-16, only more broadly.",
+  "uncertain": false
+ }
+]
