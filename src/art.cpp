@@ -1,6 +1,7 @@
 // art.cpp - procedural art. No image files anywhere: it's all rectangles,
 // circles and triangles drawn every frame.
 #include "art.h"
+#include "rlgl.h"
 #include "engine.h"
 #include <cmath>
 #include <map>
@@ -432,8 +433,11 @@ void DrawRoom(const std::string& room, float t, bool doorOpen) {
   R(0, 46, VW, 4, Fade2(Pal::Green, pulse)); DrawRectangleGradientV(0, 50, VW, 26, Fade2(Pal::Green, 0.18f * pulse), Fade2(Pal::Green, 0));
   RR(40, 8, TextW(st.sign, 20) + 28, 32, 0.3f, Color{8, 16, 14, 230}); Text(st.sign, 54, 14, 20, Pal::Green);
   // room-specific wall decor
+  rlPushMatrix(); rlTranslatef(120, 0, 0);   // keep wall signs clear of the checklist panel
   if (room == "lobby") { RR(250, 96, 200, 70, 0.1f, Color{240, 240, 230, 255}); TextC("RESERVED PARKING", 350, 106, 12, Pal::Ink); TextC("THE JACKET", 350, 124, 20, Pal::Red); TextC("(violators will be keynoted)", 350, 148, 8, Pal::Ink); }
+  rlPopMatrix();
   if (room == "warroom" || room == "research") { Color cols[4] = {Pal::Sticky, Color{255, 150, 190, 255}, Color{150, 230, 160, 255}, Color{140, 200, 255, 255}}; for (int i = 0; i < (room == "warroom" ? 60 : 14); i++) { float x = 60 + ((i * 97) % 880), y = 76 + ((i * 53) % 110); DrawRectanglePro(Rectangle{x, y, 20, 20}, Vector2{10, 10}, (float)((i * 29) % 24 - 12), cols[i % 4]); } }
+  rlPushMatrix(); rlTranslatef(120, 0, 0);
   if (room == "whiteboard") { RR(250, 76, 420, 110, 0.03f, Color{240, 244, 246, 255}); for (int i = 0; i < 4; i++) { DrawRectangleLinesEx(Rectangle{280 + i * 96.0f, 110, 60, 30}, 2, Pal::Blue); if (i < 3) DrawLineEx(Vector2{340 + i * 96.0f, 125}, Vector2{376 + i * 96.0f, 125}, 2, Pal::Ink); } Text("screens = boxes, actions = arrows", 280, 156, 10, Pal::Ink); }
   if (room == "display") for (int i = 0; i < 4; i++) { RR(250 + i * 150.0f, 86, 130, 80, 0.05f, Color{8, 10, 14, 255}); DrawRectangleGradientH(256 + i * 150, 92, 118, 68, Color{(unsigned char)(60 + i * 50), 80, 200, 255}, Color{240, (unsigned char)(120 + i * 30), 80, 255}); }
   if (room == "ethics") { RR(300, 84, 300, 86, 0.05f, Color{20, 14, 30, 255}); TextC("HEURISTICS: 10", 450, 96, 16, Pal::Purple); TextC("SEVERITY: 0 - 4", 450, 120, 16, Pal::Gold); TextC("pre-ticked boxes: 0", 450, 146, 12, Pal::Dim); }
@@ -442,6 +446,7 @@ void DrawRoom(const std::string& room, float t, bool doorOpen) {
   if (room == "memory") { RR(300, 84, 320, 86, 0.05f, Color{8, 18, 16, 255}); TextC("WORKING MEMORY: ~4 ITEMS", 460, 100, 16, Pal::Green); TextC("days since last leak: 0", 460, 134, 14, Pal::Red); }
   if (room == "incident") { RR(300, 84, 320, 86, 0.05f, Color{240, 236, 220, 255}); TextC("BLAMELESS POST-MORTEM", 460, 98, 16, Pal::Ink); TextC("blame the design", 460, 128, 14, Pal::Red); }
   if (room == "cafeteria") { RR(300, 84, 320, 86, 0.05f, Color{30, 26, 22, 255}); TextC("5 USERS FIND MOST PROBLEMS", 460, 98, 14, Pal::Gold); TextC("0 users have found the soup", 460, 130, 12, Pal::Dim); }
+  rlPopMatrix();
   // boss door on the right of the wall
   float dx = 1100;
   RR(dx - 62, 74, 124, 158, 0.08f, Color{20, 12, 12, 255});

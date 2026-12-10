@@ -38,6 +38,10 @@ cmake --build build
 ./build/novidia
 ```
 
+### No compiler handy?
+
+Every push is built automatically for Windows, macOS and Linux. On GitHub, open the **Actions** tab, pick the latest green "build" run, and download the `novidia-Windows` (or macOS / Linux) artifact. Unzip it and run `novidia` from inside the folder; the `data/` folder must stay next to the executable.
+
 The game finds its `data/` folder next to the executable, in a parent folder, or in the source folder it was built from, so you can run it from anywhere inside the repository.
 
 ## Controls
