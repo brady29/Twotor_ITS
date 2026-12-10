@@ -1,0 +1,41 @@
+name: build
+
+on:
+  push:
+    branches: [main, "claude/**"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Linux dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libasound2-dev libx11-dev libxrandr-dev libxi-dev libxcursor-dev libxinerama-dev libgl1-mesa-dev libglu1-mesa-dev
+      - name: Configure
+        run: cmake -B build -DCMAKE_BUILD_TYPE=Release
+      - name: Build
+        run: cmake --build build --config Release --parallel
+      - name: Validate data files
+        shell: bash
+        run: ./build/novidia --validate
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p dist/novidia
+          cp build/novidia* dist/novidia/ 2>/dev/null || true
+          rm -f dist/novidia/*.pdb dist/novidia/*.ilk dist/novidia/*.exp dist/novidia/*.lib
+          cp -r data dist/novidia/data
+          cp README.md dist/novidia/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: novidia-${{ runner.os }}
+          path: dist
