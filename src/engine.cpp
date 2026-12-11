@@ -424,7 +424,15 @@ static void Frame() {
   if (!gStack.empty()) gStack.back()->Update(dt);
   if (!gScripted && !gStack.empty()) {
     static bool hidden = false; bool want = gStack.back()->WantsCursorHidden();
-    if (want != hidden) { hidden = want; if (want) HideCursor(); else ShowCursor(); }
+    if (want != hidden) {
+      hidden = want;
+#ifdef __EMSCRIPTEN__
+      // raylib's HideCursor() also stops mouse-position updates in the browser, so only restyle the canvas.
+      EM_ASM({ Module.canvas.style.cursor = $0 ? 'none' : 'default'; }, want ? 1 : 0);
+#else
+      if (want) HideCursor(); else ShowCursor();
+#endif
+    }
   }
   Fx::Update(dt); Audio::Update();
   if (gFade > 0) gFade -= dt * 5;
