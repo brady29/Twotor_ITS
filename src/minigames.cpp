@@ -33,6 +33,8 @@ struct SortScene : Scene {
     phase = Intro; phaseT = 0;
   }
   const SortItem& Cur() const { return R->items[queue[qi]]; }
+  // When the keys are the scale itself (severity 0-4), show the number with the name.
+  std::string Name(int b) const { return R->keyStart == 1 ? R->bins[b] : Fmt("%d %s", b + R->keyStart, R->bins[b].c_str()); }
   bool Grid() const { return R->layout == "grid2x2" && R->bins.size() == 4; }
   Rectangle BinRect(int b) const {
     int n = (int)R->bins.size();
@@ -64,7 +66,7 @@ struct SortScene : Scene {
     else if (phase == Play) {
       float slide = EaseOut(phaseT / 0.3f); if (!dragging) cardPos.x = -400 + (640 + 400) * slide;
       if (phaseT < 0.15f) return;
-      for (int b = 0; b < n; b++) if (In::Pressed(KEY_ONE + b) || In::Pressed(KEY_KP_1 + b)) { Pick(b); return; }
+      for (int b = 0; b < n; b++) if (In::Pressed(KEY_ZERO + R->keyStart + b) || In::Pressed(KEY_KP_0 + R->keyStart + b)) { Pick(b); return; }
       if (In::Cmd("right")) { Pick(Cur().bin); return; }
       if (In::Cmd("wrong")) { Pick((Cur().bin + 1) % n); return; }
       Vector2 m = In::Mouse();
@@ -78,7 +80,7 @@ struct SortScene : Scene {
       }
     } else if (phase == Feedback) {
       bool go = phaseT > 0.35f && (In::Accept() || In::Click() || In::Cmd("next"));
-      for (int b = 0; b < n; b++) if (phaseT > 0.35f && In::Pressed(KEY_ONE + b)) go = true;
+      for (int b = 0; b < n; b++) if (phaseT > 0.35f && In::Pressed(KEY_ZERO + R->keyStart + b)) go = true;
       if (right && phaseT > 1.6f) go = true;
       if (go) { In::EatClick(); In::EatKeys(); Advance(); }
     } else if (phase == Done) {
@@ -96,7 +98,7 @@ struct SortScene : Scene {
       TextC(R->title, VW / 2.0f, 156, 30, Pal::Green);
       float y = 210; y += TextBox(R->intro, Rectangle{240, y, 800, 200}, 20, Pal::Text, true) + 20;
       TextC("Bins:", VW / 2.0f, y, 16, Pal::Gold); y += 26;
-      for (int b = 0; b < n; b++) { TextC(Fmt("[%d]  %s", b + 1, R->bins[b].c_str()), VW / 2.0f, y, 16, Pal::Text); y += 24; }
+      for (int b = 0; b < n; b++) { TextC(Fmt("[%d]  %s", b + R->keyStart, R->bins[b].c_str()), VW / 2.0f, y, 16, Pal::Text); y += 24; }
       TextC("Press the bin's number, click a bin, or drag the card into it.", VW / 2.0f, 524, 16, Pal::Dim);
       TextC("ENTER to start", VW / 2.0f, 552, 20, fmodf(t, 1) < 0.6f ? Pal::Green : Pal::GreenDim);
       return;
@@ -114,7 +116,7 @@ struct SortScene : Scene {
         for (size_t i = 0; i < missed.size() && y < 590; i++) {
           const SortItem& it = R->items[missed[i]];
           y += TextBox(Fmt("- %s", it.text.c_str()), Rectangle{190, y, 900, 60}, 14, Pal::Text);
-          y += TextBox(Fmt("   -> %s.  %s", R->bins[it.bin].c_str(), it.why.c_str()), Rectangle{190, y, 900, 60}, 14, Pal::Green) + 6;
+          y += TextBox(Fmt("   -> %s.  %s", Name(it.bin).c_str(), it.why.c_str()), Rectangle{190, y, 900, 60}, 14, Pal::Green) + 6;
         }
       }
       TextC("ENTER: continue        R: play again", VW / 2.0f, 630, 20, Pal::Gold);
@@ -135,7 +137,7 @@ struct SortScene : Scene {
       if (flash[b] > 0) { Color fc = flashKind[b] == 1 ? Pal::Green : Pal::Red; fill = Mix(fill, fc, 0.5f * flash[b]); border = fc; }
       if (phase == Feedback && b == Cur().bin) border = Pal::Green;
       DrawRectangleRounded(r, 0.08f, 6, fill); DrawRectangleRoundedLinesEx(r, 0.08f, 6, 3, border);
-      DrawRectangleRounded(Rectangle{r.x + 8, r.y + 8, 30, 30}, 0.3f, 4, Color{0, 0, 0, 100}); TextC(Fmt("%d", b + 1), r.x + 23, r.y + 13, 20, Pal::Gold);
+      DrawRectangleRounded(Rectangle{r.x + 8, r.y + 8, 30, 30}, 0.3f, 4, Color{0, 0, 0, 100}); TextC(Fmt("%d", b + R->keyStart), r.x + 23, r.y + 13, 20, Pal::Gold);
       float sz = n >= 6 ? 14.0f : (n >= 4 ? 16.0f : 20.0f);
       if (Grid()) TextBox(R->bins[b], Rectangle{r.x + 48, r.y + 12, r.width - 60, r.height}, 20, Pal::Text);
       else TextBox(R->bins[b], Rectangle{r.x + 10, r.y + 52, r.width - 20, r.height - 60}, sz, Pal::Text, true);
@@ -144,7 +146,7 @@ struct SortScene : Scene {
     if (phase == Feedback) {
       const SortItem& it = Cur(); Rectangle fr{40, 334, 1200, 88};
       Panel(fr, right ? Color{14, 40, 26, 250} : Color{44, 18, 20, 250}, right ? Pal::Green : Pal::Red, 0.1f);
-      std::string head = right ? "CORRECT:  " + R->bins[it.bin] : "NOT QUITE - it belongs in:  " + R->bins[it.bin];
+      std::string head = right ? "CORRECT:  " + Name(it.bin) : "NOT QUITE - it belongs in:  " + Name(it.bin);
       Text(head, fr.x + 16, fr.y + 8, 20, right ? Pal::Green : Pal::Red);
       TextBox(it.why, Rectangle{fr.x + 16, fr.y + 34, 1030, 60}, 16, Pal::Text);
       if (phaseT > 0.35f) TextR(right ? "ENTER >" : "ENTER > (it will come back)", fr.x + fr.width - 16, fr.y + fr.height - 26, 14, Pal::Gold);

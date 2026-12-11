@@ -100,7 +100,7 @@ bool LoadAll() {
     }
     if (ReadJson(db.root + "/data/minigames.json", jm, false)) {
       if (jm.contains("sorts")) for (auto& e : jm["sorts"]) {
-        SortRound r; r.id = S(e, "id"); r.title = S(e, "title"); r.intro = S(e, "intro"); r.layout = S(e, "layout", "row"); r.bins = SL(e, "bins"); r.maxItems = e.value("maxItems", 12);
+        SortRound r; r.id = S(e, "id"); r.title = S(e, "title"); r.intro = S(e, "intro"); r.layout = S(e, "layout", "row"); r.bins = SL(e, "bins"); r.maxItems = e.value("maxItems", 12); r.keyStart = e.value("keyStart", 1);
         for (auto& it : e["items"]) { SortItem si; si.text = S(it, "text"); si.why = S(it, "why"); si.bin = it.value("bin", 0); if (si.bin < 0 || si.bin >= (int)r.bins.size()) { db.error = "minigames.json: bad bin in sort '" + r.id + "'"; return false; } r.items.push_back(si); }
         db.sortOrder.push_back(r.id); db.sorts[r.id] = r;
       }

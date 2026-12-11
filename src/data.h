@@ -21,7 +21,7 @@ struct LevelDef {
   std::vector<std::string> minigames; std::vector<Line> intro, outro; std::vector<NpcDef> npcs;
 };
 struct SortItem { std::string text, why; int bin = 0; };
-struct SortRound { std::string id, title, intro, layout; std::vector<std::string> bins; std::vector<SortItem> items; int maxItems = 12; };
+struct SortRound { std::string id, title, intro, layout; std::vector<std::string> bins; std::vector<SortItem> items; int maxItems = 12; int keyStart = 1; };   // keyStart: number on the first bin's key (0 when the bins are a 0-based scale)
 struct DeadlineCase { std::string button, story, answer, why; float ack = 0, busy = -1, done = 1, hold = 0; };
 struct BugProblem {
   std::string id, spot, title, detail, reason, fix; std::vector<int> heuristics; int severity = 0; bool estimate = false;

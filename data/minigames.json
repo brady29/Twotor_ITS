@@ -10,6 +10,7 @@
     "Gulf of evaluation"
    ],
    "maxItems": 12,
+   "keyStart": 1,
    "items": [
     {
      "text": "'How do I work this?'",
@@ -83,6 +84,7 @@
     "Slip (wrong action)"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "Wanting espresso from a drip coffee machine",
@@ -180,6 +182,7 @@
     "Control"
    ],
    "maxItems": 8,
+   "keyStart": 1,
    "items": [
     {
      "text": "Measured by the turns taken",
@@ -235,6 +238,7 @@
     "Latent need"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "Ctrl+Z works",
@@ -303,6 +307,7 @@
     "Contextual inquiry"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "Easy to plan and answers are comparable, but rigid and bad for discovery",
@@ -391,6 +396,7 @@
     "Neutral question"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "'Was there a problem with the fit?'",
@@ -466,6 +472,7 @@
     "Quantitative analysis"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "Put short labels on the data",
@@ -559,6 +566,7 @@
     "Solution (an implementation)"
    ],
    "maxItems": 11,
+   "keyStart": 1,
    "items": [
     {
      "text": "Changes are available",
@@ -627,6 +635,7 @@
     "Does not count"
    ],
    "maxItems": 7,
+   "keyStart": 1,
    "items": [
     {
      "text": "A different interaction style",
@@ -675,6 +684,7 @@
     "Paper is NOT good for testing"
    ],
    "maxItems": 9,
+   "keyStart": 1,
    "items": [
     {
      "text": "The concept",
@@ -733,6 +743,7 @@
     "Between-group"
    ],
    "maxItems": 9,
+   "keyStart": 1,
    "items": [
     {
      "text": "Each person tries both designs",
@@ -791,6 +802,7 @@
     "Bad task prompt"
    ],
    "maxItems": 8,
+   "keyStart": 1,
    "items": [
     {
      "text": "'Use e-Transfer to send $20 to Alex.'",
@@ -848,6 +860,7 @@
     "Figure / ground"
    ],
    "maxItems": 12,
+   "keyStart": 1,
    "items": [
     {
      "text": "Group items that are close together",
@@ -923,6 +936,7 @@
     "Task"
    ],
    "maxItems": 6,
+   "keyStart": 1,
    "items": [
     {
      "text": "We look for structure",
@@ -969,6 +983,7 @@
     "Recognition over recall"
    ],
    "maxItems": 9,
+   "keyStart": 1,
    "items": [
     {
      "text": "Freeze the header row in a gradebook so labels stay visible while scrolling",
@@ -1027,6 +1042,7 @@
     "Long-term memory"
    ],
    "maxItems": 12,
+   "keyStart": 1,
    "items": [
     {
      "text": "Holds things for the current task: the goal, what's done, what's next",
@@ -1101,6 +1117,7 @@
     "Wait (0.1 / 1 / 10 s)"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "T = a + b * log2(n)",
@@ -1190,6 +1207,7 @@
     "Motor slip"
    ],
    "maxItems": 7,
+   "keyStart": 1,
    "items": [
     {
      "text": "An automatic habit takes over a familiar sequence",
@@ -1239,6 +1257,7 @@
     "Memory-lapse mistake"
    ],
    "maxItems": 7,
+   "keyStart": 1,
    "items": [
     {
      "text": "Applying a familiar rule in the wrong situation",
@@ -1289,6 +1308,7 @@
     "Recovery"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "What an object lets you do",
@@ -1379,6 +1399,7 @@
     "Action"
    ],
    "maxItems": 10,
+   "keyStart": 1,
    "items": [
     {
      "text": "Ads made to look like content",
@@ -1465,16 +1486,17 @@
   {
    "id": "sort_severity",
    "title": "Severity 0-4",
-   "intro": "Severity is judged on frequency, impact and persistence. Match each description to its score.",
+   "intro": "Severity is judged on frequency, impact and persistence. Match each description to its score. The keys are the scores here: press 0 to 4.",
    "layout": "row",
    "bins": [
-    "0 Not a problem",
-    "1 Cosmetic",
-    "2 Minor",
-    "3 Major",
-    "4 Catastrophe"
+    "Not a problem",
+    "Cosmetic",
+    "Minor",
+    "Major",
+    "Catastrophe"
    ],
    "maxItems": 7,
+   "keyStart": 0,
    "items": [
     {
      "text": "Noticeable but not costly",
@@ -1525,6 +1547,7 @@
     "Robust"
    ],
    "maxItems": 12,
+   "keyStart": 1,
    "items": [
     {
      "text": "Never rely on colour alone",
@@ -1619,6 +1642,7 @@
     "Situational"
    ],
    "maxItems": 9,
+   "keyStart": 1,
    "items": [
     {
      "text": "Deaf from birth or injury",
