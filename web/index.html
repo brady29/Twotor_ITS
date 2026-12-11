@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Day at Novidia</title>
+<meta name="claude:search" content="A Day at Novidia is a 2D study game for a Human-Computer Interaction exam. You play a UX intern walking a small office, talking to coworkers, playing mini-games on Fitts' law, Hick's law and response-time limits, and winning quiz battles against Bad UI monsters, ending in a mock exam. Dark green pixel-style art drawn in code; a quiz game, flashcard trainer and exam-prep game in one.">
+<style>
+  html, body { margin: 0; height: 100%; background: #060b0a; color: #d6e8de; font-family: ui-monospace, Menlo, Consolas, monospace; overflow: hidden; }
+  #stage { position: fixed; inset: 0 0 30px 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; width: min(100vw, calc((100vh - 30px) * 16 / 9)); height: auto; aspect-ratio: 16 / 9; background: #09100e; outline: none; }
+  #bar { position: fixed; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; justify-content: center; gap: 18px; font-size: 12px; color: #8aa496; background: #08100e; border-top: 1px solid #1f3a30; }
+  #bar button { font: inherit; color: #60e27a; background: #12201b; border: 1px solid #2c7846; border-radius: 6px; padding: 3px 10px; cursor: pointer; }
+  #start { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: radial-gradient(circle at 50% 40%, #12261f, #060b0a 70%); text-align: center; padding: 20px; }
+  #start h1 { margin: 0; font-size: clamp(28px, 6vw, 56px); letter-spacing: 4px; color: #60e27a; }
+  #start p { margin: 0; max-width: 620px; line-height: 1.5; color: #b7cdc1; }
+  #go { font: inherit; font-size: 20px; padding: 14px 34px; border-radius: 10px; border: 2px solid #60e27a; background: #173426; color: #e2f0e8; cursor: pointer; }
+  #go:disabled { opacity: 0.6; cursor: default; }
+  #msg { min-height: 1.4em; color: #ffcd46; }
+  kbd { border: 1px solid #34564a; border-radius: 4px; padding: 0 5px; color: #d6e8de; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="canvas" width="1280" height="720" tabindex="0" oncontextmenu="event.preventDefault()"></canvas></div>
+<div id="bar">
+  <span><kbd>WASD</kbd>/arrows walk &middot; <kbd>E</kbd> talk &middot; <kbd>1</kbd>-<kbd>4</kbd> answer &middot; <kbd>Enter</kbd> continue &middot; <kbd>Esc</kbd> back</span>
+  <button id="fs" type="button">Fullscreen</button>
+</div>
+<div id="start">
+  <h1>A DAY AT NOVIDIA</h1>
+  <p>The CIS*4300 Human-Computer Interaction study game. Keyboard and mouse. Sound starts when you press the button.</p>
+  <button id="go" type="button">Start the day</button>
+  <div id="msg"></div>
+</div>
+<script>
+  var canvas = document.getElementById('canvas');
+  var msg = document.getElementById('msg');
+  var Module = {
+    canvas: canvas,
+    print: function () {},
+    printErr: function (t) { console.warn(t); },
+    onRuntimeInitialized: function () { document.getElementById('start').style.display = 'none'; canvas.focus(); },
+    onAbort: function (what) { msg.textContent = 'The game stopped: ' + what; document.getElementById('start').style.display = 'flex'; }
+  };
+  // Keep game keys from scrolling the page or moving focus.
+  window.addEventListener('keydown', function (e) {
+    var k = e.key;
+    if (k === ' ' || k === 'Tab' || k === 'ArrowUp' || k === 'ArrowDown' || k === 'ArrowLeft' || k === 'ArrowRight' || k === 'Backspace' || k === 'Enter') e.preventDefault();
+  });
+  canvas.addEventListener('mousedown', function () { canvas.focus(); });
+  document.getElementById('go').addEventListener('click', function () {
+    this.disabled = true; msg.textContent = 'Loading...';
+    var s = document.createElement('script'); s.src = 'novidia.js';
+    s.onerror = function () { msg.textContent = 'Could not load novidia.js'; };
+    document.body.appendChild(s);
+  });
+  document.getElementById('fs').addEventListener('click', function () {
+    try { var p = document.documentElement.requestFullscreen(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+    canvas.focus();
+  });
+</script>
+</body>
+</html>

@@ -3,6 +3,9 @@
 #include "data.h"
 #include "art.h"
 #include "rlgl.h"
+#ifdef __EMSCRIPTEN__
+#include <emscripten.h>
+#endif
 #include <cmath>
 #include <cstdarg>
 #include <cstdio>
@@ -386,7 +389,11 @@ void Pop() { gOps.push_back(SceneOp{1, nullptr, 0}); }
 void Replace(Scene* s) { gOps.push_back(SceneOp{2, s, 0}); }
 void PopTo(int depth) { gOps.push_back(SceneOp{3, nullptr, depth}); }
 int Depth() { return (int)gStack.size(); }
-void Quit() { gQuit = true; }
+void Quit() {
+#ifndef __EMSCRIPTEN__
+  gQuit = true;
+#endif
+}
 double Time() { return gTime; }
 float Scale() { return gScale; }
 
@@ -402,6 +409,49 @@ static void ApplyOps() {
   gFade = 1.0f; Fx::Clear(); In::Capture(false);
 }
 
+static void Frame() {
+  float dt = gScripted ? 1.0f / 60.0f : std::min(GetFrameTime(), 0.05f);
+  gTime += dt;
+  gEatClick = gEatKeys = false;
+  if (gScripted) { sPrevMouse = sMouse; ScriptStep(); }
+  float sw = (float)GetScreenWidth(), sh = (float)GetScreenHeight();
+  gScale = std::min(sw / VW, sh / VH); if (gScale <= 0.01f) gScale = 1;
+  gOff = Vector2{(sw - VW * gScale) / 2, (sh - VH * gScale) / 2};
+#ifndef __EMSCRIPTEN__
+  if (!gScripted && IsKeyPressed(KEY_F11)) ToggleBorderlessWindowed();
+#endif
+
+  if (!gStack.empty()) gStack.back()->Update(dt);
+  if (!gScripted && !gStack.empty()) {
+    static bool hidden = false; bool want = gStack.back()->WantsCursorHidden();
+    if (want != hidden) { hidden = want; if (want) HideCursor(); else ShowCursor(); }
+  }
+  Fx::Update(dt); Audio::Update();
+  if (gFade > 0) gFade -= dt * 5;
+
+  BeginDrawing();
+  ClearBackground(BLACK);
+  Vector2 so = Fx::Offset();
+  Camera2D cam{}; cam.offset = Vector2{gOff.x + so.x * gScale, gOff.y + so.y * gScale}; cam.zoom = gScale;
+  BeginMode2D(cam);
+  if (!gStack.empty()) gStack.back()->Draw();
+  Fx::Draw(); Fx::DrawOverlay();
+  if (gFade > 0) DrawRectangle(-50, -50, VW + 100, VH + 100, Fade2(BLACK, gFade));
+  EndMode2D();
+  if (gOff.x > 0.5f) { DrawRectangle(0, 0, (int)gOff.x, (int)sh, BLACK); DrawRectangle((int)(sw - gOff.x), 0, (int)gOff.x + 2, (int)sh, BLACK); }
+  if (gOff.y > 0.5f) { DrawRectangle(0, 0, (int)sw, (int)gOff.y, BLACK); DrawRectangle(0, (int)(sh - gOff.y), (int)sw, (int)gOff.y + 2, BLACK); }
+  if (!gShotPending.empty()) {
+    rlDrawRenderBatchActive();
+    int w = GetRenderWidth(), h = GetRenderHeight();
+    unsigned char* px = rlReadScreenPixels(w, h);
+    Image img{px, w, h, 1, PIXELFORMAT_UNCOMPRESSED_R8G8B8A8};
+    std::string path = gShotDir + "/" + gShotPending + ".png";
+    ExportImage(img, path.c_str()); RL_FREE(px);
+    gShotPending.clear();
+  }
+  EndDrawing();
+  ApplyOps();
+}
 int Run(int argc, char** argv, std::function<Scene*()> first) {
   std::string script; bool windowed = true;
   for (int i = 1; i < argc; i++) {
@@ -413,60 +463,32 @@ int Run(int argc, char** argv, std::function<Scene*()> first) {
   (void)windowed;
   if (!script.empty()) LoadScript(script);
   SetTraceLogLevel(LOG_WARNING);
+#ifdef __EMSCRIPTEN__
+  unsigned flags = 0;   // the page scales the canvas
+#else
   unsigned flags = FLAG_WINDOW_RESIZABLE | FLAG_VSYNC_HINT;
+#endif
   if (!gScripted) flags |= FLAG_MSAA_4X_HINT;
   SetConfigFlags(flags);
   InitWindow(VW, VH, "A Day at Novidia - CIS*4300 HCI study game");
   if (!IsWindowReady()) { fprintf(stderr, "Could not open a window (is a display / OpenGL 3.3 available?)\n"); return 1; }
+#ifndef __EMSCRIPTEN__
   SetWindowMinSize(640, 360);
+#endif
   SetExitKey(KEY_NULL);
-  SetTargetFPS(60);
+#ifndef __EMSCRIPTEN__
+  SetTargetFPS(60);   // in the browser requestAnimationFrame paces the loop
+#endif
   gFont = GetFontDefault();
   SetTextureFilter(gFont.texture, TEXTURE_FILTER_BILINEAR);
   Audio::Init();
   gStack.emplace_back(first());
 
-  while (!gQuit && !WindowShouldClose()) {
-    float dt = gScripted ? 1.0f / 60.0f : std::min(GetFrameTime(), 0.05f);
-    gTime += dt;
-    gEatClick = gEatKeys = false;
-    if (gScripted) { sPrevMouse = sMouse; ScriptStep(); }
-    float sw = (float)GetScreenWidth(), sh = (float)GetScreenHeight();
-    gScale = std::min(sw / VW, sh / VH); if (gScale <= 0.01f) gScale = 1;
-    gOff = Vector2{(sw - VW * gScale) / 2, (sh - VH * gScale) / 2};
-    if (!gScripted && IsKeyPressed(KEY_F11)) ToggleBorderlessWindowed();
-
-    if (!gStack.empty()) gStack.back()->Update(dt);
-    if (!gScripted && !gStack.empty()) {
-      static bool hidden = false; bool want = gStack.back()->WantsCursorHidden();
-      if (want != hidden) { hidden = want; if (want) HideCursor(); else ShowCursor(); }
-    }
-    Fx::Update(dt); Audio::Update();
-    if (gFade > 0) gFade -= dt * 5;
-
-    BeginDrawing();
-    ClearBackground(BLACK);
-    Vector2 so = Fx::Offset();
-    Camera2D cam{}; cam.offset = Vector2{gOff.x + so.x * gScale, gOff.y + so.y * gScale}; cam.zoom = gScale;
-    BeginMode2D(cam);
-    if (!gStack.empty()) gStack.back()->Draw();
-    Fx::Draw(); Fx::DrawOverlay();
-    if (gFade > 0) DrawRectangle(-50, -50, VW + 100, VH + 100, Fade2(BLACK, gFade));
-    EndMode2D();
-    if (gOff.x > 0.5f) { DrawRectangle(0, 0, (int)gOff.x, (int)sh, BLACK); DrawRectangle((int)(sw - gOff.x), 0, (int)gOff.x + 2, (int)sh, BLACK); }
-    if (gOff.y > 0.5f) { DrawRectangle(0, 0, (int)sw, (int)gOff.y, BLACK); DrawRectangle(0, (int)(sh - gOff.y), (int)sw, (int)gOff.y + 2, BLACK); }
-    if (!gShotPending.empty()) {
-      rlDrawRenderBatchActive();
-      int w = GetRenderWidth(), h = GetRenderHeight();
-      unsigned char* px = rlReadScreenPixels(w, h);
-      Image img{px, w, h, 1, PIXELFORMAT_UNCOMPRESSED_R8G8B8A8};
-      std::string path = gShotDir + "/" + gShotPending + ".png";
-      ExportImage(img, path.c_str()); RL_FREE(px);
-      gShotPending.clear();
-    }
-    EndDrawing();
-    ApplyOps();
-  }
+#ifdef __EMSCRIPTEN__
+  emscripten_set_main_loop(Frame, 0, 1);   // the browser drives the loop; never returns
+#else
+  while (!gQuit && !WindowShouldClose()) Frame();
+#endif
   gStack.clear();
   save.Store();
   Audio::Shutdown();

@@ -5,6 +5,17 @@
 #include <algorithm>
 #include <cstdio>
 #include <fstream>
+#ifdef __EMSCRIPTEN__
+#include <emscripten.h>
+#include <cstdlib>
+// In the browser the save lives in localStorage (when the page allows it).
+EM_JS(void, WebSavePut, (const char* s), { try { localStorage.setItem('novidia-save', UTF8ToString(s)); } catch (e) {} });
+EM_JS(char*, WebSaveGet, (), {
+  var v = null; try { v = localStorage.getItem('novidia-save'); } catch (e) {}
+  if (!v) return 0;
+  var n = lengthBytesUTF8(v) + 1; var p = _malloc(n); stringToUTF8(v, p, n); return p;
+});
+#endif
 
 using json = nlohmann::json;
 DB db;
@@ -139,7 +150,12 @@ int ValidateAndReport() {
 static std::string SavePath() { return (db.root.empty() ? std::string(".") : db.root) + "/save.json"; }
 void Save::Reset() { float v = volume; bool h = hum; *this = Save(); volume = v; hum = h; Store(); }
 void Save::Load() {
+#ifdef __EMSCRIPTEN__
+  char* web = WebSaveGet(); if (!web) return;
+  std::string f(web); free(web);
+#else
   std::ifstream f(SavePath()); if (!f) return;
+#endif
   try {
     json j = json::parse(f);
     session = j.value("session", 0); xp = j.value("xp", 0L);
@@ -166,7 +182,11 @@ void Save::Store() {
   j["overtime"] = {{"bestStreak", overtimeBestStreak}, {"bestScore", overtimeBestScore}};
   j["exam"] = {{"best", examBest}, {"runs", examRuns}, {"bestShort", examBestShort}};
   j["settings"] = {{"volume", volume}, {"hum", hum}};
+#ifdef __EMSCRIPTEN__
+  WebSavePut(j.dump().c_str());
+#else
   std::ofstream f(SavePath()); if (f) f << j.dump(1);
+#endif
 }
 
 // -------------------------------------------------------------- Bug Backlog --

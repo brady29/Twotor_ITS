@@ -18,6 +18,10 @@ set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
 set(JSON_BuildTests OFF CACHE INTERNAL "")
 set(JSON_Install OFF CACHE INTERNAL "")
 
+if(EMSCRIPTEN)
+  set(PLATFORM Web CACHE STRING "" FORCE)   # raylib HTML5 backend
+endif()
+
 FetchContent_Declare(raylib
   GIT_REPOSITORY https://github.com/raysan5/raylib.git
   GIT_TAG 5.5
@@ -61,3 +65,16 @@ set_target_properties(novidia PROPERTIES
   RUNTIME_OUTPUT_DIRECTORY_RELWITHDEBINFO "${CMAKE_BINARY_DIR}"
   RUNTIME_OUTPUT_DIRECTORY_MINSIZEREL "${CMAKE_BINARY_DIR}"
   VS_DEBUGGER_WORKING_DIRECTORY "${CMAKE_SOURCE_DIR}")
+
+# ---- Browser build (optional): emcmake cmake -B build-web && cmake --build build-web ----
+# Produces build-web/novidia.js with the wasm and data/ embedded; web/index.html loads it.
+if(EMSCRIPTEN)
+  set_target_properties(novidia PROPERTIES SUFFIX ".js")
+  target_compile_options(novidia PRIVATE -fexceptions)
+  target_link_options(novidia PRIVATE
+    -fexceptions -sUSE_GLFW=3 -sALLOW_MEMORY_GROWTH=1 -sSINGLE_FILE=1
+    -sEXPORTED_FUNCTIONS=_main,_malloc,_free -sEXPORTED_RUNTIME_METHODS=HEAPF32,HEAPU8
+    "-sDEFAULT_LIBRARY_FUNCS_TO_INCLUDE=$UTF8ToString,$stringToUTF8,$lengthBytesUTF8"
+    --embed-file "${CMAKE_SOURCE_DIR}/data@/data")
+  configure_file("${CMAKE_SOURCE_DIR}/web/index.html" "${CMAKE_BINARY_DIR}/index.html" COPYONLY)
+endif()

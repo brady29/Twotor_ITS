@@ -42,6 +42,17 @@ cmake --build build
 
 Every push is built automatically for Windows, macOS and Linux. On GitHub, open the **Actions** tab, pick the latest green "build" run, and download the `novidia-Windows` (or macOS / Linux) artifact. Unzip it and run `novidia` from inside the folder; the `data/` folder must stay next to the executable.
 
+### Browser build (optional)
+
+With the [Emscripten SDK](https://emscripten.org/docs/getting_started/downloads.html) activated:
+
+```sh
+emcmake cmake -B build-web
+cmake --build build-web
+```
+
+This writes `build-web/novidia.js` (game, WebAssembly and `data/` in one file) next to `build-web/index.html`. Serve that folder with any static web server and open `index.html`. In the browser, progress is kept in the browser's local storage instead of `save.json`.
+
 The game finds its `data/` folder next to the executable, in a parent folder, or in the source folder it was built from, so you can run it from anywhere inside the repository.
 
 ## Controls

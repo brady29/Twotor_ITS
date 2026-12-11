@@ -186,7 +186,11 @@ struct SettingsScene : Scene {
     for (int i = 0; i < 4; i++) if (Hover(Row(i)) && In::Click()) { sel = i; go = true; if (i == 0) { save.volume = Clamp01((In::Mouse().x - (Row(0).x + 300)) / 300.0f); Audio::Apply(); Audio::Play(Sfx::Correct); go = false; } }
     if (go) {
       if (sel == 1) { save.hum = !save.hum; Audio::Apply(); Audio::Play(Sfx::Select); }
-      if (sel == 2 && !In::Scripted()) { ToggleBorderlessWindowed(); }
+      if (sel == 2 && !In::Scripted()) {
+#ifndef __EMSCRIPTEN__
+        ToggleBorderlessWindowed();
+#endif
+      }
       if (sel == 3) { if (confirmReset) { save.Reset(); confirmReset = false; Audio::Play(Sfx::BigHit); } else { confirmReset = true; Audio::Play(Sfx::Wrong); } }
     }
   }
