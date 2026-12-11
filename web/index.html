@@ -10,6 +10,7 @@
   #stage { position: fixed; inset: 0 0 30px 0; display: flex; align-items: center; justify-content: center; }
   canvas { display: block; width: min(100vw, calc((100vh - 30px) * 16 / 9)); height: auto; aspect-ratio: 16 / 9; background: #09100e; outline: none; }
   #bar { position: fixed; left: 0; right: 0; bottom: 0; height: 30px; display: flex; align-items: center; justify-content: center; gap: 18px; font-size: 12px; color: #8aa496; background: #08100e; border-top: 1px solid #1f3a30; }
+  #bar a, #start a { color: #ffcd46; }
   #bar button { font: inherit; color: #60e27a; background: #12201b; border: 1px solid #2c7846; border-radius: 6px; padding: 3px 10px; cursor: pointer; }
   #start { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; background: radial-gradient(circle at 50% 40%, #12261f, #060b0a 70%); text-align: center; padding: 20px; }
   #start h1 { margin: 0; font-size: clamp(28px, 6vw, 56px); letter-spacing: 4px; color: #60e27a; }
@@ -24,11 +25,13 @@
 <div id="stage"><canvas id="canvas" width="1280" height="720" tabindex="0" oncontextmenu="event.preventDefault()"></canvas></div>
 <div id="bar">
   <span><kbd>WASD</kbd>/arrows walk &middot; <kbd>E</kbd> talk &middot; <kbd>1</kbd>-<kbd>4</kbd> answer &middot; <kbd>Enter</kbd> continue &middot; <kbd>Esc</kbd> back</span>
+  <a id="music" href="https://open.spotify.com/playlist/37i9dQZF1DX1SBMQfWoBV6" target="_blank" rel="noopener">&#9835; Recommended soundtrack (Spotify)</a>
   <button id="fs" type="button">Fullscreen</button>
 </div>
 <div id="start">
   <h1>A DAY AT NOVIDIA</h1>
   <p>The CIS*4300 Human-Computer Interaction study game. Keyboard and mouse. Sound starts when you press the button.</p>
+  <p>Recommended while you play: put <a href="https://open.spotify.com/playlist/37i9dQZF1DX1SBMQfWoBV6" target="_blank" rel="noopener">this Spotify playlist</a> on in the background.</p>
   <button id="go" type="button">Start the day</button>
   <div id="msg"></div>
 </div>

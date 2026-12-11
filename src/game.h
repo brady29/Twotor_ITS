@@ -41,3 +41,7 @@ struct PauseMenu {
   void Draw() const;
 };
 void DrawHeader(const std::string& title, const std::string& right = "");
+
+// Recommended background music while you study (opened in the browser on request).
+constexpr const char* kSoundtrackUrl = "https://open.spotify.com/playlist/37i9dQZF1DX1SBMQfWoBV6";
+void OpenSoundtrack();

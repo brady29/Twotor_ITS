@@ -310,7 +310,7 @@ void DrawOverlay() {
 // ============================================================================
 namespace Audio {
 static const int SR = 22050;
-static Sound sounds[(int)Sfx::COUNT]; static bool have[(int)Sfx::COUNT]; static Sound hum; static bool haveHum = false; static bool ready = false;
+static Sound sounds[(int)Sfx::COUNT]; static bool have[(int)Sfx::COUNT]; static bool ready = false;
 static void Tone(std::vector<float>& b, float t0, float dur, float f0, float f1, int type, float vol) {
   int s0 = (int)(t0 * SR), n = (int)(dur * SR);
   if ((int)b.size() < s0 + n) b.resize(s0 + n, 0.0f);
@@ -357,26 +357,14 @@ void Init() {
   def(Sfx::Whoosh, [](auto& b) { Tone(b, 0, 0.3f, 0, 0, 4, 0.2f); Tone(b, 0, 0.3f, 200, 900, 0, 0.12f); });
   def(Sfx::Star, [](auto& b) { Tone(b, 0, 0.25f, 1319, 1319, 0, 0.35f); Tone(b, 0.05f, 0.3f, 1976, 1976, 0, 0.25f); });
   def(Sfx::Drop, [](auto& b) { Tone(b, 0, 0.09f, 500, 250, 3, 0.4f); });
-  { // server-rack hum: 4 s loop with whole numbers of cycles so it loops cleanly
-    int n = SR * 4; std::vector<float> b(n);
-    for (int i = 0; i < n; i++) {
-      float t = (float)i / SR;
-      float v = 0.5f * sinf(2 * PI * 55 * t) + 0.25f * sinf(2 * PI * 110 * t) + 0.10f * sinf(2 * PI * 165 * t) + 0.05f * sinf(2 * PI * 220.5f * t);
-      b[i] = v * (0.75f + 0.25f * sinf(2 * PI * 0.5f * t)) * 0.5f;
-    }
-    hum = Make(b); haveHum = true;
-  }
   Apply();
 }
-void Apply() { if (!ready) return; SetMasterVolume(save.volume); if (haveHum && !save.hum && IsSoundPlaying(hum)) StopSound(hum); }
+void Apply() { if (!ready) return; SetMasterVolume(save.volume); }
 void Play(Sfx s, float pitch, float vol) {
   if (!ready || !have[(int)s]) return;
   SetSoundPitch(sounds[(int)s], pitch); SetSoundVolume(sounds[(int)s], vol); PlaySound(sounds[(int)s]);
 }
-void Update() {
-  if (!ready || !haveHum) return;
-  if (save.hum && !IsSoundPlaying(hum)) { SetSoundVolume(hum, 0.35f); PlaySound(hum); }
-}
+void Update() {}
 void Shutdown() { if (ready) CloseAudioDevice(); }
 }
 

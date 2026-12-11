@@ -8,6 +8,12 @@ void DrawHeader(const std::string& title, const std::string& right) {
   if (!right.empty()) TextR(right, VW - 24, 20, 20, Pal::Dim);
 }
 
+void OpenSoundtrack() {
+#ifndef __EMSCRIPTEN__
+  if (!In::Scripted()) OpenURL(kSoundtrackUrl);   // in the browser build the page itself carries the link
+#endif
+}
+
 int PauseMenu::Update() {
   if (!open) return -1;
   if (In::Back()) { open = false; Audio::Play(Sfx::Back); return -2; }
@@ -73,6 +79,7 @@ struct TitleScene : Scene {
     if (In::Pressed(KEY_DOWN) || In::Pressed(KEY_S)) { sel = (sel + 1) % n; Audio::Play(Sfx::Blip); }
     for (int i = 0; i < n; i++) { Rectangle r{690, 250 + i * 58.0f, 500, 48}; if (Hover(r)) { if (In::Moved()) sel = i; if (In::Click()) { Audio::Play(Sfx::Select); Go(i); return; } } }
     if (In::Accept()) { Audio::Play(Sfx::Select); Go(sel); }
+    if (In::Pressed(KEY_M) || (In::Click() && CheckCollisionPointRec(In::Mouse(), Rectangle{24, 128, 420, 34}))) { OpenSoundtrack(); Audio::Play(Sfx::Select); }
   }
   void Draw() override {
     DrawCampus(t);
@@ -99,6 +106,13 @@ struct TitleScene : Scene {
     Text(RankTitle(save.xp), 40, 34, 20, Pal::Gold);
     Text(Fmt("%ld XP", save.xp), 40, 62, 16, Pal::Text); StarShape(160, 70, 9, Pal::Gold); Text(Fmt("%d / 36", TotalStars()), 176, 62, 16, Pal::Text);
     Text(save.examBest >= 0 ? Fmt("Best mock exam: %d / 60 MCQ", save.examBest) : std::string("Mock exam not attempted yet"), 40, 88, 16, Pal::Dim);
+    { Rectangle sr{24, 128, 420, 34}; Panel(sr, Hover(sr) ? Pal::PanelHi : Color{8, 16, 14, 220}, Pal::Line, 0.3f);
+#ifdef __EMSCRIPTEN__
+      Text("Recommended soundtrack: link under the game", sr.x + 16, sr.y + 10, 14, Pal::Gold);
+#else
+      Text("[M]  Recommended soundtrack: open the Spotify playlist", sr.x + 16, sr.y + 10, 14, Pal::Gold);
+#endif
+    }
     KeyHint("Arrows / mouse to choose  -  ENTER to select  -  F11 fullscreen");
   }
 };
@@ -185,7 +199,7 @@ struct SettingsScene : Scene {
     bool go = In::Accept();
     for (int i = 0; i < 4; i++) if (Hover(Row(i)) && In::Click()) { sel = i; go = true; if (i == 0) { save.volume = Clamp01((In::Mouse().x - (Row(0).x + 300)) / 300.0f); Audio::Apply(); Audio::Play(Sfx::Correct); go = false; } }
     if (go) {
-      if (sel == 1) { save.hum = !save.hum; Audio::Apply(); Audio::Play(Sfx::Select); }
+      if (sel == 1) { OpenSoundtrack(); Audio::Play(Sfx::Select); }
       if (sel == 2 && !In::Scripted()) {
 #ifndef __EMSCRIPTEN__
         ToggleBorderlessWindowed();
@@ -197,12 +211,16 @@ struct SettingsScene : Scene {
   static Rectangle Row(int i) { return Rectangle{280, 180 + i * 90.0f, 720, 70}; }
   void Draw() override {
     ClearBackground(Pal::Bg); DrawHeader("SETTINGS");
-    const char* names[4] = {"Volume", "Server-rack hum", "Fullscreen (F11)", "Reset all progress"};
+    const char* names[4] = {"Volume", "Soundtrack", "Fullscreen (F11)", "Reset all progress"};
     for (int i = 0; i < 4; i++) {
       Rectangle r = Row(i); Panel(r, i == sel ? Pal::PanelHi : Pal::Panel, i == sel ? Pal::Green : Pal::Line);
       Text(names[i], r.x + 24, r.y + 24, 20, Pal::Text);
       if (i == 0) { Bar(Rectangle{r.x + 300, r.y + 22, 300, 26}, save.volume, Pal::Green); Text(Fmt("%d%%", (int)(save.volume * 100 + 0.5f)), r.x + 620, r.y + 24, 20, Pal::Text); }
-      if (i == 1) Text(save.hum ? "ON" : "OFF", r.x + 300, r.y + 24, 20, save.hum ? Pal::Green : Pal::Dim);
+      #ifdef __EMSCRIPTEN__
+      if (i == 1) Text("recommended playlist: use the link under the game", r.x + 300, r.y + 26, 14, Pal::Dim);
+#else
+      if (i == 1) Text("ENTER: open the recommended Spotify playlist", r.x + 300, r.y + 26, 14, Pal::Dim);
+#endif
       if (i == 2) Text("toggle", r.x + 300, r.y + 24, 20, Pal::Dim);
       if (i == 3) Text(confirmReset ? "Press ENTER again to erase stars, XP and backlog" : "erases stars, XP, high scores and the Bug Backlog", r.x + 300, r.y + 26, 14, confirmReset ? Pal::Red : Pal::Dim);
     }

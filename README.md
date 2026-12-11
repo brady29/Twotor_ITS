@@ -55,6 +55,10 @@ This writes `build-web/novidia.js` (game, WebAssembly and `data/` in one file) n
 
 The game finds its `data/` folder next to the executable, in a parent folder, or in the source folder it was built from, so you can run it from anywhere inside the repository.
 
+## Soundtrack
+
+The game only makes short effect sounds. Recommended while you play: put [this Spotify playlist](https://open.spotify.com/playlist/37i9dQZF1DX1SBMQfWoBV6) on in the background (press `M` on the title screen to open it).
+
 ## Controls
 
 | Where | Keys |
