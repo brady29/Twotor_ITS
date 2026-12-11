@@ -71,7 +71,7 @@ The game finds its `data/` folder next to the executable, in a parent folder, or
 - **Campus map** with 12 levels (8:00 to 7:00). Everything is unlocked from the start; the map shows the recommended order and your stars. The 1:00 to 6:00 levels (Lectures 12-18, the exam's focus) pay double XP.
 - **Design Review boss battles.** Correct answers damage the boss and streaks multiply the damage. A wrong answer costs one of three hearts. The explanation is always shown after every answer, right or wrong.
 - **Bug Backlog (spaced repetition).** Every question you miss is filed in the backlog. It comes back in your next quiz session, and again two sessions later, until you have answered it correctly twice.
-- **Mini-games:** Sorting Conveyor rounds for every lesson, Fitts Range, Hick Reaction, Deadline Dash and the Heuristic Bug Hunt. All are also playable from the Mini-game Arcade.
+- **Mini-games:** Sorting Conveyor rounds for every lesson, plus hands-on labs: Fitts Range, Hick Reaction, Deadline Dash, Heuristic Bug Hunt, Memory Lab, Perception Lab, Contrast Lab, Slip Test and Dark Pattern Spotter. All are also playable from the Mini-game Arcade.
 - **Overtime:** endless mixed review, weighted toward your Bug Backlog and the questions you get wrong most.
 - **Jensen's Keynote (final boss):** 30 mixed MCQs weighted to Lectures 12-18, scored out of 60, then two typed short answers with the model answer and a self-mark rubric (concept named, applied to the scenario, concrete fix).
 - **Cram Sheet:** the key facts per lesson on one screen.

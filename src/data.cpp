@@ -62,6 +62,11 @@ std::string DB::MiniTitle(const std::string& id) const {
   if (id == "hick") return "Hick Reaction";
   if (id == "deadline") return "Deadline Dash";
   if (id == "bughunt") return "Heuristic Bug Hunt";
+  if (id == "memory") return "Memory Lab";
+  if (id == "perception") return "Perception Lab";
+  if (id == "contrast") return "Contrast Lab";
+  if (id == "slips") return "Slip Test";
+  if (id == "darkhunt") return "Dark Pattern Spotter";
   return id;
 }
 
@@ -138,7 +143,7 @@ int ValidateAndReport() {
     if (l.id == 12) continue;
     printf("  Level %2d  %-5s %-24s %-7s %3d questions%s\n", l.id, l.hour.c_str(), l.name.c_str(), l.lectures.c_str(), per[l.id], unc[l.id] ? Fmt("  (%d uncertain)", unc[l.id]).c_str() : "");
     if (per[l.id] < 10) { printf("    ^ fewer than 10 questions\n"); problems++; }
-    for (auto& m : l.minigames) if (!db.sorts.count(m) && m != "fitts" && m != "hick" && m != "deadline" && m != "bughunt") { printf("    ^ unknown mini-game '%s'\n", m.c_str()); problems++; }
+    for (auto& m : l.minigames) if (!db.sorts.count(m) && m != "fitts" && m != "hick" && m != "deadline" && m != "bughunt" && m != "memory" && m != "perception" && m != "contrast" && m != "slips" && m != "darkhunt") { printf("    ^ unknown mini-game '%s'\n", m.c_str()); problems++; }
   }
   printf("Sorting rounds: %d, deadline cases: %d, bug-hunt problems: %d, short answers: %d, cram sections: %d\n",
          (int)db.sorts.size(), (int)db.deadlines.size(), (int)db.bugs.size(), (int)db.shortAnswers.size(), (int)db.cram.size());

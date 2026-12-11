@@ -512,6 +512,7 @@
     ]
    },
    "minigames": [
+    "perception",
     "sort_gestalt",
     "sort_vision_guides"
    ],
@@ -601,6 +602,7 @@
     ]
    },
    "minigames": [
+    "memory",
     "sort_memory_principles",
     "sort_wm_ltm"
    ],
@@ -785,6 +787,7 @@
     ]
    },
    "minigames": [
+    "slips",
     "sort_slip_types",
     "sort_mistake_types",
     "sort_error_tools",
@@ -876,6 +879,7 @@
     ]
    },
    "minigames": [
+    "darkhunt",
     "bughunt",
     "sort_dark_patterns",
     "sort_severity"
@@ -968,6 +972,7 @@
     ]
    },
    "minigames": [
+    "contrast",
     "sort_pour",
     "sort_impairments"
    ],

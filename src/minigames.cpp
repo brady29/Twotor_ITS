@@ -168,5 +168,10 @@ Scene* MakeMini(const std::string& id, std::function<void(float)> onDone) {
   if (id == "hick") return MakeHick(std::move(onDone));
   if (id == "deadline") return MakeDeadline(std::move(onDone));
   if (id == "bughunt") return MakeBugHunt(std::move(onDone));
+  if (id == "memory") return MakeMemoryLab(std::move(onDone));
+  if (id == "perception") return MakePerceptionLab(std::move(onDone));
+  if (id == "contrast") return MakeContrastLab(std::move(onDone));
+  if (id == "slips") return MakeSlipTest(std::move(onDone));
+  if (id == "darkhunt") return MakeDarkHunt(std::move(onDone));
   return MakeMissingMini(id, std::move(onDone));
 }

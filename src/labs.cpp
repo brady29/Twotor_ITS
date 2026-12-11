@@ -4,25 +4,14 @@
 #include <algorithm>
 #include <cmath>
 
-namespace {
-
-struct MiniBase : Scene {
-  std::function<void(float)> onDone; PauseMenu pause; float t = 0;
-  explicit MiniBase(std::function<void(float)> cb) : onDone(std::move(cb)) {}
-  void Leave(float score) { if (onDone) onDone(score); App::Pop(); }
-  // true when the scene should skip the rest of its update this frame
-  bool PauseStep(bool canPause) {
-    if (pause.open) { int r = pause.Update(); if (r == 1) Leave(-1); return true; }
-    if (canPause && In::Back()) { pause.Open("PAUSED", {"Resume", "Quit mini-game"}); return true; }
-    return false;
-  }
-};
-
 float DrawFacts(const char* key, float x, float y, float w, float size) {
   auto it = db.texts.find(key); if (it == db.texts.end()) return y;
   for (auto& s : it->second) { DrawCircle((int)x + 4, (int)(y + size * 0.5f), 3, Pal::Green); y += TextBox(s, Rectangle{x + 16, y, w - 16, 300}, size, Pal::Text) + 8; }
   return y;
 }
+
+namespace {
+
 void DrawCursor(Vector2 p) {
   Tri(Vector2{p.x, p.y}, Vector2{p.x, p.y + 20}, Vector2{p.x + 14, p.y + 14}, BLACK);
   Tri(Vector2{p.x + 2, p.y + 4}, Vector2{p.x + 2, p.y + 16}, Vector2{p.x + 10, p.y + 13}, RAYWHITE);

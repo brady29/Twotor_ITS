@@ -43,7 +43,9 @@ add_executable(novidia
   src/battle.cpp
   src/minigames.cpp
   src/arcade.cpp
-  src/labs.cpp)
+  src/labs.cpp
+  src/labs2.cpp
+  src/labs3.cpp)
 target_link_libraries(novidia PRIVATE raylib nlohmann_json::nlohmann_json)
 # Lets the game find data/ in the source tree no matter where the exe ends up.
 target_compile_definitions(novidia PRIVATE NOVIDIA_SOURCE_DIR="${CMAKE_SOURCE_DIR}")

@@ -1864,6 +1864,54 @@
   }
  ],
  "texts": {
+  "memory_words": [
+   "bed",
+   "rest",
+   "tired",
+   "doze",
+   "dream",
+   "pillow",
+   "night",
+   "blanket",
+   "yawn",
+   "snore",
+   "nap",
+   "awake"
+  ],
+  "memory_takeaways": [
+   "Working memory holds about 4 items and is volatile: new items, distractions or a task switch push old items out.",
+   "Chunking: grouping items into meaningful units, each counting as one item. 1 3 5 7 9 11 13 is 7 items, or 1 chunk once you see 'odd numbers 1-13'. THE CAT RAN UP THE TREE is easier than the same letters at random.",
+   "Interference demo: doing 17 + 26 between seeing and recalling a number row wipes the row out. Task switching hurts working memory.",
+   "False-memory demo: after a list of sleep words, most people 'remember' seeing sleep, which wasn't there. Long-term memory keeps concepts, not details.",
+   "Recognition is easier than recall, but still imperfect. Design the interface so users don't have to remember."
+  ],
+  "perception_takeaways": [
+   "Peripheral vision is weak. Only about 1% of the visual field (the fovea) is sharp; the periphery is low resolution and mainly picks up motion.",
+   "Maria's postal code: an error shown far from the field, in her periphery, may never be seen. Put the error message next to the field.",
+   "The eye is not a camera. It compares instead of measuring: we're sensitive to differences (edges, contrast), not absolute brightness or colour.",
+   "Gestalt: proximity, similarity, continuity, closure, symmetry, figure/ground. Perception is holistic: we see shapes, not separate lines.",
+   "Rules to quote: group related items, keep layouts consistent, use multiple cues (colour plus icon plus text), put important messages where the user is looking."
+  ],
+  "contrast_takeaways": [
+   "Perceivable: contrast of 4.5:1 or higher. 1:1 = none, 21:1 = black on white.",
+   "Hue doesn't count, only lightness. Never grey on grey. Never rely on colour alone: red-green colour blindness affects 8% of men and 0.5% of women.",
+   "Operable: everything works with the keyboard alone. Tab through all controls, so no Delete button that appears only on hover.",
+   "Robust: screen readers read the code, not the look: a real page title and heading tags, alt text on every image, labels on every field and button, descriptive link names (not 'read more').",
+   "Two visually identical pages can sound completely different in a screen reader."
+  ],
+  "slip_takeaways": [
+   "Motor slip: the hand doesn't do what you intended. Lecture examples: Archive next to Trash; Cmd+W (close window) vs. Cmd+Q (quit app).",
+   "Design for pointing: make targets large and leave space between targets. Gmail keeps Send and Trash far apart; Apple's window buttons are cramped.",
+   "Against slips: make actions reversible, offer undo, and make risky actions hard to do by accident.",
+   "A slip is often fixed by a better UI (spacing, layout, highlights, constraints, undo). It is the design's fault, not the user's."
+  ],
+  "darkhunt_takeaways": [
+   "Dark patterns use the same knowledge of human limits against users, through deception, steering, or pressure, for money, engagement, or privacy.",
+   "Perception: ads that look like content; the user's option made to look weaker; key info hidden in the periphery.",
+   "Memory: overload with numbers; interrupt; don't remind (silent renewals); force recall by keeping options off screen.",
+   "Decisions: pre-select or highlight the designer's choice; overwhelm with options; disguise options; leave out key info.",
+   "Action: a large or bright target for the designer's choice, a tiny or weak one for the user's; fake signifiers; quietly undo choices."
+  ],
   "fitts_takeaways": [
    "T = a + b * log2(1 + D/W).  ID = log2(1 + D/W) is the index of difficulty.",
    "The D/W ratio decides the time. Doubling the distance or halving the width adds 1 to ID.",
